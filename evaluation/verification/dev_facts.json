@@ -1,0 +1,25 @@
+{
+ "note": "facts inspected while developing the verifier (claims smoke run, seed 7); excluded from the test claim set",
+ "facts": [
+  [
+   "AMAT",
+   "revenue",
+   "FY2023Q3"
+  ],
+  [
+   "INTC",
+   "operating_income",
+   "FY2023Q2"
+  ],
+  [
+   "MU",
+   "revenue",
+   "FY2023"
+  ],
+  [
+   "TXN",
+   "operating_income",
+   "FY2022Q1"
+  ]
+ ]
+}

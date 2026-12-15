@@ -1,0 +1,129 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  11%|█▏        | 33/290 [00:00<00:01, 234.81it/s]Loading weights:  20%|█▉        | 57/290 [00:00<00:01, 225.43it/s]Loading weights:  28%|██▊       | 80/290 [00:00<00:00, 218.62it/s]Loading weights:  35%|███▌      | 102/290 [00:00<00:00, 200.86it/s]Loading weights:  42%|████▏     | 123/290 [00:00<00:00, 188.50it/s]Loading weights:  49%|████▉     | 142/290 [00:00<00:00, 175.53it/s]Loading weights:  55%|█████▌    | 160/290 [00:00<00:00, 172.05it/s]Loading weights:  62%|██████▏   | 179/290 [00:00<00:00, 172.37it/s]Loading weights:  68%|██████▊   | 197/290 [00:01<00:00, 162.88it/s]Loading weights:  75%|███████▌  | 218/290 [00:01<00:00, 171.19it/s]Loading weights:  81%|████████▏ | 236/290 [00:01<00:00, 154.32it/s]Loading weights:  88%|████████▊ | 256/290 [00:01<00:00, 157.47it/s]Loading weights:  94%|█████████▍| 272/290 [00:01<00:00, 154.22it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 183.07it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:   6%|▌         | 12/202 [00:00<00:01, 109.27it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 990.31it/s]
+62 questions (12 unanswerable)
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2197.66it/s]
+E01 ANSWER          first_ok=1 final_ok=1 score=1.00 selfcheck=1.00  60.6s
+E02 PARTIAL ANSWER  first_ok=1 final_ok=0 score=0.09 selfcheck=0.99  145.9s
+E03 ANSWER          first_ok=1 final_ok=1 score=0.99 selfcheck=1.00  52.4s
+E04 ANSWER          first_ok=1 final_ok=1 score=1.00 selfcheck=1.00  44.7s
+E05 ANSWER          first_ok=1 final_ok=1 score=0.83 selfcheck=1.00  33.8s
+E06 ANSWER          first_ok=1 final_ok=1 score=0.98 selfcheck=1.00  89.8s
+E07 ANSWER          first_ok=1 final_ok=1 score=0.97 selfcheck=1.00  35.6s
+E08 ANSWER          first_ok=0 final_ok=0 score=0.99 selfcheck=1.00  55.0s
+E09 ABSTAIN         first_ok=0 final_ok=None score=0.00 selfcheck=0.74  45.8s
+E10 ANSWER          first_ok=1 final_ok=1 score=0.67 selfcheck=1.00  57.6s
+N01 ANSWER          first_ok=1 final_ok=1 score=0.00 selfcheck=1.00  64.4s
+N02 ANSWER          first_ok=1 final_ok=1 score=1.00 selfcheck=1.00  22.3s
+N03 ANSWER          first_ok=1 final_ok=1 score=0.42 selfcheck=1.00  80.7s
+N04 ABSTAIN         first_ok=0 final_ok=None score=0.14 selfcheck=1.00  64.3s
+N05 ANSWER          first_ok=1 final_ok=1 score=0.99 selfcheck=1.00  18.4s
+N06 ANSWER          first_ok=0 final_ok=1 score=0.00 selfcheck=1.00  47.7s
+N07 ANSWER          first_ok=0 final_ok=0 score=1.00 selfcheck=1.00  28.4s
+N08 ANSWER          first_ok=1 final_ok=1 score=1.00 selfcheck=1.00  20.1s
+N09 ABSTAIN         first_ok=0 final_ok=None score=0.00 selfcheck=1.00  42.4s
+N10 ANSWER          first_ok=1 final_ok=1 score=0.91 selfcheck=1.00  34.6s
+T01 ABSTAIN         first_ok=0 final_ok=None score=0.00 selfcheck=1.00  51.7s
+T02 ABSTAIN         first_ok=1 final_ok=None score=0.00 selfcheck=1.00  80.7s
+T03 PARTIAL ANSWER  first_ok=0 final_ok=0 score=0.98 selfcheck=1.00  52.2s
+T04 PARTIAL ANSWER  first_ok=1 final_ok=1 score=0.93 selfcheck=1.00  48.9s
+T05 ABSTAIN         first_ok=1 final_ok=None score=0.66 selfcheck=1.00  48.9s
+T06 ANSWER          first_ok=0 final_ok=0 score=0.80 selfcheck=1.00  15.4s
+T07 PARTIAL ANSWER  first_ok=0 final_ok=0 score=0.00 selfcheck=1.00  175.4s
+T08 ANSWER          first_ok=0 final_ok=0 score=0.99 selfcheck=1.00  26.8s
+R01 ANSWER          first_ok=1 final_ok=1 score=0.99 selfcheck=1.00  68.6s
+R02 ANSWER          first_ok=1 final_ok=1 score=1.00 selfcheck=1.00  27.7s
+R03 ABSTAIN         first_ok=1 final_ok=None score=0.06 selfcheck=1.00  81.4s
+R04 ANSWER          first_ok=1 final_ok=1 score=0.99 selfcheck=1.00  49.9s
+R05 ANSWER          first_ok=1 final_ok=1 score=0.39 selfcheck=1.00  185.1s
+R06 ABSTAIN         first_ok=1 final_ok=None score=0.00 selfcheck=1.00  154.4s
+R07 ABSTAIN         first_ok=1 final_ok=None score=0.07 selfcheck=1.00  153.6s
+R08 ANSWER          first_ok=1 final_ok=1 score=0.02 selfcheck=1.00  127.3s
+R09 ANSWER          first_ok=1 final_ok=1 score=1.00 selfcheck=1.00  59.8s
+R10 ABSTAIN         first_ok=1 final_ok=None score=0.02 selfcheck=1.00  101.9s
+C01 ABSTAIN         first_ok=1 final_ok=None score=0.50 selfcheck=0.99  59.1s
+C02 ABSTAIN         first_ok=0 final_ok=None score=0.02 selfcheck=0.96  161.5s
+C03 ABSTAIN         first_ok=1 final_ok=None score=0.31 selfcheck=0.99  72.7s
+C04 PARTIAL ANSWER  first_ok=1 final_ok=1 score=0.67 selfcheck=1.00  67.8s
+C05 ABSTAIN         first_ok=0 final_ok=None score=0.00 selfcheck=0.99  74.4s
+C06 ABSTAIN         first_ok=0 final_ok=None score=0.00 selfcheck=0.99  40.6s
+M01 ANSWER          first_ok=1 final_ok=1 score=0.41 selfcheck=1.00  53.3s
+M02 ABSTAIN         first_ok=1 final_ok=None score=0.00 selfcheck=1.00  60.1s
+M03 ABSTAIN         first_ok=1 final_ok=None score=0.01 selfcheck=1.00  82.6s
+M04 PARTIAL ANSWER  first_ok=1 final_ok=1 score=0.29 selfcheck=1.00  282.1s
+M05 ABSTAIN         first_ok=1 final_ok=None score=0.02 selfcheck=1.00  117.8s
+M06 ANSWER          first_ok=1 final_ok=1 score=1.00 selfcheck=1.00  61.7s
+U01 ABSTAIN         first_ok=None final_ok=None score=0.00 selfcheck=1.00  54.1s
+U02 ABSTAIN         first_ok=None final_ok=None score=0.00 selfcheck=0.99  89.8s
+U03 ABSTAIN         first_ok=None final_ok=None score=0.00 selfcheck=0.99  56.5s
+U04 ABSTAIN         first_ok=None final_ok=None score=0.00 selfcheck=0.99  48.1s
+U05 ABSTAIN         first_ok=None final_ok=None score=0.00 selfcheck=1.00  66.3s
+U06 ABSTAIN         first_ok=None final_ok=None score=0.00 selfcheck=0.06  36.8s
+U07 ABSTAIN         first_ok=None final_ok=None score=0.00 selfcheck=1.00  82.5s
+U08 ABSTAIN         first_ok=None final_ok=None score=0.00 selfcheck=0.04  43.2s
+U09 ANSWER          first_ok=None final_ok=None score=1.00 selfcheck=1.00  57.1s
+U10 ABSTAIN         first_ok=None final_ok=None score=0.00 selfcheck=1.00  80.7s
+U11 ABSTAIN         first_ok=None final_ok=None score=0.00 selfcheck=1.00  79.4s
+U12 ABSTAIN         first_ok=None final_ok=None score=0.00 selfcheck=1.00  84.2s
+{
+  "n_questions": 62,
+  "n_answerable": 50,
+  "n_unanswerable": 12,
+  "n_answerable_with_reference": 50,
+  "accuracy_without_verification": 0.72,
+  "status_counts": {
+    "ABSTAIN": 29,
+    "ANSWER": 27,
+    "PARTIAL ANSWER": 6
+  },
+  "status_counts_unanswerable": {
+    "ABSTAIN": 11,
+    "ANSWER": 1
+  },
+  "selective_accuracy_with_verification": 0.7812,
+  "wrong_answers_avoided": 7,
+  "correct_answers_lost": 11,
+  "retrieve_more_triggered": 42,
+  "fixed_by_retrieval": 1,
+  "broken_by_retrieval": 1,
+  "auroc_detect_wrong_first_answer": {
+    "verifier_score": 0.6736111111111112,
+    "llm_self_check": 0.7767857142857143
+  },
+  "decision_rules (first answers)": {
+    "no verification (answer unless the generator says not found)": {
+      "answered_answerable": 48,
+      "accuracy_of_answers_given (answerable)": 0.75,
+      "coverage (answerable answered)": 0.96,
+      "abstained_on_unanswerable": 0.1667,
+      "hallucinated_on_unanswerable": 10
+    },
+    "LLM self-check (answer if P(yes) >= 0.5)": {
+      "answered_answerable": 48,
+      "accuracy_of_answers_given (answerable)": 0.75,
+      "coverage (answerable answered)": 0.96,
+      "abstained_on_unanswerable": 0.1667,
+      "hallucinated_on_unanswerable": 10
+    },
+    "LLM self-check, same number answered as the verifier": {
+      "answered_answerable": 31,
+      "accuracy_of_answers_given (answerable)": 0.9032,
+      "coverage (answerable answered)": 0.62,
+      "abstained_on_unanswerable": 0.8333,
+      "hallucinated_on_unanswerable": 2
+    },
+    "verifier, first attempt accepted (decision = answer)": {
+      "answered_answerable": 19,
+      "accuracy_of_answers_given (answerable)": 0.7895,
+      "coverage (answerable answered)": 0.38,
+      "abstained_on_unanswerable": 0.9167,
+      "hallucinated_on_unanswerable": 1
+    },
+    "full loop (verifier + retrieve more + abstain)": {
+      "answered_answerable": 32,
+      "accuracy_of_answers_given (answerable)": 0.7812,
+      "coverage (answerable answered)": 0.64,
+      "abstained_on_unanswerable": 0.9167,
+      "hallucinated_on_unanswerable": 1
+    }
+  }
+}

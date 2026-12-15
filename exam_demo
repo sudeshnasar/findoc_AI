@@ -1,0 +1,12 @@
+cd C:\Users\sudes\Desktop\FinDoc_AI
+python src/retrieval.py verify
+python src/retrieval.py search "why did Intel gross margin decline in 2022" --method=bm25
+python src/retrieval.py search "why did Intel gross margin decline in 2022" --method=dense
+python src/retrieval.py search "why did Intel gross margin decline in 2022"
+python src/query_intent.py predict "how did AMD's profit change after buying Xilinx"
+python src/nli_contradiction.py predict "In 2023, Intel agreed with Tower Semiconductor to terminate the agreement to acquire Tower." "Intel completed its acquisition of Tower Semiconductor."
+python src/multistep.py ask "Who was Intel's CFO when the Tower Semiconductor deal was terminated?"
+python src/multistep.py ask --no-hop1 "Who was Intel's CFO when the Tower Semiconductor deal was terminated?"
+python src/evidence_intel.py compare "Diluted earnings per share was 1.74 dollars." NVDA FY2023 10-K "Diluted earnings per share was 0.174 dollars." NVDA FY2023 10-K
+python src/verify.py ask "What was NVIDIA's revenue in the third quarter of fiscal 2024?"
+python src/verify.py ask "Which had higher revenue in fiscal 2023, Intel or NVIDIA?"

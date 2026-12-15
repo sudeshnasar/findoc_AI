@@ -1,0 +1,254 @@
+﻿doc_id,ticker,title,rule_label,gold_label,reviewed
+10K-AMAT-5776a418e4d3,AMAT,APPLIED MATERIALS INC /DE Form 10-K for fiscal year 2021,annual_report,annual_report,1
+10K-AMAT-0d391effb5a1,AMAT,APPLIED MATERIALS INC /DE Form 10-K for fiscal year 2022,annual_report,annual_report,1
+10K-AMAT-e7904d6103fe,AMAT,APPLIED MATERIALS INC /DE Form 10-K for fiscal year 2023,annual_report,annual_report,1
+10K-AMAT-a5475e480aa8,AMAT,APPLIED MATERIALS INC /DE Form 10-K for fiscal year 2024,annual_report,annual_report,1
+10K-AMD-8a022dbb020f,AMD,ADVANCED MICRO DEVICES INC Form 10-K for fiscal year 2021,annual_report,annual_report,1
+10K-AMD-8f59f82f45d8,AMD,ADVANCED MICRO DEVICES INC Form 10-K for fiscal year 2022,annual_report,annual_report,1
+10K-AMD-f76fec8eeb28,AMD,ADVANCED MICRO DEVICES INC Form 10-K for fiscal year 2023,annual_report,annual_report,1
+10K-AMD-b532bda5075b,AMD,ADVANCED MICRO DEVICES INC Form 10-K for fiscal year 2024,annual_report,annual_report,1
+10K-AVGO-ceaf1a1668a2,AVGO,Broadcom Inc. Form 10-K for fiscal year 2021,annual_report,annual_report,1
+10K-AVGO-7005f4461417,AVGO,Broadcom Inc. Form 10-K for fiscal year 2022,annual_report,annual_report,1
+10K-AVGO-185a7a33b0c0,AVGO,Broadcom Inc. Form 10-K for fiscal year 2023,annual_report,annual_report,1
+10K-AVGO-34837ec73503,AVGO,Broadcom Inc. Form 10-K for fiscal year 2024,annual_report,annual_report,1
+10K-INTC-5f0e4b52f86f,INTC,INTEL CORP Form 10-K for fiscal year 2021,annual_report,annual_report,1
+10K-INTC-cf91ff60eeab,INTC,INTEL CORP Form 10-K for fiscal year 2022,annual_report,annual_report,1
+10K-INTC-d0a9ff95136f,INTC,INTEL CORP Form 10-K for fiscal year 2023,annual_report,annual_report,1
+10K-INTC-dea07ea1314f,INTC,INTEL CORP Form 10-K for fiscal year 2024,annual_report,annual_report,1
+10K-MU-488a234b8fef,MU,MICRON TECHNOLOGY INC Form 10-K for fiscal year 2021,annual_report,annual_report,1
+10K-MU-48a0cfcc5652,MU,MICRON TECHNOLOGY INC Form 10-K for fiscal year 2022,annual_report,annual_report,1
+10K-MU-5d4440b6b98a,MU,MICRON TECHNOLOGY INC Form 10-K for fiscal year 2023,annual_report,annual_report,1
+10K-MU-04afa1bca833,MU,MICRON TECHNOLOGY INC Form 10-K for fiscal year 2024,annual_report,annual_report,1
+10K-NVDA-30a86d66576b,NVDA,NVIDIA CORP Form 10-K for fiscal year 2021,annual_report,annual_report,1
+10K-NVDA-728cd3c81b66,NVDA,NVIDIA CORP Form 10-K for fiscal year 2022,annual_report,annual_report,1
+10K-NVDA-6ae1eb4b66bc,NVDA,NVIDIA CORP Form 10-K for fiscal year 2023,annual_report,annual_report,1
+10K-NVDA-c7d7eba2268e,NVDA,NVIDIA CORP Form 10-K for fiscal year 2024,annual_report,annual_report,1
+10K-QCOM-6203245725b0,QCOM,QUALCOMM INC/DE Form 10-K for fiscal year 2021,annual_report,annual_report,1
+10K-QCOM-90bed8889b45,QCOM,QUALCOMM INC/DE Form 10-K for fiscal year 2022,annual_report,annual_report,1
+10K-QCOM-52b9eb7d5391,QCOM,QUALCOMM INC/DE Form 10-K for fiscal year 2023,annual_report,annual_report,1
+10K-QCOM-c10a6bdc954f,QCOM,QUALCOMM INC/DE Form 10-K for fiscal year 2024,annual_report,annual_report,1
+10K-TXN-49842423ab1e,TXN,TEXAS INSTRUMENTS INC Form 10-K for fiscal year 2021,annual_report,annual_report,1
+10K-TXN-2d8ca030978a,TXN,TEXAS INSTRUMENTS INC Form 10-K for fiscal year 2022,annual_report,annual_report,1
+10K-TXN-a55dbdac5b7a,TXN,TEXAS INSTRUMENTS INC Form 10-K for fiscal year 2023,annual_report,annual_report,1
+10K-TXN-2ec583d46869,TXN,TEXAS INSTRUMENTS INC Form 10-K for fiscal year 2024,annual_report,annual_report,1
+PR-NVDA-fd2f26a513e4,NVDA,Q4FY21 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-3fc08f54d5fb,NVDA,Q1FY22 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-b42da7167195,NVDA,Q2FY22 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-debacbdee892,NVDA,Q3FY22 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-9b431b72fa36,NVDA,Q4FY22 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-29a90ec1e30a,NVDA,Q1FY23 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-5e5f0d2f927d,NVDA,Q2FY23 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-7288d1597abf,NVDA,Q3FY23 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-fa7fd5a6f3b9,NVDA,Q4FY23 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-e0371064da10,NVDA,Q1FY24 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-cd91a6058efd,NVDA,Q2FY24 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-c5ce9107c759,NVDA,Q3FY24 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-86de11957579,NVDA,Q4FY24 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-9d9759f927e1,NVDA,Q1FY25 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-e1e52dcb8c39,NVDA,Q2FY25 CFO COMMENTARY,cfo_commentary,cfo_commentary,1
+PR-NVDA-18026921e7d2,NVDA,CFO Commentary on Third Quarter Fiscal 2025 Results,cfo_commentary,cfo_commentary,1
+PR-AMD-7518d9c40b82,AMD,"FOURTH QUARTER AND FULL YEAR 2020 FINANCIAL RESULTS JANUARY 26, 2021",earnings_presentation,earnings_presentation,1
+PR-AMD-6e8a3115267f,AMD,"FIRST QUARTER 2021 FINANCIAL RESULTS APRIL 27, 2021",earnings_presentation,earnings_presentation,1
+PR-AMD-496daf86bde0,AMD,"SECOND QUARTER 2021 FINANCIAL RESULTS JULY 27, 2021",earnings_presentation,earnings_presentation,1
+PR-AMD-e503619dc0c3,AMD,"THIRD QUARTER 2021 FINANCIAL RESULTS OCTOBER 26, 2021",earnings_presentation,earnings_presentation,1
+PR-AMD-60e1623fc583,AMD,"FOURTH QUARTER AND FULL YEAR 2021 FINANCIAL RESULTS FEBRUARY 1, 2022",earnings_presentation,earnings_presentation,1
+PR-AMD-dab05751b47f,AMD,"FIRST QUARTER 2022 FINANCIAL RESULTS MAY 3, 2022",earnings_presentation,earnings_presentation,1
+PR-AMD-821e147a0024,AMD,"AMD FINANCIAL RESULTS Second Quarter 2022 August 2, 2022",earnings_presentation,earnings_presentation,1
+PR-AMD-a892196d8ec2,AMD,"AMD FINANCIAL RESULTS Third Quarter 2022 November 1, 2022",earnings_presentation,earnings_presentation,1
+PR-AMD-f40f371cae85,AMD,"AMD FINANCIAL RESULTS Fourth Quarter and Full Year 2022 January 31, 2023",earnings_presentation,earnings_presentation,1
+PR-AMD-f4a1f2f7ab2b,AMD,"AMD FINANCIAL RESULTS First Quarter 2023 May 2, 2023",earnings_presentation,earnings_presentation,1
+PR-AMD-354e51d65018,AMD,"AMD FINANCIAL RESULTS Second Quarter 2023 August 1, 2023",earnings_presentation,earnings_presentation,1
+PR-AMD-0b4ed3407882,AMD,"AMD FINANCIAL RESULTS Third Quarter 2023 October 31, 2023",earnings_presentation,earnings_presentation,1
+PR-AMD-ad0142ebe114,AMD,"AMD FINANCIAL RESULTS Fourth Quarter and Full Year 2023 January 30, 2024",earnings_presentation,earnings_presentation,1
+PR-AMD-62f51de6da4a,AMD,"AMD FINANCIAL RESULTS First Quarter 2024 April 30, 2024",earnings_presentation,earnings_presentation,1
+PR-AMD-dfd459266b1c,AMD,"AMD FINANCIAL RESULTS Second Quarter 2024 July 30, 2024",earnings_presentation,earnings_presentation,1
+PR-AMD-4e47d4f06ed9,AMD,"AMD FINANCIAL RESULTS Third Quarter 2024 October 29, 2024",earnings_presentation,earnings_presentation,1
+PR-AMAT-0a03699e5dfe,AMAT,APPLIED MATERIALS ANNOUNCES FIRST QUARTER 2021 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-d427e10d298f,AMAT,APPLIED MATERIALS ANNOUNCES SECOND QUARTER 2021 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-1f7ed32b7bb1,AMAT,APPLIED MATERIALS ANNOUNCES THIRD QUARTER 2021 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-a2d8faa88ed6,AMAT,APPLIED MATERIALS ANNOUNCES FOURTH QUARTER AND FISCAL YEAR 2021 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-5e73742a15a7,AMAT,APPLIED MATERIALS ANNOUNCES FIRST QUARTER 2022 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-1a9d34e6df7f,AMAT,APPLIED MATERIALS ANNOUNCES SECOND QUARTER 2022 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-f3446c855d94,AMAT,APPLIED MATERIALS ANNOUNCES THIRD QUARTER 2022 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-b9249764c05d,AMAT,APPLIED MATERIALS ANNOUNCES FOURTH QUARTER AND FISCAL YEAR 2022 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-45c7bae900d6,AMAT,APPLIED MATERIALS ANNOUNCES FIRST QUARTER 2023 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-58135f5af57d,AMAT,APPLIED MATERIALS ANNOUNCES SECOND QUARTER 2023 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-d08f2a91d8d5,AMAT,APPLIED MATERIALS ANNOUNCES THIRD QUARTER 2023 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-ce375de733e6,AMAT,APPLIED MATERIALS ANNOUNCES FOURTH QUARTER AND FISCAL YEAR 2023 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-6ae98623f322,AMAT,APPLIED MATERIALS ANNOUNCES FIRST QUARTER 2024 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-10128e57b6a4,AMAT,APPLIED MATERIALS ANNOUNCES SECOND QUARTER 2024 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-51be0ab9e552,AMAT,APPLIED MATERIALS ANNOUNCES THIRD QUARTER 2024 RESULTS,earnings_release,earnings_release,1
+PR-AMAT-d29152569e03,AMAT,APPLIED MATERIALS ANNOUNCES FOURTH QUARTER AND FISCAL YEAR 2024 RESULTS,earnings_release,earnings_release,1
+PR-AMD-8ca08559f759,AMD,AMD Reports Fourth Quarter and Full Year 2020 Financial Results,earnings_release,earnings_release,1
+PR-AMD-270d7e1ede32,AMD,AMD Reports First Quarter 2021 Financial Results,earnings_release,earnings_release,1
+PR-AMD-5bfed4ebb894,AMD,AMD Reports Second Quarter 2021 Financial Results,earnings_release,earnings_release,1
+PR-AMD-8a94d4db6851,AMD,AMD Reports Third Quarter 2021 Financial Results,earnings_release,earnings_release,1
+PR-AMD-04e9cb5967d2,AMD,AMD Reports Fourth Quarter and Full Year 2021 Financial Results,earnings_release,earnings_release,1
+PR-AMD-52268dacf43b,AMD,AMD Reports First Quarter 2022 Financial Results,earnings_release,earnings_release,1
+PR-AMD-96d57c3850bc,AMD,AMD Reports Second Quarter 2022 Financial Results,earnings_release,earnings_release,1
+PR-AMD-97db740376e4,AMD,AMD Announces Preliminary Third Quarter 2022 Financial Results,earnings_release,earnings_release,1
+PR-AMD-c98d699fbe83,AMD,AMD Reports Third Quarter 2022 Financial Results,earnings_release,earnings_release,1
+PR-AMD-6ed1ba6976a1,AMD,AMD Reports Fourth Quarter and Full Year 2022 Financial Results,earnings_release,earnings_release,1
+PR-AMD-af1090a30971,AMD,AMD Reports First Quarter 2023 Financial Results,earnings_release,earnings_release,1
+PR-AMD-cea82c3f11f6,AMD,AMD Reports Second Quarter 2023 Financial Results,earnings_release,earnings_release,1
+PR-AMD-c271df65d51a,AMD,AMD Reports Third Quarter 2023 Financial Results,earnings_release,earnings_release,1
+PR-AMD-43e7068fa6d3,AMD,AMD Reports Fourth Quarter and Full Year 2023 Financial Results,earnings_release,earnings_release,1
+PR-AMD-e37d81c66bb6,AMD,AMD Reports First Quarter 2024 Financial Results,earnings_release,earnings_release,1
+PR-AMD-8697d7fc644e,AMD,AMD Reports Second Quarter 2024 Financial Results,earnings_release,earnings_release,1
+PR-AMD-81ef14ed5742,AMD,AMD Reports Third Quarter 2024 Financial Results,earnings_release,earnings_release,1
+PR-AVGO-f0738c370555,AVGO,Broadcom Inc. Announces First Quarter Fiscal Year 2021 Financial Results and Quarterly Dividends,earnings_release,earnings_release,1
+PR-AVGO-fd023904c6a7,AVGO,Broadcom Inc. Announces Second Quarter Fiscal Year 2021 Financial Results and Quarterly Dividends,earnings_release,earnings_release,1
+PR-AVGO-4c1cead8b7ca,AVGO,Broadcom Inc. Announces Third Quarter Fiscal Year 2021 Financial Results and Quarterly Dividends,earnings_release,earnings_release,1
+PR-AVGO-d2fb105e2dbc,AVGO,Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2021 Financial Results and Quarterly Dividends,earnings_release,earnings_release,1
+PR-AVGO-1b0d3c635fed,AVGO,Broadcom Inc. Announces First Quarter Fiscal Year 2022 Financial Results and Quarterly Dividends,earnings_release,earnings_release,1
+PR-AVGO-4e15f0ad9e64,AVGO,Broadcom Inc. Announces Second Quarter Fiscal Year 2022 Financial Results and,earnings_release,earnings_release,1
+PR-AVGO-3c671fe94d9a,AVGO,Broadcom Inc. Announces Third Quarter Fiscal Year 2022 Financial Results and Quarterly Dividends,earnings_release,earnings_release,1
+PR-AVGO-b4640355c1fe,AVGO,Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2022 Financial Results and Quarterly Dividend,earnings_release,earnings_release,1
+PR-AVGO-6603fe0a2c29,AVGO,Broadcom Inc. Announces First Quarter Fiscal Year 2023 Financial Results and Quarterly Dividend,earnings_release,earnings_release,1
+PR-AVGO-cf5a6dffe8e6,AVGO,Broadcom Inc. Announces Second Quarter Fiscal Year 2023 Financial Results and Quarterly Dividend,earnings_release,earnings_release,1
+PR-AVGO-0009c10b6ddc,AVGO,Broadcom Inc. Announces Third Quarter Fiscal Year 2023 Financial Results and Quarterly Dividend,earnings_release,earnings_release,1
+PR-AVGO-afcf8c40cacb,AVGO,Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2023 Financial Results and Quarterly Dividend,earnings_release,earnings_release,1
+PR-AVGO-b6de1b9aff97,AVGO,Broadcom Inc. Announces First Quarter Fiscal Year 2024 Financial Results and Quarterly Dividend,earnings_release,earnings_release,1
+PR-AVGO-8d75d139817a,AVGO,Broadcom Inc. Announces Second Quarter Fiscal Year 2024 Financial Results and Quarterly Dividend,earnings_release,earnings_release,1
+PR-AVGO-e742979ff89b,AVGO,Broadcom Inc. Announces Third Quarter Fiscal Year 2024 Financial Results and Quarterly Dividend,earnings_release,earnings_release,1
+PR-AVGO-9a9ecee32a17,AVGO,Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2024 Financial Results and Quarterly Dividend,earnings_release,earnings_release,1
+PR-INTC-d661e68e5729,INTC,"News Release
+Intel Reports Fourth-Quarter and Full-Year 2020 Financial Results",earnings_release,earnings_release,1
+PR-INTC-1ef6408a2580,INTC,"News Release
+Intel Reports First-Quarter 2021 Financial Results",earnings_release,earnings_release,1
+PR-INTC-8f1575227cdb,INTC,"News Release
+Intel Reports Second-Quarter 2021 Financial Results",earnings_release,earnings_release,1
+PR-INTC-68d5d9d4e6ac,INTC,"News Release
+Intel Reports Third-Quarter 2021 Financial Results",earnings_release,earnings_release,1
+PR-INTC-a5a2a7c9e1ef,INTC,"News Release
+Intel Reports Fourth-Quarter and Full-Year 2021 Financial Results",earnings_release,earnings_release,1
+PR-INTC-60d4ced11808,INTC,"News Release
+Intel Reports First-Quarter 2022 Financial Results",earnings_release,earnings_release,1
+PR-INTC-27358b7ac0da,INTC,"News Release
+Intel Reports Second-Quarter 2022 Financial Results",earnings_release,earnings_release,1
+PR-INTC-92e4f68ae150,INTC,"News Release
+Intel Reports Third-Quarter 2022 Financial Results",earnings_release,earnings_release,1
+PR-INTC-6a7361e060a4,INTC,"News Release
+Intel Reports Fourth-Quarter and Full-Year 2022 Financial Results",earnings_release,earnings_release,1
+PR-INTC-6eb288130886,INTC,"News Release
+Intel Reports First-Quarter 2023 Financial Results",earnings_release,earnings_release,1
+PR-INTC-b25f8c5994de,INTC,"News Release
+Intel Reports Second-Quarter 2023 Financial Results",earnings_release,earnings_release,1
+PR-INTC-4d1719b4d7c4,INTC,"News Release
+Intel Reports Third-Quarter 2023 Financial Results",earnings_release,earnings_release,1
+PR-INTC-da420ae3ed21,INTC,"News Release
+Intel Reports Fourth-Quarter and Full-Year 2023 Financial Results",earnings_release,earnings_release,1
+PR-INTC-cda1824997b6,INTC,"News Release
+Intel Reports First-Quarter 2024 Financial Results",earnings_release,earnings_release,1
+PR-INTC-bbab5819be54,INTC,"News Release
+Intel Reports Second-Quarter 2024 Financial Results",earnings_release,earnings_release,1
+PR-INTC-18b519712fac,INTC,"News Release
+Intel Reports Third-Quarter 2024 Financial Results",earnings_release,earnings_release,1
+PR-MU-f4261a3ec37c,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-2598117c3d91,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-e8e3df8170fa,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-0d41a0d25059,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-f5cceb51d045,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-01f2410c9092,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-845496b139bf,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-368b1a1d7570,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-cde93442acfc,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-4c37ba50edf1,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-3cd82f9957a9,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-cd63feb26378,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-870829bf9b7b,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-93123aae8a80,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-f0c33adcd715,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-7b019e0e841b,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-MU-225deeb9d3c0,MU,"MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE",earnings_release,earnings_release,1
+PR-NVDA-303af43e59c9,NVDA,NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2021,earnings_release,earnings_release,1
+PR-NVDA-9d005714ecde,NVDA,NVIDIA Announces Financial Results for First Quarter Fiscal 2022,earnings_release,earnings_release,1
+PR-NVDA-45340007b72f,NVDA,NVIDIA Announces Financial Results for Second Quarter Fiscal 2022,earnings_release,earnings_release,1
+PR-NVDA-d81bd057ffe0,NVDA,NVIDIA Announces Financial Results for Third Quarter Fiscal 2022,earnings_release,earnings_release,1
+PR-NVDA-b31c3144e728,NVDA,NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2022,earnings_release,earnings_release,1
+PR-NVDA-95658e97077e,NVDA,NVIDIA Announces Financial Results for First Quarter Fiscal 2023,earnings_release,earnings_release,1
+PR-NVDA-2ff8e24275cf,NVDA,NVIDIA Announces Preliminary Financial Results for Second Quarter Fiscal 2023,earnings_release,earnings_release,1
+PR-NVDA-0cb35b52ee6a,NVDA,NVIDIA Announces Financial Results for Second Quarter Fiscal 2023,earnings_release,earnings_release,1
+PR-NVDA-0bf2ffee6e1e,NVDA,NVIDIA Announces Financial Results for Third Quarter Fiscal 2023,earnings_release,earnings_release,1
+PR-NVDA-e8b549d53f90,NVDA,NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2023,earnings_release,earnings_release,1
+PR-NVDA-e0672f89be8f,NVDA,NVIDIA Announces Financial Results for First Quarter Fiscal 2024,earnings_release,earnings_release,1
+PR-NVDA-c385958ab7e3,NVDA,NVIDIA Announces Financial Results for Second Quarter Fiscal 2024,earnings_release,earnings_release,1
+PR-NVDA-36c9f6609669,NVDA,NVIDIA Announces Financial Results for Third Quarter Fiscal 2024,earnings_release,earnings_release,1
+PR-NVDA-00cf20c7df29,NVDA,NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2024,earnings_release,earnings_release,1
+PR-NVDA-ae8735d7fbf2,NVDA,NVIDIA Announces Financial Results for First Quarter Fiscal 2025,earnings_release,earnings_release,1
+PR-NVDA-8de92790b799,NVDA,NVIDIA Announces Financial Results for Second Quarter Fiscal 2025,earnings_release,earnings_release,1
+PR-NVDA-831f87fb47e7,NVDA,NVIDIA Announces Financial Results for Third Quarter Fiscal 2025,earnings_release,earnings_release,1
+PR-QCOM-5bf82b00edb1,QCOM,Qualcomm Announces First Quarter Fiscal 2021 Results,earnings_release,earnings_release,1
+PR-QCOM-001539d0c0de,QCOM,Qualcomm Announces Second Quarter Fiscal 2021 Results,earnings_release,earnings_release,1
+PR-QCOM-61276f8ed9d5,QCOM,Qualcomm Announces Third Quarter Fiscal 2021 Results,earnings_release,earnings_release,1
+PR-QCOM-9d6386662410,QCOM,Qualcomm Announces Fourth Quarter and Fiscal 2021 Results,earnings_release,earnings_release,1
+PR-QCOM-c7b2b3f4b68b,QCOM,Qualcomm Announces First Quarter Fiscal 2022 Results,earnings_release,earnings_release,1
+PR-QCOM-4b9ff306ccd9,QCOM,Qualcomm Announces Second Quarter Fiscal 2022 Results,earnings_release,earnings_release,1
+PR-QCOM-01babeeb22f0,QCOM,Qualcomm Announces Third Quarter Fiscal 2022 Results,earnings_release,earnings_release,1
+PR-QCOM-4806b8ef5064,QCOM,Qualcomm Announces Fourth Quarter and Fiscal 2022 Results,earnings_release,earnings_release,1
+PR-QCOM-ba423f45dc48,QCOM,Qualcomm Announces First Quarter Fiscal 2023 Results,earnings_release,earnings_release,1
+PR-QCOM-7325ebd63965,QCOM,Qualcomm Announces Second Quarter Fiscal 2023 Results,earnings_release,earnings_release,1
+PR-QCOM-1ff25428c6fc,QCOM,Qualcomm Announces Third Quarter Fiscal 2023 Results,earnings_release,earnings_release,1
+PR-QCOM-f04d0b7a3f2a,QCOM,Qualcomm Announces Fourth Quarter and Fiscal 2023 Results,earnings_release,earnings_release,1
+PR-QCOM-b0f6e912aba7,QCOM,Qualcomm Announces First Quarter Fiscal 2024 Results,earnings_release,earnings_release,1
+PR-QCOM-4ef921a5a3b2,QCOM,Qualcomm Announces Second Quarter Fiscal 2024 Results,earnings_release,earnings_release,1
+PR-QCOM-7c035ccd4878,QCOM,Qualcomm Announces Third Quarter Fiscal 2024 Results,earnings_release,earnings_release,1
+PR-QCOM-ba5a7ccab637,QCOM,Qualcomm Announces Fourth Quarter and Fiscal 2024 Results,earnings_release,earnings_release,1
+PR-TXN-a888fad65ccd,TXN,TI reports Q4 2020 and 2020 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-4a2a69dc84e2,TXN,TI reports first quarter 2021 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-434d43199d97,TXN,TI reports second quarter 2021 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-4fe2e2040e68,TXN,TI reports third quarter 2021 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-f3bce147d544,TXN,TI reports Q4 2021 and 2021 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-1a7e208531d1,TXN,TI reports first quarter 2022 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-2c660c0f4039,TXN,TI reports second quarter 2022 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-bcb563d4a749,TXN,TI reports third quarter 2022 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-69d2e14ab34c,TXN,TI reports Q4 2022 and 2022 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-281fe15370ea,TXN,TI reports first quarter 2023 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-e9f4ebe27fe2,TXN,TI reports second quarter 2023 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-bba2efcf846d,TXN,TI reports third quarter 2023 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-fb81bb7c37d9,TXN,TI reports Q4 2023 and 2023 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-b7377ee4c849,TXN,TI reports first quarter 2024 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-1e2d4cf0fafd,TXN,TI reports second quarter 2024 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-TXN-fe7d2f147fe0,TXN,TI reports third quarter 2024 financial results and shareholder returns,earnings_release,earnings_release,1
+PR-AMAT-7ba55d12153b,AMAT,Applied Materials Revises Fourth Quarter of Fiscal 2022 Business Outlook,guidance_update,guidance_update,1
+PR-INTC-bc15d0f84ab5,INTC,Update and Full-year Business Outlook,guidance_update,guidance_update,1
+PR-MU-213ef32473ef,MU,Micron Updates Second Quarter Fiscal 2021 Guidance,guidance_update,guidance_update,1
+PR-MU-464dd9c1350b,MU,Micron Updates First Quarter Fiscal 2024 Guidance,guidance_update,guidance_update,1
+PR-NVDA-d39066c64c86,NVDA,NVIDIA Announces First Quarter Fiscal 2022 Revenue Tracking Above Outlook,guidance_update,guidance_update,1
+PR-AMAT-0eb5361cce18,AMAT,Applied Materials Announces Update on Kokusai Electric Acquisition Agreement,other,other,1
+PR-AMAT-3fd617d75dd1,AMAT,Applied Materials Announces Executive Change,other,other,1
+PR-AMD-e1ba38715fe8,AMD,AMD Receives All Necessary Approvals for Proposed Acquisition of Xilinx,other,other,1
+PR-AMD-2ea205f274d7,AMD,AMD Completes Acquisition of Xilinx,other,other,1
+PR-AMD-2f2af2426ed2,AMD,Announces Senior Notes Offering,other,other,1
+PR-AMD-47debfe9a14c,AMD,Announces Pricing of Senior Notes Offering,other,other,1
+PR-AMD-7a1492fc82db,AMD,AMD Announces CFO Transition,other,other,1
+PR-AMD-25c537df98c4,AMD,AMD to Significantly Expand Data Center AI Systems Capabilities with Acquisition of Hyperscale Solutions Provider ZT Systems,other,other,1
+PR-AVGO-d1515495656b,AVGO,Broadcom Inc. Announces Pricing of Private Offering of Senior Notes,other,other,1
+PR-AVGO-27c197d75dbd,AVGO,Broadcom Inc. Announces Early Results of Previously Announced Debt Tender Offers,other,other,1
+PR-AVGO-361695121c3a,AVGO,Broadcom Inc. Announces Expiration and Final Results of Previously Announced Debt Tender Offers and,other,other,1
+PR-AVGO-95192b359d71,AVGO,Broadcom Inc. Announces Commencement of Private Offering of Senior Notes,other,other,1
+PR-AVGO-b4ae34b09ae1,AVGO,Broadcom Inc. Announces Pricing of Private Offering of Senior Notes,other,other,1
+PR-AVGO-275c7ac84f65,AVGO,Broadcom to Acquire VMware for Approximately $61 Billion in Cash and Stock,other,other,1
+PR-AVGO-13fd7b6cca5f,AVGO,Broadcom to Acquire VMware Investor,other,other,1
+PR-AVGO-66d6e6c6cf70,AVGO,Broadcom Completes Acquisition of VMware,other,other,1
+PR-INTC-b3cc42ffccf8,INTC,Intel Appoints Tech Industry Leader Pat Gelsinger as New CEO,other,other,1
+PR-INTC-65b78603b36d,INTC,Intel CEO Pat Gelsinger Announces IDM 2.0 Strategy,other,other,1
+PR-INTC-0ce0fcb301cd,INTC,Intel Accelerates Process and Packaging Innovations,other,other,1
+PR-INTC-2d9e54e731be,INTC,Intel Sells SSD Business and Dalian Facility to SK hynix,other,other,1
+PR-INTC-2d10d464570c,INTC,Intel to Acquire Tower Semiconductor for $5.4 Billion,other,other,1
+PR-INTC-7e4bc749a0e6,INTC,Intel Highlights 2022 and Long-Term Growth Strategy at Investor Meeting,other,other,1
+PR-INTC-2ce6335031ce,INTC,"Words such as anticipate, expect, intend, goal, plans, believe, seek, estimate, continue,“ “committed,” “on-track,” ”positioned,” “ramp,” “momentum,” “roadmap,”",other,other,1
+PR-INTC-e039f1f0dbd9,INTC,"Words such as anticipate, expect, intend, goal, plans, believe, seek, estimate, continue,“ “committed,” “on-track,” ”positioned,” “ramp,” “momentum,” “roadmap,”",other,other,1
+PR-INTC-af4ab6cdf7a8,INTC,"Words such as anticipate, expect, intend, goal, plans, believe, seek, estimate, continue,“ “committed,” “on-track,” ”positioned,” “ramp,” “momentum,” “roadmap,”",other,other,1
+PR-INTC-6f4bebb3d4fe,INTC,"Words such as anticipate, expect, intend, goal, plans, believe, seek, estimate, continue,“ “committed,” “on-track,” ”positioned,” “ramp,” “momentum,” “roadmap,”",other,other,1
+PR-INTC-c1475b2f5157,INTC,"Intel Advances Smart Capital, Introduces",other,other,1
+PR-INTC-f05cabd1cb95,INTC,Intel Announces Termination of Tower Semiconductor Acquisition,other,other,1
+PR-INTC-bdef2fba62ca,INTC,Intel Announces Intent to Operate Programmable Solutions Group as Standalone Business Under Leadership of Sandra Rivera,other,other,1
+PR-INTC-71cb97fb5cec,INTC,Intel and Apollo Agree to Joint Venture Related to Intel’s Fab 34 in Ireland,other,other,1
+PR-MU-22dfd02b92ef,MU,Micron Appoints Linnie Haynesworth to Its Board of Directors,other,other,1
+PR-MU-ffe8111e78e6,MU,Micron Updates Data Center Portfolio Strategy to Address Growing Opportunity for Memory and Storage Hierarchy Innovation,other,other,1
+PR-MU-9608b02db58e,MU,Micron Initiates a Quarterly Cash Dividend,other,other,1
+PR-MU-c40a1610e4c1,MU,Announces CFO Transition,other,other,1
+PR-MU-32e7ed969154,MU,Micron Announces Further Actions to,other,other,1
+PR-NVDA-fcbcae8cc4a6,NVDA,"NVIDIA Announces Four-for-One Stock Split,",other,other,1
+PR-TXN-025350add1b3,TXN,TI to return more cash to owners with 8% dividend increase and authorization for additional $15 billion in share repurchases,other,other,1

@@ -1,0 +1,155 @@
+
+===== ann =====
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 3332.59it/s]
+{'index': 'IVF (from scratch)', 'nlist': 64, 'nprobe': 1, 'vectors_scanned_%': np.float64(2.2), 'recall@10_vs_exact': 0.6433, 'hit@1': 0.24, 'hit@5': 0.6, 'hit@10': 0.72, 'mrr@10': 0.3873, 'query_ms_median': 0.0, 'build_s': 0.3}
+{'index': 'IVF (from scratch)', 'nlist': 64, 'nprobe': 2, 'vectors_scanned_%': np.float64(4.3), 'recall@10_vs_exact': 0.815, 'hit@1': 0.26, 'hit@5': 0.66, 'hit@10': 0.8, 'mrr@10': 0.4224, 'query_ms_median': 0.0, 'build_s': 0.3}
+{'index': 'IVF (from scratch)', 'nlist': 64, 'nprobe': 4, 'vectors_scanned_%': np.float64(7.9), 'recall@10_vs_exact': 0.9283, 'hit@1': 0.28, 'hit@5': 0.62, 'hit@10': 0.82, 'mrr@10': 0.4368, 'query_ms_median': 0.0, 'build_s': 0.3}
+{'index': 'IVF (from scratch)', 'nlist': 64, 'nprobe': 8, 'vectors_scanned_%': np.float64(14.1), 'recall@10_vs_exact': 0.9967, 'hit@1': 0.32, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4526, 'query_ms_median': 0.0, 'build_s': 0.3}
+{'index': 'IVF (from scratch)', 'nlist': 64, 'nprobe': 16, 'vectors_scanned_%': np.float64(26.1), 'recall@10_vs_exact': 0.9983, 'hit@1': 0.32, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4526, 'query_ms_median': 0.0, 'build_s': 0.3}
+{'index': 'IVF (from scratch)', 'nlist': 64, 'nprobe': 32, 'vectors_scanned_%': np.float64(51.0), 'recall@10_vs_exact': 0.9983, 'hit@1': 0.32, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4526, 'query_ms_median': 14.51, 'build_s': 0.3}
+{'index': 'IVF (from scratch)', 'nlist': 128, 'nprobe': 1, 'vectors_scanned_%': np.float64(0.9), 'recall@10_vs_exact': 0.555, 'hit@1': 0.3, 'hit@5': 0.58, 'hit@10': 0.7, 'mrr@10': 0.4014, 'query_ms_median': 0.0, 'build_s': 0.5}
+{'index': 'IVF (from scratch)', 'nlist': 128, 'nprobe': 2, 'vectors_scanned_%': np.float64(1.8), 'recall@10_vs_exact': 0.76, 'hit@1': 0.28, 'hit@5': 0.64, 'hit@10': 0.8, 'mrr@10': 0.4269, 'query_ms_median': 0.0, 'build_s': 0.5}
+{'index': 'IVF (from scratch)', 'nlist': 128, 'nprobe': 4, 'vectors_scanned_%': np.float64(3.7), 'recall@10_vs_exact': 0.9033, 'hit@1': 0.28, 'hit@5': 0.62, 'hit@10': 0.8, 'mrr@10': 0.4238, 'query_ms_median': 0.0, 'build_s': 0.5}
+{'index': 'IVF (from scratch)', 'nlist': 128, 'nprobe': 8, 'vectors_scanned_%': np.float64(7.0), 'recall@10_vs_exact': 0.9667, 'hit@1': 0.3, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4393, 'query_ms_median': 0.0, 'build_s': 0.5}
+{'index': 'IVF (from scratch)', 'nlist': 128, 'nprobe': 16, 'vectors_scanned_%': np.float64(13.3), 'recall@10_vs_exact': 0.9867, 'hit@1': 0.3, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4376, 'query_ms_median': 0.0, 'build_s': 0.5}
+{'index': 'IVF (from scratch)', 'nlist': 128, 'nprobe': 32, 'vectors_scanned_%': np.float64(26.4), 'recall@10_vs_exact': 0.99, 'hit@1': 0.32, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4526, 'query_ms_median': 0.0, 'build_s': 0.5}
+{'index': 'IVF (from scratch)', 'nlist': 256, 'nprobe': 1, 'vectors_scanned_%': np.float64(0.5), 'recall@10_vs_exact': 0.5367, 'hit@1': 0.26, 'hit@5': 0.5, 'hit@10': 0.66, 'mrr@10': 0.3602, 'query_ms_median': 0.0, 'build_s': 0.9}
+{'index': 'IVF (from scratch)', 'nlist': 256, 'nprobe': 2, 'vectors_scanned_%': np.float64(0.9), 'recall@10_vs_exact': 0.7283, 'hit@1': 0.3, 'hit@5': 0.64, 'hit@10': 0.78, 'mrr@10': 0.4366, 'query_ms_median': 0.0, 'build_s': 0.9}
+{'index': 'IVF (from scratch)', 'nlist': 256, 'nprobe': 4, 'vectors_scanned_%': np.float64(1.9), 'recall@10_vs_exact': 0.8717, 'hit@1': 0.28, 'hit@5': 0.64, 'hit@10': 0.78, 'mrr@10': 0.4194, 'query_ms_median': 0.0, 'build_s': 0.9}
+{'index': 'IVF (from scratch)', 'nlist': 256, 'nprobe': 8, 'vectors_scanned_%': np.float64(3.7), 'recall@10_vs_exact': 0.955, 'hit@1': 0.3, 'hit@5': 0.66, 'hit@10': 0.84, 'mrr@10': 0.4383, 'query_ms_median': 0.0, 'build_s': 0.9}
+{'index': 'IVF (from scratch)', 'nlist': 256, 'nprobe': 16, 'vectors_scanned_%': np.float64(6.9), 'recall@10_vs_exact': 0.9733, 'hit@1': 0.3, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4366, 'query_ms_median': 0.0, 'build_s': 0.9}
+{'index': 'IVF (from scratch)', 'nlist': 256, 'nprobe': 32, 'vectors_scanned_%': np.float64(13.5), 'recall@10_vs_exact': 0.9933, 'hit@1': 0.32, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4526, 'query_ms_median': 0.0, 'build_s': 0.9}
+              index  nlist  nprobe  vectors_scanned_%  recall@10_vs_exact  hit@1  hit@5  hit@10  mrr@10  query_ms_median  build_s
+exact (brute force)    NaN     NaN              100.0              1.0000   0.32   0.64    0.84  0.4526             0.00      0.0
+ IVF (from scratch)   64.0     1.0                2.2              0.6433   0.24   0.60    0.72  0.3873             0.00      0.3
+ IVF (from scratch)   64.0     2.0                4.3              0.8150   0.26   0.66    0.80  0.4224             0.00      0.3
+ IVF (from scratch)   64.0     4.0                7.9              0.9283   0.28   0.62    0.82  0.4368             0.00      0.3
+ IVF (from scratch)   64.0     8.0               14.1              0.9967   0.32   0.64    0.84  0.4526             0.00      0.3
+ IVF (from scratch)   64.0    16.0               26.1              0.9983   0.32   0.64    0.84  0.4526             0.00      0.3
+ IVF (from scratch)   64.0    32.0               51.0              0.9983   0.32   0.64    0.84  0.4526            14.51      0.3
+ IVF (from scratch)  128.0     1.0                0.9              0.5550   0.30   0.58    0.70  0.4014             0.00      0.5
+ IVF (from scratch)  128.0     2.0                1.8              0.7600   0.28   0.64    0.80  0.4269             0.00      0.5
+ IVF (from scratch)  128.0     4.0                3.7              0.9033   0.28   0.62    0.80  0.4238             0.00      0.5
+ IVF (from scratch)  128.0     8.0                7.0              0.9667   0.30   0.64    0.84  0.4393             0.00      0.5
+ IVF (from scratch)  128.0    16.0               13.3              0.9867   0.30   0.64    0.84  0.4376             0.00      0.5
+ IVF (from scratch)  128.0    32.0               26.4              0.9900   0.32   0.64    0.84  0.4526             0.00      0.5
+ IVF (from scratch)  256.0     1.0                0.5              0.5367   0.26   0.50    0.66  0.3602             0.00      0.9
+ IVF (from scratch)  256.0     2.0                0.9              0.7283   0.30   0.64    0.78  0.4366             0.00      0.9
+ IVF (from scratch)  256.0     4.0                1.9              0.8717   0.28   0.64    0.78  0.4194             0.00      0.9
+ IVF (from scratch)  256.0     8.0                3.7              0.9550   0.30   0.66    0.84  0.4383             0.00      0.9
+ IVF (from scratch)  256.0    16.0                6.9              0.9733   0.30   0.64    0.84  0.4366             0.00      0.9
+ IVF (from scratch)  256.0    32.0               13.5              0.9933   0.32   0.64    0.84  0.4526             0.00      0.9
+===== ann done in 30s
+
+===== depth =====
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 3443.13it/s]
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   6%|▌         | 17/290 [00:00<00:01, 141.20it/s]Loading weights:  15%|█▌        | 44/290 [00:00<00:01, 194.77it/s]Loading weights:  22%|██▏       | 64/290 [00:00<00:01, 189.32it/s]Loading weights:  29%|██▊       | 83/290 [00:00<00:01, 174.14it/s]Loading weights:  35%|███▍      | 101/290 [00:00<00:01, 175.81it/s]Loading weights:  41%|████      | 119/290 [00:00<00:01, 152.42it/s]Loading weights:  47%|████▋     | 136/290 [00:00<00:01, 144.11it/s]Loading weights:  55%|█████▌    | 160/290 [00:00<00:00, 165.96it/s]Loading weights:  62%|██████▏   | 180/290 [00:01<00:00, 165.09it/s]Loading weights:  68%|██████▊   | 197/290 [00:01<00:00, 160.70it/s]Loading weights:  75%|███████▍  | 217/290 [00:01<00:00, 168.59it/s]Loading weights:  82%|████████▏ | 239/290 [00:01<00:00, 168.31it/s]Loading weights:  89%|████████▊ | 257/290 [00:01<00:00, 170.81it/s]Loading weights:  95%|█████████▌| 276/290 [00:01<00:00, 168.97it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 173.85it/s]
+  k=1 E01 ok=0 350tok 9.5s
+  k=1 E03 ok=1 313tok 9.3s
+  k=1 E05 ok=1 301tok 16.3s
+  k=1 E07 ok=1 316tok 6.7s
+  k=1 E09 ok=1 329tok 17.7s
+  k=1 N01 ok=0 397tok 14.8s
+  k=1 N03 ok=0 419tok 10.4s
+  k=1 N05 ok=1 395tok 9.2s
+  k=1 N07 ok=0 391tok 7.0s
+  k=1 N09 ok=0 425tok 8.3s
+  k=1 T01 ok=0 445tok 11.0s
+  k=1 T03 ok=0 397tok 14.8s
+  k=1 T05 ok=0 395tok 13.0s
+  k=1 T07 ok=0 379tok 20.6s
+  k=1 R01 ok=0 354tok 5.0s
+  k=1 R03 ok=1 355tok 12.0s
+  k=1 R05 ok=0 362tok 8.1s
+  k=1 R07 ok=1 320tok 7.6s
+  k=1 R09 ok=1 347tok 5.7s
+  k=1 C01 ok=1 378tok 12.2s
+  k=1 C03 ok=0 400tok 14.2s
+  k=1 C05 ok=0 381tok 11.2s
+  k=1 M01 ok=1 363tok 10.0s
+  k=1 M03 ok=1 357tok 6.8s
+  k=1 M05 ok=1 441tok 9.9s
+  k=3 E01 ok=0 870tok 15.7s
+  k=3 E03 ok=1 851tok 12.7s
+  k=3 E05 ok=1 778tok 30.8s
+  k=3 E07 ok=1 772tok 14.8s
+  k=3 E09 ok=1 806tok 15.1s
+  k=3 N01 ok=1 1037tok 21.9s
+  k=3 N03 ok=1 1158tok 19.5s
+  k=3 N05 ok=1 989tok 22.2s
+  k=3 N07 ok=0 1026tok 14.2s
+  k=3 N09 ok=0 1040tok 15.3s
+  k=3 T01 ok=0 1176tok 18.2s
+  k=3 T03 ok=0 955tok 13.8s
+  k=3 T05 ok=0 1092tok 19.0s
+  k=3 T07 ok=0 991tok 25.8s
+  k=3 R01 ok=1 848tok 13.3s
+  k=3 R03 ok=1 843tok 17.9s
+  k=3 R05 ok=0 891tok 13.2s
+  k=3 R07 ok=1 824tok 13.5s
+  k=3 R09 ok=1 1035tok 12.9s
+  k=3 C01 ok=1 908tok 16.6s
+  k=3 C03 ok=0 996tok 20.5s
+  k=3 C05 ok=0 932tok 14.8s
+  k=3 M01 ok=1 908tok 12.9s
+  k=3 M03 ok=1 950tok 12.9s
+  k=3 M05 ok=1 1111tok 17.0s
+  k=5 E01 ok=1 1404tok 24.4s
+  k=5 E03 ok=1 1379tok 26.0s
+  k=5 E05 ok=1 1300tok 37.6s
+  k=5 E07 ok=1 1242tok 22.3s
+  k=5 E09 ok=0 1297tok 14.2s
+  k=5 N01 ok=1 1654tok 27.3s
+  k=5 N03 ok=1 2055tok 26.4s
+  k=5 N05 ok=1 1585tok 21.2s
+  k=5 N07 ok=0 1708tok 21.4s
+  k=5 N09 ok=0 1613tok 21.6s
+  k=5 T01 ok=0 1838tok 26.3s
+  k=5 T03 ok=0 1489tok 20.0s
+  k=5 T05 ok=1 1797tok 31.5s
+  k=5 T07 ok=0 1606tok 27.9s
+  k=5 R01 ok=1 1344tok 19.3s
+  k=5 R03 ok=1 1327tok 22.2s
+  k=5 R05 ok=1 1394tok 16.9s
+  k=5 R07 ok=1 1330tok 14.2s
+  k=5 R09 ok=1 1654tok 13.4s
+  k=5 C01 ok=1 1483tok 18.6s
+  k=5 C03 ok=1 1603tok 25.9s
+  k=5 C05 ok=0 1451tok 29.3s
+  k=5 M01 ok=1 1495tok 17.9s
+  k=5 M03 ok=1 1504tok 13.8s
+  k=5 M05 ok=1 1792tok 17.6s
+  k=10 E01 ok=1 2647tok 42.3s
+  k=10 E03 ok=1 2696tok 28.2s
+  k=10 E05 ok=1 2664tok 32.3s
+  k=10 E07 ok=1 2618tok 27.5s
+  k=10 E09 ok=1 2577tok 37.6s
+  k=10 N01 ok=1 3060tok 44.0s
+  k=10 N03 ok=1 3820tok 49.6s
+  k=10 N05 ok=1 3050tok 29.8s
+  k=10 N07 ok=0 3234tok 27.1s
+  k=10 N09 ok=0 3097tok 30.7s
+  k=10 T01 ok=0 3507tok 33.1s
+  k=10 T03 ok=0 2847tok 29.6s
+  k=10 T05 ok=1 3387tok 36.0s
+  k=10 T07 ok=0 2982tok 30.9s
+  k=10 R01 ok=1 2677tok 47.2s
+  k=10 R03 ok=1 2566tok 41.4s
+  k=10 R05 ok=1 2552tok 30.1s
+  k=10 R07 ok=1 2567tok 27.8s
+  k=10 R09 ok=1 3180tok 24.9s
+  k=10 C01 ok=1 2958tok 28.3s
+  k=10 C03 ok=1 3203tok 26.5s
+  k=10 C05 ok=0 2981tok 24.0s
+  k=10 M01 ok=1 3078tok 27.0s
+  k=10 M03 ok=1 2749tok 20.2s
+  k=10 M05 ok=0 3253tok 25.3s
+ k  evidence_in_context  n  accuracy  said_not_found  prompt_tokens_mean  latency_s_median  latency_s_p90  tokens_per_s
+ 1                 0.40 25      0.48               1                 372              9.96          15.68          3.37
+ 3                 0.64 25      0.60               0                 951             15.28          22.12          1.97
+ 5                 0.76 25      0.72               1                1534             21.56          28.73          1.60
+10                 0.80 25      0.72               0                2958             29.80          43.33          1.25
+===== depth done in 2066s
+
+===== context =====
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2197.65it/s]

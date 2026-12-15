@@ -1,0 +1,4 @@
+﻿model,params_m,load_s,ram_mb_approx,n,accuracy,said_not_found,prompt_tokens_mean,latency_s_median,latency_s_p90,tokens_per_s
+flan-t5-small (77M),77,0.8,319,25,0.2,0,1504,1.37,1.95,8.54
+Qwen2.5-0.5B,494,2.3,1942,25,0.72,1,1534,14.28,19.12,2.42
+Qwen2.5-1.5B,1544,7.3,4253,25,0.56,6,1534,46.88,66.54,0.71

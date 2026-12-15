@@ -1,0 +1,181 @@
+{
+  "n_queries": 60,
+  "k": 10,
+  "label_sources": {
+    "auto": 3007,
+    "ai (Claude, from chunk text)": 34,
+    "user": 16
+  },
+  "overall": {
+    "bm25": {
+      "hit@1": 0.6167,
+      "hit@5": 0.8333,
+      "mrr@10": 0.7097,
+      "ndcg@10": 0.5843,
+      "p@5": 0.5867,
+      "latency_ms_median": 13.5078
+    },
+    "dense": {
+      "hit@1": 0.3167,
+      "hit@5": 0.6,
+      "mrr@10": 0.4411,
+      "ndcg@10": 0.3783,
+      "p@5": 0.43,
+      "latency_ms_median": 31.244
+    },
+    "structured": {
+      "hit@1": 0.3,
+      "hit@5": 0.4667,
+      "mrr@10": 0.3705,
+      "ndcg@10": 0.2186,
+      "p@5": 0.2533,
+      "latency_ms_median": 83.1687
+    },
+    "bm25+dense": {
+      "hit@1": 0.55,
+      "hit@5": 0.7667,
+      "mrr@10": 0.6392,
+      "ndcg@10": 0.526,
+      "p@5": 0.53,
+      "latency_ms_median": 62.8903
+    },
+    "rrf_all": {
+      "hit@1": 0.5333,
+      "hit@5": 0.85,
+      "mrr@10": 0.6585,
+      "ndcg@10": 0.5089,
+      "p@5": 0.5367,
+      "latency_ms_median": 109.4798
+    },
+    "auto": {
+      "hit@1": 0.55,
+      "hit@5": 0.8167,
+      "mrr@10": 0.6614,
+      "ndcg@10": 0.5135,
+      "p@5": 0.54,
+      "latency_ms_median": 105.4333
+    },
+    "bm25_nofilter": {
+      "hit@1": 0.6,
+      "hit@5": 0.8,
+      "mrr@10": 0.6808,
+      "ndcg@10": 0.5631,
+      "p@5": 0.56,
+      "latency_ms_median": 8.1681
+    },
+    "dense_nofilter": {
+      "hit@1": 0.3167,
+      "hit@5": 0.6,
+      "mrr@10": 0.4411,
+      "ndcg@10": 0.3783,
+      "p@5": 0.43,
+      "latency_ms_median": 27.6655
+    }
+  },
+  "mrr_by_query_type": {
+    "comparison": {
+      "bm25": 0.2333,
+      "dense": 0.3505,
+      "structured": 0.4643,
+      "bm25+dense": 0.2321,
+      "rrf_all": 0.5,
+      "auto": 0.4544,
+      "bm25_nofilter": 0.1667,
+      "dense_nofilter": 0.3505
+    },
+    "exact": {
+      "bm25": 0.9333,
+      "dense": 0.7333,
+      "structured": 0.2,
+      "bm25+dense": 0.9333,
+      "rrf_all": 0.8583,
+      "auto": 1.0,
+      "bm25_nofilter": 0.9333,
+      "dense_nofilter": 0.7333
+    },
+    "multihop": {
+      "bm25": 0.875,
+      "dense": 0.7278,
+      "structured": 0.2,
+      "bm25+dense": 0.8889,
+      "rrf_all": 0.9167,
+      "auto": 0.75,
+      "bm25_nofilter": 0.875,
+      "dense_nofilter": 0.7278
+    },
+    "numeric": {
+      "bm25": 0.76,
+      "dense": 0.1575,
+      "structured": 0.7268,
+      "bm25+dense": 0.4993,
+      "rrf_all": 0.5476,
+      "auto": 0.5593,
+      "bm25_nofilter": 0.76,
+      "dense_nofilter": 0.1575
+    },
+    "relationship": {
+      "bm25": 0.8,
+      "dense": 0.5111,
+      "structured": 0.7833,
+      "bm25+dense": 0.7167,
+      "rrf_all": 0.82,
+      "auto": 0.8033,
+      "bm25_nofilter": 0.8,
+      "dense_nofilter": 0.5111
+    },
+    "semantic": {
+      "bm25": 0.65,
+      "dense": 0.4917,
+      "structured": 0.0,
+      "bm25+dense": 0.7,
+      "rrf_all": 0.5,
+      "auto": 0.5333,
+      "bm25_nofilter": 0.5917,
+      "dense_nofilter": 0.4917
+    },
+    "temporal": {
+      "bm25": 0.5625,
+      "dense": 0.1324,
+      "structured": 0.1429,
+      "bm25+dense": 0.3917,
+      "rrf_all": 0.4688,
+      "auto": 0.4375,
+      "bm25_nofilter": 0.4688,
+      "dense_nofilter": 0.1324
+    }
+  },
+  "significance_mrr": {
+    "dense vs bm25": {
+      "mrr_diff": -0.26863756613756623,
+      "p_value": 0.0004
+    },
+    "bm25+dense vs bm25": {
+      "mrr_diff": -0.07051587301587303,
+      "p_value": 0.0977
+    },
+    "auto vs bm25": {
+      "mrr_diff": -0.0482936507936508,
+      "p_value": 0.3432
+    },
+    "auto vs bm25+dense": {
+      "mrr_diff": 0.022222222222222213,
+      "p_value": 0.6158
+    },
+    "auto vs rrf_all": {
+      "mrr_diff": 0.0029365079365079342,
+      "p_value": 0.9159
+    },
+    "bm25 vs bm25_nofilter": {
+      "mrr_diff": 0.02888888888888889,
+      "p_value": 0.0673
+    },
+    "dense vs dense_nofilter": {
+      "mrr_diff": 0.0,
+      "p_value": 1.0
+    },
+    "dense vs bm25 (semantic queries only)": {
+      "mrr_diff": -0.15833333333333335,
+      "p_value": 0.311
+    }
+  }
+}

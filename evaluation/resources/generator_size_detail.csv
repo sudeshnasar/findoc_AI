@@ -1,0 +1,80 @@
+﻿qid,correct,said_not_found,answer,prompt_tokens,new_tokens,seconds,model
+E01,0,0,The next evolution of our IDM model.,1404,11,1.3498341999948025,flan-t5-small (77M)
+E03,0,0,"Micron Technology, Inc.",1418,8,1.282751799968537,flan-t5-small (77M)
+E05,0,0,[3],1349,5,1.0943475000094622,flan-t5-small (77M)
+E07,0,0,[2],1286,5,1.0626645000302233,flan-t5-small (77M)
+E09,0,0,Qualcomm,1389,3,1.2033994999947026,flan-t5-small (77M)
+N01,1,0,$18.12 billion,1619,6,1.442399799998384,flan-t5-small (77M)
+N03,0,0,Q4 2022,1890,6,2.0118655000114813,flan-t5-small (77M)
+N05,0,0,"$2,435 million",1453,7,1.7692530000349507,flan-t5-small (77M)
+N07,0,0,$3.2 billion,1539,5,1.4887878999579698,flan-t5-small (77M)
+N09,0,0,NVIDIA,1614,5,1.5524163999943994,flan-t5-small (77M)
+T01,0,0,Profits were increased,1658,6,1.6750305000459775,flan-t5-small (77M)
+T03,0,0,Intel,1420,3,1.3693843999644741,flan-t5-small (77M)
+T05,0,0,Applied Materials,1628,5,1.4169535000110045,flan-t5-small (77M)
+T07,0,0,No,1562,3,1.2675845999619924,flan-t5-small (77M)
+R01,1,0,ZT Systems,1421,5,1.1237922000000253,flan-t5-small (77M)
+R03,0,0,terminated,1398,4,1.3530631000176072,flan-t5-small (77M)
+R05,0,0,"Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu, Fujitsu,",1544,111,3.6334979999810457,flan-t5-small (77M)
+R07,0,0,No,1322,3,1.022342500044033,flan-t5-small (77M)
+R09,1,0,Sanjay Mehrotra,1569,8,1.4451280000503175,flan-t5-small (77M)
+C01,0,0,8%,1447,4,1.173435199947562,flan-t5-small (77M)
+C03,0,0,Texas Instruments,1524,5,1.2275777999893762,flan-t5-small (77M)
+C05,0,0,[1] Intel (INTC) 10-K FY2022: $4.2 billion,1426,19,1.5823913000058383,flan-t5-small (77M)
+M01,1,0,Xilinx generated $559 million of revenue for the six weeks of Q1’22 after the transaction closed,1574,26,1.862023700028658,flan-t5-small (77M)
+M03,0,0,George Davis,1508,4,1.1425179000361823,flan-t5-small (77M)
+M05,1,0,"“Micron delivered fiscal Q2 results with revenue, gross margin and EPS well above the high-end of our guidance range—a testament to our team’s excellent execution on pricing, products and operations,” said Micron Technology President and CEO Sanjay Mehrotra.",1642,60,2.7531350000062957,flan-t5-small (77M)
+E01,1,0,"Intel says that its ""IDM 2.0"" strategy combines its internal factory network, strategic use of external foundries, and new IFS business to position them to drive technology and product leadership.",1404,42,14.280863200023305,Qwen2.5-0.5B
+E03,1,0,"In the 10-K filing for the fiscal year ending December 31, 2024, Micron mentions ""HBM3E"" in the context of their 8-high 24GB HBM3E product line.",1379,52,15.380142499983776,Qwen2.5-0.5B
+E05,1,0,"Broadcom's statement about VMware Cloud Foundation includes:
+
+Incremental to Broadcom's investment in VMware Cloud Foundation, VMware will offer a rich catalog of services to modernize and optimize cloud and edge environments, including VMware Tanzu to help accelerate deployment of applications, as well as Application Networking (Load Balancing) and
+
+This indicates that VMware Cloud Foundation is part of a broader strategy to modernize and optimize cloud and edge environments through the use of VMware's Tanzu and Application Networking solutions.",1300,97,20.432366300025024,Qwen2.5-0.5B
+E07,1,0,"The passage mentions that the BIS added certain Chinese entities to the Entity List, including THATIC and the THATIC JV, which may impact the Company's compliance with U.S. law regarding the Entity List designation.",1242,44,12.858440899988636,Qwen2.5-0.5B
+E09,0,1,Not found in the documents.,1297,7,8.639661799999885,Qwen2.5-0.5B
+N01,1,0,"NVIDIA's revenue for the third quarter of fiscal 2024 was $18.12 billion, up 206% from the previous quarter and up 34% from the previous year.",1654,46,19.546924200025387,Qwen2.5-0.5B
+N03,1,0,AMD's revenue in Q4 2023 was $6.2 billion.,2055,19,16.178203199990094,Qwen2.5-0.5B
+N05,1,0,Broadcom's total revenue for fiscal year 2024 was $51.6 billion.,1585,22,12.937085399986245,Qwen2.5-0.5B
+N07,0,0,Texas Instruments' operating income in 2022 was $61 million.,1708,18,12.983105399995111,Qwen2.5-0.5B
+N09,0,0,NVIDIA's diluted earnings per share for fiscal 2023 was $0.88.,1613,22,12.829100899980403,Qwen2.5-0.5B
+T01,0,0,Fiscal 2024 revenue increased by $1.47 billion compared to fiscal 2022.,1838,26,15.268764799984638,Qwen2.5-0.5B
+T03,0,0,"Operating income increased 17% year over year, and operating margin was 36%.",1489,20,11.81900429999223,Qwen2.5-0.5B
+T05,1,0,"Applied Materials' annual revenue increased from $23.06 billion in 2021 to $27.18 billion in 2024, marking an increase of 2% year-over-year.",1797,47,17.901002900034655,Qwen2.5-0.5B
+T07,0,0,"Yes, Texas Instruments' revenue fell in both 2023 and 2024. In 2023, revenue decreased by 13%, and in 2024, it decreased by 16%.",1606,51,18.601090899959672,Qwen2.5-0.5B
+R01,1,0,"AMD acquired ZT Systems, a leading provider of AI infrastructure for the world's largest hyperscale computing companies.",1344,23,13.48942930001067,Qwen2.5-0.5B
+R03,1,0,"Intel terminated its previously disclosed agreement to acquire Tower Semiconductor due to the inability to obtain regulatory approvals under the merger agreement, dated Feb. 15, 2022.",1327,37,14.122799100005068,Qwen2.5-0.5B
+R05,1,0,"NVIDIA relies on industry-leading suppliers, such as Taiwan Semiconductor Manufacturing Company Limited and Samsung Electronics Co. Ltd., to produce its semiconductor wafers.",1394,31,14.540914800018072,Qwen2.5-0.5B
+R07,1,0,"Yes, NVIDIA completed its acquisition of Arm Limited on September 13, 2020.",1330,22,11.097098999947775,Qwen2.5-0.5B
+R09,1,0,Sanjay Mehrotra is Micron's CEO.,1654,12,12.68299569998635,Qwen2.5-0.5B
+C01,1,0,"NVIDIA's data center business generated $15.01 billion in revenue in fiscal year 2023, which was higher than AMD's $12.8 billion in revenue.",1483,41,14.578757400042377,Qwen2.5-0.5B
+C03,1,0,"Texas Instruments (TXN) reported net income of $6.51 billion in fiscal 2023, while Micron Technology Inc. (MCD) reported net income of $7.33 billion in fiscal 2023.",1603,53,16.66139419999672,Qwen2.5-0.5B
+C05,0,0,"Intel's R&D spending in 2022 was $24.5 billion, which is up 13% compared to 2021. AMD's R&D spending in 2022 was $20.0 billion, which is not presented due to the divestiture of the NAND memory business announced in October 2020.",1451,78,19.470665799977724,Qwen2.5-0.5B
+M01,1,0,"After the Xilinx acquisition closed, AMD's revenue increased significantly, reaching $233 million for the six weeks of Q1'22 after the transaction closed.",1495,35,14.001350499980617,Qwen2.5-0.5B
+M03,1,0,Pat Gelsinger was Intel's CFO when the Tower Semiconductor deal was terminated.,1504,17,12.052448999951594,Qwen2.5-0.5B
+M05,1,0,"Sanjay Mehrotra, Micron Technology's President and CEO, stated that ""AI demand and tight supply accelerate return to profitability.""",1792,28,14.862250099948142,Qwen2.5-0.5B
+E01,1,0,"Intel's IDM 2.0 strategy combines their internal factory network, strategic use of external foundries, and new IFS business to position them to drive technology and product leadership. Intel also announced plans to invest $20 billion to build two new fabs in Arizona and more than $20 billion in the construction of two new leading-edge fabs in Ohio.",1404,73,53.844642999989446,Qwen2.5-1.5B
+E03,1,0,"In the given context, Micron mentions ""HBM3E"" twice. First, it states ""We have also started shipments of production-capable HBM3E 12-high 36GB units to enable qualifications across the AI ecosystem."" Later, it says ""As modern servers pack more processing cores into central processing units (""CPUs""), the memory bandwidth per CPU core has been decreasing. Our DDR5 alleviates this bottleneck by providing higher bandwidth compared to previous generations, enabling improved performance and scaling. In 2024,",1379,110,66.71250050002709,Qwen2.5-1.5B
+E05,1,0,"Broadcom's focus moving forward is to enable enterprise customers to create and modernize their private and hybrid cloud environments. At the core, Broadcom will invest in VMware Cloud Foundation, the software stack that serves as the foundation of private and hybrid clouds. Incremental to Broadcom's investment in VMware Cloud Foundation, VMware will offer a rich catalog of services to modernize and optimize cloud and edge environments, including VMware Tanzu to help accelerate deployment of applications, as well as Application Networking (Load Balancing).",1300,100,60.850905300001614,Qwen2.5-1.5B
+E07,0,1,Not found in the documents.,1242,7,29.592999699991196,Qwen2.5-1.5B
+E09,0,1,Not found in the documents.,1297,7,28.32332820002921,Qwen2.5-1.5B
+N01,1,0,$18.12 billion,1654,8,37.033778099983465,Qwen2.5-1.5B
+N03,1,0,$6.2 billion,2055,6,43.226110699994024,Qwen2.5-1.5B
+N05,0,0,$51.0 billion,1585,7,33.8627148999949,Qwen2.5-1.5B
+N07,0,1,Not found in the documents.,1708,7,36.92679279996082,Qwen2.5-1.5B
+N09,1,0,$1.74,1613,6,37.459447200002614,Qwen2.5-1.5B
+T01,1,0,Micron's revenue increased from fiscal 2022 to fiscal 2024 by approximately 31% (from $25.11 billion to $30.76 billion).,1838,44,58.336389300005976,Qwen2.5-1.5B
+T03,0,0,"Intel's operating income increased 17% year over year in 2024, compared to 2021.",1489,28,46.88478189997841,Qwen2.5-1.5B
+T05,1,0,Applied Materials annual revenue increased from $23.06 billion in 2021 to $27.18 billion in 2024.,1797,35,60.655143500014674,Qwen2.5-1.5B
+T07,0,0,"Yes, Texas Instruments' revenue fell in 2023 and 2024. In 2023, revenue decreased 16% from the same quarter a year ago and increased 4% sequentially. In 2024, revenue decreased 16% from the same quarter a year ago and increased 4% sequentially.",1606,75,72.50860840000678,Qwen2.5-1.5B
+R01,0,1,Not found in the documents.,1344,7,33.05060140002752,Qwen2.5-1.5B
+R03,1,0,Intel terminated its previously disclosed agreement to acquire Tower Semiconductor due to the inability to obtain in a timely manner the regulatory approvals required under the merger agreement. Intel will pay a termination fee of $353 million to Tower.,1327,45,53.954232300049625,Qwen2.5-1.5B
+R05,1,0,NVIDIA relies on Taiwan Semiconductor Manufacturing Company Limited and Samsung Electronics Co. Ltd to produce its semiconductor wafers.,1394,24,39.24514380004257,Qwen2.5-1.5B
+R07,1,0,"Yes, NVIDIA completed its acquisition of Arm. On September 13, 2020, NVIDIA entered into a Share Purchase Agreement with Arm Limited and SoftBank Group Capital Limited and SVF Holdco (UK) Limited, where NVIDIA acquired all allotted and issued ordinary shares of Arm in a transaction valued at $40 billion.",1330,69,61.72847200004617,Qwen2.5-1.5B
+R09,1,0,Sanjay Mehrotra,1654,6,45.558980300033,Qwen2.5-1.5B
+C01,0,1,Not found in the documents.,1483,7,45.47329069999978,Qwen2.5-1.5B
+C03,0,1,Not found in the documents.,1603,7,56.629346399975475,Qwen2.5-1.5B
+C05,0,0,"Intel's R&D spending was $24.5 billion in 2022, which represents 38.9% of revenue. AMD's R&D spending was $1.2 billion in 2022, representing 1.2% of revenue.",1451,58,66.10172069998225,Qwen2.5-1.5B
+M01,1,0,"After the Xilinx acquisition closed on February 14, 2022, AMD's revenue increased significantly. Specifically, Xilinx added multiple high-margin, long-term revenue streams spanning a new set of markets for AMD, resulting in a substantial boost to AMD's overall revenue. The combined entity generated $1.04 billion of revenue for the six weeks ending March 26, 2022, representing a 22% year-over-year increase.",1495,97,74.4435277999728,Qwen2.5-1.5B
+M03,0,0,George Davis,1504,3,40.32779650000157,Qwen2.5-1.5B
+M05,1,0,"Micron Technology President and CEO Sanjay Mehrotra stated, ""Micron delivered fiscal Q2 results with revenue, gross margin and EPS well above the high-end of our guidance range — a testament to our team’s excellent execution on pricing, products and operations.""",1792,54,66.28654450003523,Qwen2.5-1.5B

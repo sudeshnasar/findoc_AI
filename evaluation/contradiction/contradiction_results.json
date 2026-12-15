@@ -1,0 +1,72 @@
+{
+  "n_pairs": 42,
+  "ours_category_accuracy": 0.9762,
+  "ours_per_category_accuracy": {
+    "consistent": 1.0,
+    "contradiction": 1.0,
+    "entity": 1.0,
+    "period": 1.0,
+    "revision": 0.833,
+    "scope": 1.0,
+    "terminology": 1.0
+  },
+  "contradiction_detection": {
+    "ours": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_alarm_rate": 0.0,
+      "accuracy": 1.0
+    },
+    "deberta_nli_zero_shot": {
+      "precision": 0.2222,
+      "recall": 1.0,
+      "f1": 0.3636,
+      "false_alarm_rate": 0.5833,
+      "accuracy": 0.5
+    },
+    "rules_nli_hybrid_sectionC": {
+      "precision": 0.1538,
+      "recall": 0.6667,
+      "f1": 0.25,
+      "false_alarm_rate": 0.6111,
+      "accuracy": 0.4286
+    }
+  },
+  "nli_contradiction_rate_by_gold_category": {
+    "consistent": 0.5,
+    "contradiction": 1.0,
+    "entity": 1.0,
+    "period": 0.5,
+    "revision": 1.0,
+    "scope": 0.167,
+    "terminology": 0.333
+  },
+  "real_restatements": {
+    "n": 40,
+    "categories": {
+      "revision": 39,
+      "consistent": 1
+    }
+  },
+  "real_preliminary": {
+    "consistent": 3
+  },
+  "real_scan": {
+    "n_claims": 2079,
+    "categories": {
+      "scope": 957,
+      "contradiction": 548,
+      "consistent": 542,
+      "revision": 32
+    },
+    "contradictions_verified_confidence": 98,
+    "contradictions_unverified": 450,
+    "manual_check_of_15_high_confidence_flags": {
+      "genuine_contradictions": 0,
+      "extraction_errors": 15,
+      "checked_by": "Claude (AI), from the source sentences",
+      "note": "sample drawn before the 5x plausibility rule was added"
+    }
+  }
+}

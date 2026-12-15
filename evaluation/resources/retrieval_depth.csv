@@ -1,0 +1,5 @@
+﻿k,evidence_in_context,n,accuracy,said_not_found,prompt_tokens_mean,latency_s_median,latency_s_p90,tokens_per_s
+1,0.4,25,0.48,1,372,9.96,15.68,3.37
+3,0.64,25,0.6,0,951,15.28,22.12,1.97
+5,0.76,25,0.72,1,1534,21.56,28.73,1.6
+10,0.8,25,0.72,0,2958,29.8,43.33,1.25

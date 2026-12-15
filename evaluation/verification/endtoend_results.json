@@ -1,0 +1,63 @@
+{
+  "n_questions": 62,
+  "n_answerable": 50,
+  "n_unanswerable": 12,
+  "n_answerable_with_reference": 50,
+  "accuracy_without_verification": 0.72,
+  "status_counts": {
+    "ABSTAIN": 29,
+    "ANSWER": 27,
+    "PARTIAL ANSWER": 6
+  },
+  "status_counts_unanswerable": {
+    "ABSTAIN": 11,
+    "ANSWER": 1
+  },
+  "selective_accuracy_with_verification": 0.7812,
+  "wrong_answers_avoided": 7,
+  "correct_answers_lost": 11,
+  "retrieve_more_triggered": 42,
+  "fixed_by_retrieval": 1,
+  "broken_by_retrieval": 1,
+  "auroc_detect_wrong_first_answer": {
+    "verifier_score": 0.6736111111111112,
+    "llm_self_check": 0.7767857142857143
+  },
+  "decision_rules (first answers)": {
+    "no verification (answer unless the generator says not found)": {
+      "answered_answerable": 48,
+      "accuracy_of_answers_given (answerable)": 0.75,
+      "coverage (answerable answered)": 0.96,
+      "abstained_on_unanswerable": 0.1667,
+      "hallucinated_on_unanswerable": 10
+    },
+    "LLM self-check (answer if P(yes) >= 0.5)": {
+      "answered_answerable": 48,
+      "accuracy_of_answers_given (answerable)": 0.75,
+      "coverage (answerable answered)": 0.96,
+      "abstained_on_unanswerable": 0.1667,
+      "hallucinated_on_unanswerable": 10
+    },
+    "LLM self-check, same number answered as the verifier": {
+      "answered_answerable": 31,
+      "accuracy_of_answers_given (answerable)": 0.9032,
+      "coverage (answerable answered)": 0.62,
+      "abstained_on_unanswerable": 0.8333,
+      "hallucinated_on_unanswerable": 2
+    },
+    "verifier, first attempt accepted (decision = answer)": {
+      "answered_answerable": 19,
+      "accuracy_of_answers_given (answerable)": 0.7895,
+      "coverage (answerable answered)": 0.38,
+      "abstained_on_unanswerable": 0.9167,
+      "hallucinated_on_unanswerable": 1
+    },
+    "full loop (verifier + retrieve more + abstain)": {
+      "answered_answerable": 32,
+      "accuracy_of_answers_given (answerable)": 0.7812,
+      "coverage (answerable answered)": 0.64,
+      "abstained_on_unanswerable": 0.9167,
+      "hallucinated_on_unanswerable": 1
+    }
+  }
+}

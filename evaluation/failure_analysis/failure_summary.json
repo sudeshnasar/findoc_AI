@@ -1,0 +1,93 @@
+{
+  "cause_counts": {
+    "correct_answer": 25,
+    "correct_abstention": 18,
+    "over_strict_verifier": 8,
+    "retrieval_miss": 4,
+    "generation_error": 3,
+    "grading_error": 3,
+    "hallucination_unanswerable": 1
+  },
+  "cause_by_type": {
+    "comparison": {
+      "correct_abstention": 3,
+      "correct_answer": 1,
+      "generation_error": 0,
+      "grading_error": 1,
+      "hallucination_unanswerable": 0,
+      "over_strict_verifier": 1,
+      "retrieval_miss": 0
+    },
+    "exact": {
+      "correct_abstention": 1,
+      "correct_answer": 7,
+      "generation_error": 2,
+      "grading_error": 0,
+      "hallucination_unanswerable": 0,
+      "over_strict_verifier": 0,
+      "retrieval_miss": 0
+    },
+    "multihop": {
+      "correct_abstention": 0,
+      "correct_answer": 3,
+      "generation_error": 0,
+      "grading_error": 1,
+      "hallucination_unanswerable": 0,
+      "over_strict_verifier": 2,
+      "retrieval_miss": 0
+    },
+    "numeric": {
+      "correct_abstention": 2,
+      "correct_answer": 7,
+      "generation_error": 0,
+      "grading_error": 0,
+      "hallucination_unanswerable": 0,
+      "over_strict_verifier": 0,
+      "retrieval_miss": 1
+    },
+    "relationship": {
+      "correct_abstention": 0,
+      "correct_answer": 6,
+      "generation_error": 0,
+      "grading_error": 1,
+      "hallucination_unanswerable": 0,
+      "over_strict_verifier": 3,
+      "retrieval_miss": 0
+    },
+    "temporal": {
+      "correct_abstention": 1,
+      "correct_answer": 1,
+      "generation_error": 1,
+      "grading_error": 0,
+      "hallucination_unanswerable": 0,
+      "over_strict_verifier": 2,
+      "retrieval_miss": 3
+    },
+    "unanswerable": {
+      "correct_abstention": 11,
+      "correct_answer": 0,
+      "generation_error": 0,
+      "grading_error": 0,
+      "hallucination_unanswerable": 1,
+      "over_strict_verifier": 0,
+      "retrieval_miss": 0
+    }
+  },
+  "verifier_rejection_reasons": {
+    "figure not found": 23,
+    "period mismatch": 15,
+    "NLI not entailed": 12,
+    "company/person mismatch": 8,
+    "NLI contradiction": 6
+  },
+  "retrieval_missed_by_all_methods": [
+    "S05",
+    "T03",
+    "T05"
+  ],
+  "manual_checks (AI-assisted)": {
+    "M03": "answer says Gelsinger was Intel's CFO; he was CEO (verifier: contradiction 0.98)",
+    "R07": "answer says NVIDIA completed the Arm acquisition; the deal was terminated in 2022",
+    "C01": "comparison answer names only NVIDIA; AMD is missing (verifier: missing company AMD)"
+  }
+}

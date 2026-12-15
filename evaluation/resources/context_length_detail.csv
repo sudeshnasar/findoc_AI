@@ -1,0 +1,60 @@
+﻿qid,correct,said_not_found,answer,prompt_tokens,new_tokens,seconds,budget
+E01,0,0,"Intel says they are combining their internal factory network, strategic use of external foundries, and new IFS business to position them to drive technology and product leadership.",602,33,10.618369200034067,512
+E03,1,0,"Micron mentions ""HBM3E"" in the context provided, stating ""[1] Micron (MU) 10-K FY2024: and process technology with third parties on a limited basis. We have a number of patent and intellectual property license agreements and have, from time to time, licensed or sold our intellectual property to third parties.""",587,74,16.38153760001296,512
+E05,1,0,"Broadcom's statement about ""VMware Cloud Foundation"" includes the following details:
+
+- It focuses on enabling enterprise customers to create and modernize their private and hybrid cloud environments.
+- VMware will offer a rich catalog of services to modernize and optimize these environments, including VMware Tanzu.
+- This initiative aims to support customers' digital innovation through faster infrastructure modernization, a unified cloud experience, and improved platform security and cyber resiliency.
+- The full portfolio is available directly from Broadcom, resellers, and distributors, hyperscale cloud providers, value",596,110,23.866924900037702,512
+E07,1,0,"The passage mentions that AMD is complying with U.S. law regarding the Entity List designation, which includes certain Chinese entities. It also notes that AMD invests in both public and private companies to support strategic objectives and key business initiatives.",595,47,10.973634199996013,512
+E09,1,0,"Snapdragon is used in the Snapdragon mobile, compute, sound, and automotive platforms within Qualcomm's automotive division.",568,23,7.509815999947023,512
+N01,1,0,"NVIDIA's revenue for the third quarter of fiscal 2024 was $18.12 billion, up 206% from a year ago and up 34% from the previous quarter.",603,46,12.249482099956367,512
+N03,0,0,AMD's revenue in Q4 2023 was $2.3 billion.,596,19,7.401751500030514,512
+N05,1,0,Broadcom's fiscal year 2024 revenue grew 44% year-over-year to a record $51.6 billion.,596,30,8.587016199948266,512
+N07,0,0,Texas Instruments' operating income in 2022 was $2.20 billion.,599,20,14.729996000009123,512
+N09,0,0,NVIDIA's diluted earnings per share for fiscal 2023 was $0.88.,597,22,7.690059799992014,512
+T01,0,0,"Micron Technology, Inc.'s revenue increased from $4.73 billion in fiscal 2022 to $5.82 billion in fiscal 2024.",608,39,9.76334239996504,512
+T03,0,0,"In 2023, Intel's operating income was $1.0 billion, down from $482 million in 2022.",601,33,9.613889300031587,512
+T05,0,0,Applied Materials' annual revenue increased from $6.78 billion in 2020 to $6.65 billion in 2021 to $6.65 billion in 2022.,600,47,10.286463199998252,512
+T07,0,0,"Yes, according to the information provided, Texas Instruments' revenue fell in both 2023 and 2024. In the first quarter of 2023, revenue was $4.53 billion, while in the second quarter of 2023, it was $4.53 billion.",605,69,13.562679199967533,512
+R01,1,0,"AMD acquired ZT Systems, a leading provider of AI infrastructure for the world's largest hyperscale computing companies.",591,23,6.850516400008928,512
+R03,1,0,"Intel terminated its previously disclosed agreement to acquire Tower Semiconductor due to the inability to obtain in a timely manner the regulatory approvals required under the merger agreement, dated Feb. 15, 2022.",581,43,13.760755099996459,512
+R05,0,0,"NVIDIA relies on a combination of foundries to make its chips, specifically AMD, Intel Corporation, and Xilinx.",597,25,8.413737199967727,512
+R07,1,0,"Yes, NVIDIA completed its acquisition of Arm Limited on September 13, 2020.",585,22,9.138431300001685,512
+R09,1,0,Micron's CEO is Sanjay Mehrotra.,593,12,6.185728000011295,512
+C01,1,0,"NVIDIA's data center business in 2023 was $15.01 billion, which was up 41% from the previous year.",605,34,9.052841000026092,512
+C03,0,0,"Texas Instruments (TXN) reported net income of $1.37 billion in fiscal 2023, while Micron Technology Inc. (MCD) reported net income of $1.37 billion in fiscal 2023.",603,53,11.878174699959345,512
+C05,0,0,"Intel's R&D spending increased by $2.3 billion, or 15%, compared to 2021.",600,27,7.959151099959854,512
+M01,1,0,"After the Xilinx acquisition closed in 2022, AMD's net revenue decreased by 25%.",598,24,7.210888499976136,512
+M03,1,0,Pat Gelsinger was Intel's CFO when the Tower Semiconductor deal was terminated.,599,17,6.283714300021529,512
+M05,1,0,"Micron Technology, Inc. (Nasdaq: MU) President and CEO Sanjay Mehrotra stated that ""Micron delivered fiscal Q2 results with revenue, gross margin and EPS well above the high-end of our guidance range — a testament to our team's excellent execution on pricing, products and operations.""",603,64,12.613987900025677,512
+E01,1,0,"Intel says that its ""IDM 2.0"" strategy combines three capabilities:
+
+1. **Internal factory network**: It emphasizes the importance of maintaining a robust internal factory network for product optimization, improved economics, and supply resilience.
+2. **Third-party foundry capacity**: The company anticipates expanding its use of third-party foundry manufacturing capacity to improve product roadmaps for cost, performance, schedule, and reliability.
+3. **World-class foundry business**: Intel aims to establish itself as a major provider of foundry capacity in the United States",2144,110,30.825754399993457,2048
+E03,1,0,"Micron mentions ""HBM3E"" in the 10-K filing for the fiscal year ending December 31, 2024.",2138,33,19.47927690000506,2048
+E05,0,1,Not found in the documents.,2129,7,15.755524099979084,2048
+E07,0,1,Not found in the documents.,2137,7,15.670014499977697,2048
+E09,1,0,"Snapdragon is part of the Snapdragon family of highly integrated, system-based solutions, including the Snapdragon mobile, compute, sound, and automotive platforms.",2135,30,18.775096700002905,2048
+N01,1,0,NVIDIA's revenue in the third quarter of fiscal 2024 was $18.12 billion.,2142,25,17.93203289998928,2048
+N03,1,0,AMD's revenue in Q4 2023 was $6.2 billion.,2135,19,16.853292700019665,2048
+N05,1,0,Broadcom's total revenue for fiscal year 2024 was $51.6 billion.,2135,22,17.352662199991755,2048
+N07,0,0,Texas Instruments' operating income in 2022 was $4.91 billion.,2140,20,16.78608330001589,2048
+N09,0,0,NVIDIA's diluted earnings per share for fiscal 2023 was $1.36.,2139,22,17.44530299998587,2048
+T01,1,0,Micron's revenue increased from $30.76 billion in fiscal 2022 to $25.11 billion in fiscal 2024.,2148,37,19.00427730003139,2048
+T03,0,0,"Operating income increased 17% year over year, and operating margin was 36%.",2142,20,16.956421600014437,2048
+T05,1,0,"Applied Materials' annual revenue increased from $23.06 billion in 2021 to $27.18 billion in 2024, marking an increase of 2% year-over-year.",2141,47,20.37982709996868,2048
+T07,0,0,"Yes, Texas Instruments' revenue fell in both 2023 and 2024. In 2023, it decreased by 16%, and in 2024, it decreased by 10%.",2144,51,20.88310440001078,2048
+R01,1,0,"AMD acquired ZT Systems, a leading provider of AI infrastructure for the world's largest hyperscale computing companies.",2132,23,16.631322900007945,2048
+R03,1,0,"Intel terminated its previously disclosed agreement to acquire Tower Semiconductor due to the inability to obtain regulatory approvals under the merger agreement, dated Feb. 15, 2022.",2139,37,18.877265699964482,2048
+R05,1,0,"NVIDIA relies on industry-leading foundries, such as Taiwan Semiconductor Manufacturing Company Limited and Samsung Electronics Co. Ltd., to manufacture its semiconductor wafers.",2129,32,17.81046340003377,2048
+R07,1,0,"Yes, NVIDIA completed its acquisition of Arm Limited on September 13, 2020.",2136,22,16.33829829999013,2048
+R09,1,0,Sanjay Mehrotra is Micron's CEO.,2133,12,15.009096699999645,2048
+C01,1,0,"NVIDIA's data center business was $15.01 billion in 2023, which was 41% larger than AMD's data center business of $9.07 billion.",2146,43,19.80687209998723,2048
+C03,0,0,"Micron's net income for fiscal 2023 was $1.18 billion, while Texas Instruments' net income for fiscal 2023 was $1.43 billion.",2144,42,19.27350640000077,2048
+C05,0,0,"Intel spent $24.5 billion on R&D in 2022, representing 38.9% of revenue and 27.5% of revenue in 2021. AMD spent $1.8 billion on R&D in 2022, representing 17% of revenue and 28% of revenue in 2021.",2142,82,24.78446910000639,2048
+M01,1,0,"After the Xilinx acquisition closed on February 14, 2022, AMD's revenue increased significantly. Specifically, the company reported a record quarter of $5.3 billion in revenue, with a non-GAAP gross margin of 51%.",2140,54,20.936383299995214,2048
+M03,1,0,Pat Gelsinger was Intel's CFO when the Tower Semiconductor deal was terminated.,2141,17,16.018293500004802,2048
+M05,1,0,"Sanjay Mehrotra, President and CEO of Micron Technology, stated that ""AI demand and strong execution enabled Micron to drive 17% sequential revenue growth, exceeding our guidance range in fiscal Q3.""",2144,45,20.052952500001993,2048

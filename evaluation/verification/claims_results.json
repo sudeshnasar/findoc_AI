@@ -1,0 +1,66 @@
+{
+  "n_claims": 200,
+  "seed": 2026,
+  "dev_facts_excluded": 4,
+  "by_kind": {
+    "correct": 40,
+    "wrong_number": 40,
+    "wrong_period": 40,
+    "wrong_company": 40,
+    "evidence_removed": 40
+  },
+  "methods": {
+    "verifier (numbers+entities+period+NLI)": {
+      "accuracy": 0.96,
+      "precision_unsupported": 0.9935,
+      "recall_unsupported": 0.9563,
+      "f1_unsupported": 0.9745,
+      "auroc": 0.98234375
+    },
+    "ablation: verifier without NLI": {
+      "accuracy": 0.965,
+      "precision_unsupported": 1.0,
+      "recall_unsupported": 0.9563,
+      "f1_unsupported": 0.9776,
+      "auroc": 0.978125
+    },
+    "baseline: NLI only (max entailment)": {
+      "accuracy": 0.885,
+      "precision_unsupported": 0.8914,
+      "recall_unsupported": 0.975,
+      "f1_unsupported": 0.9313,
+      "auroc": 0.8784375,
+      "threshold_tuned_on_test": 0.652
+    },
+    "baseline: lexical overlap": {
+      "accuracy": 0.81,
+      "precision_unsupported": 0.8177,
+      "recall_unsupported": 0.9812,
+      "f1_unsupported": 0.892,
+      "auroc": 0.69203125,
+      "threshold_tuned_on_test": 0.875
+    },
+    "baseline: LLM judge (Qwen yes/no)": {
+      "accuracy": 0.85,
+      "precision_unsupported": 0.9167,
+      "recall_unsupported": 0.8938,
+      "f1_unsupported": 0.9051,
+      "auroc": 0.876875,
+      "threshold_tuned_on_test": 0.34
+    }
+  },
+  "verifier_flag_rate_by_kind": {
+    "correct": 0.025,
+    "evidence_removed": 0.975,
+    "wrong_company": 1.0,
+    "wrong_number": 0.975,
+    "wrong_period": 0.875
+  },
+  "llm_judge_flag_rate_by_kind_at_0.5": {
+    "correct": 0.575,
+    "evidence_removed": 0.925,
+    "wrong_company": 0.975,
+    "wrong_number": 0.975,
+    "wrong_period": 0.925
+  }
+}

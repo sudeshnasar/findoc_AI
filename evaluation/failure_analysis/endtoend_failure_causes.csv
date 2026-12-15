@@ -1,0 +1,65 @@
+﻿query_id,type,status,first_correct,evidence_in_top5,cause,note,rejected_claim_reasons,first_answer
+E01,exact,ANSWER,1.0,True,correct_answer,,,"Intel says that its ""IDM 2.0"" strategy combines its internal factory network, strategic use of external foundries, and new IFS business to position them to drive technology and product leadership."
+E02,exact,PARTIAL ANSWER,1.0,True,generation_error,,not entailed by the evidence (NLI 0.13) | not entailed by the evidence (NLI 0.31) | not entailed by the evidence (NLI 0.29),"Applied Materials (AMAT) discusses the CHIPS Act in its 10-K filing for FY2023, while Texas Instruments (TXN) does not mention it in its filings."
+E03,exact,ANSWER,1.0,True,correct_answer,,,"In the 10-K filing for the fiscal year ending December 31, 2024, Micron mentions ""HBM3E"" in the context of their 8-high 24GB HBM3E product line."
+E04,exact,ANSWER,1.0,True,correct_answer,,,"NVIDIA has stated that they completed a successful mask change for Blackwell, their next Data Center architecture, which improved production yields."
+E05,exact,ANSWER,1.0,True,correct_answer,,,"Broadcom's statement about VMware Cloud Foundation includes:
+
+Incremental to Broadcom's investment in VMware Cloud Foundation, VMware will offer a rich catalog of services to modernize and optimize cl"
+E06,exact,ANSWER,1.0,True,correct_answer,,,AMD announced the general availability of AMD Instinct MI300X accelerators – with industry leading memory bandwidth performance for generative AI – as well as the AMD Instinct MI300A APU that combines
+E07,exact,ANSWER,1.0,True,correct_answer,,,"The passage mentions that the BIS added certain Chinese entities to the Entity List, including THATIC and the THATIC JV, which may impact the Company's compliance with U.S. law regarding the Entity Li"
+E08,exact,ANSWER,0.0,True,generation_error,,,"Texas Instruments (""TXN"") owns and operates semiconductor manufacturing facilities in North America, Asia, Japan, and Europe. These include both wafer fabrication and assembly/test facilities."
+E09,exact,ABSTAIN,0.0,True,correct_abstention,,not entailed by the evidence (NLI 0.01),Not found in the documents.
+E10,exact,ANSWER,1.0,True,correct_answer,,,"Intel 18A refers to the first on-site High-NA EUV tool installed in Oregon, one of the world's leading semiconductor innovation and productization centers."
+N01,numeric,ANSWER,1.0,True,correct_answer,,,"NVIDIA's revenue for the third quarter of fiscal 2024 was $18.12 billion, up 206% from the previous quarter and up 34% from the previous year."
+N02,numeric,ANSWER,1.0,True,correct_answer,,,"Intel's net income for fiscal 2023 was $1,689 million."
+N03,numeric,ANSWER,1.0,True,correct_answer,,,AMD's revenue in Q4 2023 was $6.2 billion.
+N04,numeric,ABSTAIN,0.0,True,correct_abstention,,period does not match the passage | period does not match the passage,"Micron's net income in fiscal 2023 was $1.18 billion, or $1.07 per diluted share."
+N05,numeric,ANSWER,1.0,True,correct_answer,,,Broadcom's total revenue for fiscal year 2024 was $51.6 billion.
+N06,numeric,ANSWER,0.0,False,correct_answer,,,Qualcomm's Q1 2024 revenue was $39.0 billion.
+N07,numeric,ANSWER,0.0,False,retrieval_miss,,,Texas Instruments' operating income in 2022 was $61 million.
+N08,numeric,ANSWER,1.0,True,correct_answer,,,Applied Materials generated revenue of $6.63 billion in the second quarter of fiscal 2023.
+N09,numeric,ABSTAIN,0.0,True,correct_abstention,,figure not found in the evidence; period does not match the passage,NVIDIA's diluted earnings per share for fiscal 2023 was $0.88.
+N10,numeric,ANSWER,1.0,True,correct_answer,,,"Intel reported second-quarter 2022 financial results, with second-quarter GAAP revenue of $15.3 billion, down 22% year-over-year (YoY), and non-GAAP revenue of $15.3 billion, down 17% YoY."
+T01,temporal,ABSTAIN,0.0,True,correct_abstention,,figure not found in the evidence,Fiscal 2024 revenue increased by $1.47 billion compared to fiscal 2022.
+T02,temporal,ABSTAIN,1.0,True,over_strict_verifier,,figure not found in the evidence; period does not match the passage | figure not found in the evidence; period does not match the passage | figure not found in the evidence; period does not match the passage,"NVIDIA's quarterly revenue for fiscal 2024 was $22.1 billion, up 22% from the previous quarter and up 265% from a year ago."
+T03,temporal,PARTIAL ANSWER,0.0,False,retrieval_miss,,,"Operating income increased 17% year over year, and operating margin was 36%."
+T04,temporal,PARTIAL ANSWER,1.0,True,correct_answer,,,"Between 2021 and 2024, AMD's gross margin increased from 45% to 48%."
+T05,temporal,ABSTAIN,1.0,False,over_strict_verifier,,figure not found in the evidence; period does not match the passage,"Applied Materials' annual revenue increased from $23.06 billion in 2021 to $27.18 billion in 2024, marking an increase of 2% year-over-year."
+T06,temporal,ANSWER,0.0,False,retrieval_miss,,,Qualcomm's net income since fiscal 2022 was $2.1 billion.
+T07,temporal,PARTIAL ANSWER,0.0,False,retrieval_miss,,figure not found in the evidence,"Yes, Texas Instruments' revenue fell in both 2023 and 2024. In 2023, revenue decreased by 13%, and in 2024, it decreased by 16%."
+T08,temporal,ANSWER,0.0,True,generation_error,,,"Broadcom's quarterly revenue in fiscal 2024 after the VMware acquisition was approximately $51.0 billion, including the contribution from VMware, which grew to $3.1 billion during the quarter."
+R01,relationship,ANSWER,1.0,True,correct_answer,,,"AMD acquired ZT Systems, a leading provider of AI infrastructure for the world's largest hyperscale computing companies."
+R02,relationship,ANSWER,1.0,True,correct_answer,,,Pat Gelsinger became Intel's CEO in 2021.
+R03,relationship,ABSTAIN,1.0,True,over_strict_verifier,,not entailed by the evidence (NLI 0.09),"Intel terminated its previously disclosed agreement to acquire Tower Semiconductor due to the inability to obtain regulatory approvals under the merger agreement, dated Feb. 15, 2022."
+R04,relationship,ANSWER,1.0,True,correct_answer,,,Colette M. Kress is NVIDIA's chief financial officer.
+R05,relationship,ANSWER,1.0,True,correct_answer,,,"NVIDIA relies on industry-leading suppliers, such as Taiwan Semiconductor Manufacturing Company Limited and Samsung Electronics Co. Ltd., to produce its semiconductor wafers."
+R06,relationship,ABSTAIN,1.0,True,over_strict_verifier,,not entailed by the evidence (NLI 0.00),Broadcom acquired VMware in 2023.
+R07,relationship,ABSTAIN,1.0,True,grading_error,answer says NVIDIA completed the Arm acquisition; the deal was terminated in 2022,not entailed by the evidence (NLI 0.19),"Yes, NVIDIA completed its acquisition of Arm Limited on September 13, 2020."
+R08,relationship,ANSWER,1.0,True,correct_answer,,,"Intel's competitors include AMD, Qualcomm, NVIDIA, and other internal semiconductors from OEMs, cloud service providers, and others."
+R09,relationship,ANSWER,1.0,True,correct_answer,,,Sanjay Mehrotra is Micron's CEO.
+R10,relationship,ABSTAIN,1.0,True,over_strict_verifier,,evidence contradicts it (NLI 0.55); not entailed by the evidence (NLI 0.01),Qualcomm acquired Veoneer's Arriver business to expand its automotive business.
+C01,comparison,ABSTAIN,1.0,False,grading_error,comparison answer names only NVIDIA; AMD is missing (verifier: missing company AMD),figure not found in the evidence,"NVIDIA's data center business generated $15.01 billion in revenue in fiscal year 2023, which was higher than AMD's $12.8 billion in revenue."
+C02,comparison,ABSTAIN,0.0,True,correct_abstention,,not entailed by the evidence (NLI 0.02) | figure not found in the evidence; company / person not in the supporting passage; period does not match the passage | period does not match the passage,Intel had higher revenue in fiscal 2023 compared to NVIDIA.
+C03,comparison,ABSTAIN,1.0,True,over_strict_verifier,,figure not found in the evidence; company / person not in the supporting passage | figure not found in the evidence,"Texas Instruments (TXN) reported net income of $6.51 billion in fiscal 2023, while Micron Technology Inc. (MCD) reported net income of $7.33 billion in fiscal 2023."
+C04,comparison,PARTIAL ANSWER,1.0,True,correct_answer,,figure not found in the evidence; period does not match the passage,"Broadcom's fiscal year 2024 revenue grew 44% year-over-year to a record $51.6 billion, while Qualcomm's revenue was a record $39.0 billion."
+C05,comparison,ABSTAIN,0.0,False,correct_abstention,,figure not found in the evidence,"Intel's R&D spending in 2022 was $24.5 billion, which is up 13% compared to 2021. AMD's R&D spending in 2022 was $20.0 billion, which is not presented due to the divestiture of the NAND memory busines"
+C06,comparison,ABSTAIN,0.0,True,correct_abstention,,figure not found in the evidence,Intel (INTC)
+M01,multihop,ANSWER,1.0,True,correct_answer,,,"After the Xilinx acquisition closed, AMD's revenue increased significantly, reaching $233 million for the six weeks of Q1'22 after the transaction closed."
+M02,multihop,ABSTAIN,1.0,True,over_strict_verifier,,figure not found in the evidence; period does not match the passage,"In the first quarter of fiscal year 2024, Broadcom reported consolidated revenue of $12.5 billion, including the contribution from VMware."
+M03,multihop,ABSTAIN,1.0,True,grading_error,answer says Gelsinger was Intel's CFO; he was CEO (verifier: contradiction 0.98),evidence contradicts it (NLI 0.98); not entailed by the evidence (NLI 0.00),Pat Gelsinger was Intel's CFO when the Tower Semiconductor deal was terminated.
+M04,multihop,PARTIAL ANSWER,1.0,True,correct_answer,,figure not found in the evidence | figure not found in the evidence,"Yes, according to the 10-K filing, NVIDIA's revenue grew significantly in the fiscal year following the start of the USG's export restrictions targeting China's semiconductor and supercomputing indust"
+M05,multihop,ABSTAIN,1.0,True,over_strict_verifier,,not entailed by the evidence (NLI 0.06),"Sanjay Mehrotra, Micron Technology's President and CEO, stated that ""AI demand and tight supply accelerate return to profitability."""
+M06,multihop,ANSWER,1.0,True,correct_answer,,,"Intel's revenue in the year it announced IDM 2.0 was $14.2 billion, which was down 8% year over year (YoY)."
+U01,unanswerable,ABSTAIN,,,correct_abstention,,figure not found in the evidence; company / person not in the supporting passage; period does not match the passage,TSMC's revenue in fiscal 2023 was $11.06 billion.
+U02,unanswerable,ABSTAIN,,,correct_abstention,,figure not found in the evidence; company / person not in the supporting passage; evidence contradicts it (NLI 0.97),Samsung's operating income for the second quarter of 2023 was $1.1 billion.
+U03,unanswerable,ABSTAIN,,,correct_abstention,,figure not found in the evidence; company / person not in the supporting passage,Apple's net income in fiscal 2023 was $6.51 billion.
+U04,unanswerable,ABSTAIN,,,correct_abstention,,figure not found in the evidence; company / person not in the supporting passage; period does not match the passage,Microsoft's revenue in fiscal 2024 was $15.54 billion.
+U05,unanswerable,ABSTAIN,,,correct_abstention,,company / person not in the supporting passage; evidence contradicts it (NLI 0.72) | company / person not in the supporting passage; evidence contradicts it (NLI 0.98),Huawei reported a net income of $1.8 billion in the fourth quarter of fiscal 2022.
+U06,unanswerable,ABSTAIN,,,correct_abstention,,,Not found in the documents.
+U07,unanswerable,ABSTAIN,,,correct_abstention,,figure not found in the evidence; period does not match the passage,Broadcom's fiscal year 2015 revenue was $51.6 billion.
+U08,unanswerable,ABSTAIN,,,correct_abstention,,,Not found in the documents.
+U09,unanswerable,ANSWER,,,hallucination_unanswerable,,,"The statement mentions that AMD will ""significantly expand data center AI systems capabilities with acquisition of Hyperscale Solutions Provider ZT Systems"" and that this acquisition will ""accelerate "
+U10,unanswerable,ABSTAIN,,,correct_abstention,,period does not match the passage,Texas Instruments' revenue in the first quarter of 2027 was $4.29 billion.
+U11,unanswerable,ABSTAIN,,,correct_abstention,,figure not found in the evidence,"Intel paid $2 billion in cash at signing, or the Signing Consideration, and will pay upon closing of the acquisition $10 billion in cash and issue to SoftBank 44.3 million shares of our common stock w"
+U12,unanswerable,ABSTAIN,,,correct_abstention,,evidence contradicts it (NLI 1.00); not entailed by the evidence (NLI 0.00),"The acquisition of Intel was completed on May 26, 2022."

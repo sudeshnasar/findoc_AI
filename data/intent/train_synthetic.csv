@@ -1,0 +1,2101 @@
+﻿query,intent
+Can you tell me rank the companies by revenue in the third quarter of 2023,comparison
+"Hey, which customers account for most of Qualcomm's revenue?",relationship
+How much free cash flow did INTC report for Q3 FY24?,fact_lookup
+I want to know did Qualcomm complete the acquisition of TSMC?,relationship
+i want to know show nvidia's sg&a over the last three years.,trend
+Summarise what management says about the end of the crypto mining boom,explanation
+Can you tell me contrast Broadcom's and Micron Technology's net sales in 2024.,comparison
+Is AMD's data center revenue growing or declining since 2021?,trend
+quick question: does any filing mention vmware cloud foundation?,exact_term
+Can you tell me which documents mention Grace CPU,exact_term
+"Hey, where does AVGO use the phrase ""1-gamma""",exact_term
+what partnerships has broadcom announced,relationship
+"Hey, how did AVGO's total assets change year over year?",trend
+I want to know what does Broadcom say about competition from Arm-based chips,explanation
+Quick question: what are the reasons for Advanced Micro Devices's weak EPS?,explanation
+can you tell me rank the companies by r&d expenses in the most recent fiscal year.,comparison
+i want to know how did revenue at intel evolve year over year,trend
+Which documents mention Hyperscale?,exact_term
+What share repurchases did QCOM have in 2023?,fact_lookup
+What explains the change in Broadcom's earnings per share?,explanation
+Which documents mention Instinct?,exact_term
+Quick question: intel Corporation long-term debt trend year over year,trend
+Can you tell me is NVIDIA's operating margin growing or declining between 2022 and 2024?,trend
+Can you tell me rank the companies by gross margin in 2021,comparison
+"Hey, jericho3-AI mentions",exact_term
+Please what is behind Intel Corporation's growth?,explanation
+Which executives left AMAT?,relationship
+Please find references to Hopper,exact_term
+Please who manufactures chips for Texas Instruments,relationship
+Did Qualcomm's R&D expenses increase quarter by quarter in 2023?,trend
+How much total assets did AMD report for the latest quarter?,fact_lookup
+"Find every mention of ""MI300"".",exact_term
+who leads micron,relationship
+Who manufactures chips for AVGO according to its 10-K?,relationship
+i want to know capital expenditures of micron technology in q3 fy24?,fact_lookup
+What acquisitions has Qualcomm made,relationship
+Please micron net sales trend during the past four fiscal years,trend
+"Hey, who runs AMD?",relationship
+Can you tell me which executives left AMD according to its 10-K?,relationship
+can you tell me what dividends did qcom have in the first quarter of fiscal 2024?,fact_lookup
+How much did NVIDIA pay for Kokusai Electric?,relationship
+Please find Qualcomm's automotive revenue for the fourth quarter of fiscal 2022,fact_lookup
+"hey, what was the net income reported by applied materials for fiscal 2023?",fact_lookup
+"Who had lower net sales in the first quarter of fiscal 2024, Advanced Micro Devices or Applied Materials?",comparison
+i want to know who manufactures chips for micron technology?,relationship
+Can you tell me INTC inventory during the past four fiscal years,trend
+"Hey, history of AMD's cost of revenue between 2022 and 2024",trend
+Quick question: which executives left Micron?,relationship
+Advanced Micro Devices research and development spending trend over the last three years,trend
+How did operating income at Texas Instruments evolve during the past four fiscal years?,trend
+Track TI's capital expenditures from 2021 to 2024,trend
+Which documents mention Blackwell,exact_term
+Can you tell me summarise what management says about manufacturing delays,explanation
+Locate the term Intel 4,exact_term
+Which press releases contain Entity List?,exact_term
+Can you tell me does AMD have a joint venture with Altera according to its 10-K?,relationship
+What is Intel Corporation's gaming revenue for Q2 2022?,fact_lookup
+"Hey, how does Texas Instruments's cash and equivalents compare with Intel's in the third quarter of 2023?",comparison
+What are the main risk factors related to the semiconductor downturn?,explanation
+Quick question: how does Broadcom plan to respond to geopolitical tensions with Taiwan?,explanation
+How is weak PC demand affecting TXN's business?,explanation
+Which suppliers does Nvidia depend on,relationship
+Please which documents mention Hopper,exact_term
+Please how does Qualcomm's gross margin compare with AMAT's in the second quarter of 2021,comparison
+What drove Intel Corporation's cash and equivalents in Q4 2021?,explanation
+I want to know TI dividends over time,trend
+"Hey, rank the companies by SG&A in 2022.",comparison
+Why is TXN exposed to memory pricing?,explanation
+I want to know what is the trend in QCOM's R&D expenses over the last three years?,trend
+"I want to know give me the research and development spending figure for NVIDIA, 2022.",fact_lookup
+capital expenditures of NVDA in Q4 2021?,fact_lookup
+What is the trend in Intel's capex from FY21 to FY24?,trend
+Quick question: plot Qualcomm's cash and equivalents year over year.,trend
+Is TXN's operating cash flow growing or declining since 2021?,trend
+How high was Intel Corporation's capital expenditures during FY2024,fact_lookup
+"find every mention of ""h100"".",exact_term
+"Hey, what operating cash flow did Advanced Micro Devices have in 2023?",fact_lookup
+track applied materials's sg&a during the past four fiscal years.,trend
+Quick question: how does Qualcomm plan to respond to data center spending?,explanation
+Quick question: which press releases contain CoWoS?,exact_term
+"Quick question: intel Corporation: operating cash flow, fiscal Q2 2023",fact_lookup
+"TI: automotive revenue, Q3 FY24",fact_lookup
+"Hey, which had higher share repurchases in 2022, TI or QCOM?",comparison
+Who is the president of Applied Materials?,relationship
+Can you tell me locate the term Hopper,exact_term
+"Hey, find references to Grace CPU",exact_term
+"Can you tell me show text with ""CHIPS Act"" from AMD",exact_term
+Quick question: search for Snapdragon,exact_term
+i want to know did qualcomm's long-term debt increase between 2022 and 2024?,trend
+Can you tell me locate the term Arc,exact_term
+can you tell me is micron technology's free cash flow growing or declining since 2021?,trend
+What was the free cash flow reported by AMD for fiscal Q2 2023?,fact_lookup
+Quick question: how large was Broadcom's capital expenditures in the most recent fiscal year,fact_lookup
+"Hey, how has TI's data center revenue developed since 2021",trend
+Does AMAT rely on Tower Semiconductor for manufacturing according to its 10-K?,relationship
+Was AMD's operating income larger than Intel Corporation's in 2021?,comparison
+Quick question: how did government subsidies hurt Nvidia?,explanation
+I want to know who does QCOM partner with according to its 10-K?,relationship
+Please how high was Broadcom's free cash flow during 2023,fact_lookup
+Tell me TI's automotive revenue for 2024.,fact_lookup
+Plot AMD's free cash flow between 2022 and 2024.,trend
+I want to know I need NVDA's capex in the fourth quarter of fiscal 2022,fact_lookup
+Who are Broadcom's largest customers,relationship
+Please how did TI's cash and equivalents change over time?,trend
+"Hey, how did Intel's gaming revenue change over the last three years",trend
+Tell me Applied Materials's SG&A for the fourth quarter of fiscal 2022.,fact_lookup
+I want to know AVGO or QCOM: who reported more operating margin in the most recent fiscal year,comparison
+Can you tell me qualcomm data center revenue trend during the past four fiscal years,trend
+"Please find every mention of ""HBM"".",exact_term
+How did cybersecurity incidents hurt AVGO?,explanation
+Please show Nvidia's research and development spending over the last three years.,trend
+Name the executive officers of Qualcomm according to its 10-K?,relationship
+Please which documents mention MI300X?,exact_term
+"Where does NVIDIA use the phrase ""Section 301""?",exact_term
+Broadcom revenue trend quarter by quarter in 2023,trend
+"Hey, who sits on QCOM's board",relationship
+Quick question: search for HBM3E,exact_term
+Please what was TXN's operating cash flow in the second quarter of 2021?,fact_lookup
+Can you tell me search for Jericho3-AI,exact_term
+"Find every mention of ""HBM3E"".",exact_term
+Is INTC's inventory growing or declining over time?,trend
+Can you tell me what partnerships has MU announced?,relationship
+I want to know which documents mention Instinct?,exact_term
+What is Micron Technology's inventory for Q2 2022?,fact_lookup
+Which press releases contain Meteor Lake?,exact_term
+"hey, how has qcom's capital expenditures developed from 2021 to 2024?",trend
+"hey, what risks does intel see from memory pricing",explanation
+I want to know why did QCOM's capital expenditures decline in the latest quarter?,explanation
+i want to know why is nvda exposed to climate regulation,explanation
+"Passages containing ""Section 301""",exact_term
+Please how is the VMware integration affecting Broadcom's business?,explanation
+"Hey, what is the trend in QCOM's SG&A across fiscal 2021-2024?",trend
+"Hey, who had lower inventory in fiscal Q2 2023, Micron Technology or INTC?",comparison
+"Can you tell me TI: cash and equivalents, the first quarter of fiscal 2024",fact_lookup
+Is Veoneer a customer of AMD according to its 10-K,relationship
+Quick question: AMAT compared to MU on long-term debt,comparison
+How did Intel's data center revenue change since 2021,trend
+What did Nvidia report as operating income for the first quarter of fiscal 2024?,fact_lookup
+What does Intel say about the smartphone slowdown?,explanation
+how did operating margin at texas instruments evolve in every quarter of fiscal 2024?,trend
+"Broadcom: SG&A, Q4 2021",fact_lookup
+How did industrial demand hurt Texas Instruments?,explanation
+Micron long-term debt from FY21 to FY24,trend
+Quick question: QCOM compared to Broadcom on share repurchases,comparison
+Quick question: how does AVGO's capital expenditures compare with Advanced Micro Devices's in the first quarter of fiscal 2024?,comparison
+"Which had higher net sales in the first quarter of fiscal 2024, Micron Technology or Broadcom?",comparison
+please who manufactures chips for qcom according to its 10-k?,relationship
+Find H100,exact_term
+Can you tell me what are the reasons for Advanced Micro Devices's weak data center revenue?,explanation
+Please how does Applied Materials plan to respond to automotive demand?,explanation
+What is Advanced Micro Devices's data center revenue for Q4 2021?,fact_lookup
+"Hey, how much total liabilities did TXN report for fiscal year 2022",fact_lookup
+Track QCOM's operating margin from 2021 to 2024,trend
+"""Meteor Lake""",exact_term
+I want to know what was the share repurchases reported by Nvidia for fiscal year 2022?,fact_lookup
+How much gaming revenue did Nvidia report for the second quarter of 2021?,fact_lookup
+What does AVGO say about industrial demand?,explanation
+"Hey, how is geopolitical tensions with Taiwan affecting Texas Instruments's business?",explanation
+Does any filing mention Blackwell?,exact_term
+"I want to know find every mention of ""Snapdragon"".",exact_term
+"hey, i need amat's r&d expenses in fiscal q2 2023",fact_lookup
+Look up CUDA in AVGO's documents,exact_term
+Quick question: which businesses has AMAT taken over since 2021?,relationship
+Quick question: difference between TXN and Applied Materials capital expenditures in Q4 2021,comparison
+"Hey, which press releases contain Intel 18A?",exact_term
+Broadcom's research and development spending for each period in every quarter of fiscal 2024,trend
+I want to know broadcom's dividends for each period from 2021 to 2024,trend
+What was the operating income reported by NVDA for the latest quarter?,fact_lookup
+What acquisitions has AMD made?,relationship
+List TXN's acquisitions,relationship
+Can you tell me QCOM vs INTC free cash flow 2024,comparison
+I want to know track Texas Instruments's inventory year over year.,trend
+I want to know how does Broadcom plan to respond to the shift to generative AI?,explanation
+Can you tell me track AMD's SG&A between 2022 and 2024.,trend
+Track Nvidia's automotive revenue over the last three years,trend
+Quick question: tower Semiconductor mentions,exact_term
+"I want to know where does Broadcom use the phrase ""HBM""?",exact_term
+Please history of Intel's operating cash flow in every quarter of fiscal 2024,trend
+Find 1-gamma,exact_term
+Can you tell me which customers account for most of Advanced Micro Devices's revenue according to its 10-K?,relationship
+Quick question: what is Intel Corporation's cost of revenue for the second quarter of 2021?,fact_lookup
+"Hey, rank the companies by SG&A in the third quarter of 2023",comparison
+compare txn and avgo total assets in the latest quarter.,comparison
+"""Tower Semiconductor""",exact_term
+I want to know how does the foundry strategy affect the semiconductor industry,explanation
+"Hey, what did Applied Materials report as data center revenue for the first quarter of fiscal 2024?",fact_lookup
+How does QCOM plan to respond to memory pricing,explanation
+"I want to know show text with ""Tower Semiconductor"" from AVGO",exact_term
+I want to know broadcom or Micron Technology: who reported more inventory in 2024?,comparison
+How large was AVGO's inventory in the second quarter of 2021?,fact_lookup
+"Hey, how large was MU's SG&A in fiscal 2023?",fact_lookup
+"Passages containing ""CUDA""",exact_term
+"Hey, which had higher long-term debt in FY2024, INTC or MU?",comparison
+Is TI's capex growing or declining from FY21 to FY24?,trend
+What is the trend in Applied Materials's operating margin from 2021 to 2024,trend
+Please what partnerships has Broadcom announced according to its 10-K?,relationship
+Can you tell me where is Intel 4 discussed?,exact_term
+Look up Ponte Vecchio in Intel Corporation's documents,exact_term
+What does Advanced Micro Devices say about the smartphone slowdown?,explanation
+I want to know what explains the change in Micron's operating cash flow,explanation
+why is micron technology exposed to customer concentration,explanation
+What does Qualcomm say about the inventory correction,explanation
+How has NVDA's cost of revenue developed from FY21 to FY24?,trend
+Please does NVDA have a joint venture with Samsung according to its 10-K?,relationship
+contrast micron's and applied materials's gross margin in 2024.,comparison
+Can you tell me what was INTC's inventory in the first quarter of fiscal 2024,fact_lookup
+"hey, which of qualcomm and broadcom grew earnings per share faster across fiscal 2021-2024?",comparison
+"Hey, is Nuvia a customer of AMAT according to its 10-K",relationship
+How does Nvidia plan to respond to automotive demand?,explanation
+"Give me the share repurchases figure for Qualcomm, Q4 2021.",fact_lookup
+I want to know who heads INTC's data center business,relationship
+Can you tell me what total liabilities did Micron Technology have in 2024?,fact_lookup
+I want to know QCOM vs TXN cash and equivalents the first quarter of fiscal 2024,comparison
+Where is MI300X discussed?,exact_term
+Which documents mention Arc?,exact_term
+How did cost of revenue at Nvidia evolve across fiscal 2021-2024,trend
+"i want to know find every mention of ""vmware cloud foundation""",exact_term
+"hey, contrast ti's and micron technology's capex in the latest quarter.",comparison
+Can you tell me what was the gaming revenue reported by Nvidia for 2021?,fact_lookup
+Please describe Micron Technology's strategy regarding the end of the crypto mining boom.,explanation
+Please how did AMAT's data center revenue change from 2021 to 2024?,trend
+What is behind AVGO's growth?,explanation
+i want to know what was avgo's total assets in fiscal q2 2023?,fact_lookup
+"Quick question: nvidia: operating margin, 2021",fact_lookup
+Compare Advanced Micro Devices and QCOM total liabilities in the latest quarter,comparison
+Please summarise what management says about the semiconductor downturn.,explanation
+"Find every mention of ""Snapdragon"".",exact_term
+"I want to know ""Arc""",exact_term
+i want to know how has avgo's dividends developed between 2022 and 2024?,trend
+Quick question: how large was Broadcom's total assets in the first quarter of fiscal 2024?,fact_lookup
+I want to know difference between AMAT and Qualcomm operating margin in fiscal year 2022,comparison
+Is Nvidia working with Veoneer according to its 10-K?,relationship
+"Hey, list the major customers of Intel",relationship
+"Hey, look up CoWoS in Nvidia's documents",exact_term
+Quick question: was AMD's cash and equivalents larger than AMAT's in 2024?,comparison
+"Hey, compare the SG&A of Micron Technology, AMD and Texas Instruments across fiscal 2021-2024.",comparison
+Who is TI's chief financial officer?,relationship
+Is Altera a customer of AVGO,relationship
+I want to know track Broadcom's data center revenue over time.,trend
+Why is Advanced Micro Devices exposed to rising interest rates?,explanation
+List the major customers of Intel according to its 10-K?,relationship
+Quick question: history of NVDA's gross margin in every quarter of fiscal 2024,trend
+Can you tell me look up Blackwell in QCOM's documents,exact_term
+which of advanced micro devices and nvidia grew capex faster year over year?,comparison
+Quick question: show AMD's capex in every quarter of fiscal 2024.,trend
+What are the main risk factors related to the shift to generative AI?,explanation
+Was NVDA's cash and equivalents larger than Broadcom's in 2022?,comparison
+what is txn's cash and equivalents for fiscal 2023?,fact_lookup
+I want to know what partnerships has Broadcom announced according to its 10-K?,relationship
+Which suppliers does QCOM depend on?,relationship
+Compare MU and AMD net sales in Q4 2021.,comparison
+"hey, what drove intel's net sales in q2 2022",explanation
+"Hey, who heads Qualcomm's data center business",relationship
+Quick question: rank the companies by free cash flow in fiscal Q2 2023.,comparison
+Which press releases contain Snapdragon?,exact_term
+Please why did QCOM's automotive revenue decline in the fourth quarter of fiscal 2022?,explanation
+How has AMAT's net income developed since 2021?,trend
+"Hey, which companies collaborate with Micron?",relationship
+"Can you tell me find every mention of ""Grace CPU"".",exact_term
+What acquisitions has Texas Instruments made,relationship
+Please what did Advanced Micro Devices report as total liabilities for fiscal 2023?,fact_lookup
+net sales of Nvidia in the fourth quarter of fiscal 2022?,fact_lookup
+"Hey, show Nvidia's free cash flow over fiscal 2022 and 2023.",trend
+Can you tell me does Micron have a joint venture with Xilinx according to its 10-K?,relationship
+Quick question: which of NVDA and INTC grew research and development spending faster year over year?,comparison
+Explain the impact of the semiconductor downturn on AMD,explanation
+I want to know did Qualcomm's earnings per share increase across fiscal 2021-2024?,trend
+quick question: capex of avgo in the second quarter of 2021?,fact_lookup
+"Hey, name the executive officers of AMD",relationship
+quick question: how has nvda's gross margin developed since 2021?,trend
+How does export controls on China affect the semiconductor industry?,explanation
+How did the foundry strategy hurt Advanced Micro Devices?,explanation
+How is automotive demand affecting Advanced Micro Devices's business,explanation
+Which company had the highest gross margin in the latest quarter,comparison
+Quick question: does any filing mention IDM 2.0?,exact_term
+I want to know was Micron Technology's total liabilities larger than AMAT's in 2021,comparison
+Can you tell me why did free cash flow improve at Applied Materials?,explanation
+I want to know how has Micron Technology's operating income developed from 2021 to 2024?,trend
+I want to know who manufactures chips for NVIDIA according to its 10-K?,relationship
+quick question: qualcomm's gross margin for each period between 2022 and 2024,trend
+Please how did NVDA's total liabilities change over time?,trend
+"Can you tell me find every mention of ""Meteor Lake"".",exact_term
+Does INTC rely on Kokusai Electric for manufacturing according to its 10-K?,relationship
+Can you tell me how does Micron plan to respond to the shift to generative AI?,explanation
+Contrast Applied Materials's and QCOM's SG&A in 2022,comparison
+"Where does NVIDIA use the phrase ""Entity List""?",exact_term
+Explain the impact of climate regulation on Qualcomm.,explanation
+summarise what management says about supply constraints.,explanation
+Compare Advanced Micro Devices and Applied Materials gaming revenue in FY2024.,comparison
+Plot MU's share repurchases over the last three years.,trend
+"Please which had higher earnings per share in 2023, AVGO or Micron",comparison
+Quick question: which of Advanced Micro Devices and TI grew long-term debt faster in every quarter of fiscal 2024?,comparison
+I want to know compare AMD and TXN free cash flow in 2023.,comparison
+Was Applied Materials's SG&A larger than MU's in Q4 2021?,comparison
+Who are AMD's competitors,relationship
+Please how large was Micron's capital expenditures in the first quarter of fiscal 2024?,fact_lookup
+"Can you tell me show text with ""Ryzen"" from Broadcom",exact_term
+I want to know where is EUV discussed,exact_term
+Please what was TI's R&D expenses in 2021?,fact_lookup
+I need Applied Materials's inventory in Q4 2021,fact_lookup
+"I want to know where does Advanced Micro Devices use the phrase ""1-gamma""",exact_term
+Please which suppliers does Advanced Micro Devices depend on according to its 10-K?,relationship
+who did micron technology buy?,relationship
+Can you tell me compare AVGO and MU data center revenue in the latest quarter.,comparison
+"Who had lower SG&A in 2023, NVIDIA or Intel",comparison
+quick question: is brookfield a customer of broadcom?,relationship
+What is the trend in NVDA's cost of revenue over time,trend
+I want to know difference between Intel Corporation and Texas Instruments free cash flow in 2021,comparison
+I want to know what is the trend in Nvidia's gaming revenue quarter by quarter in 2023?,trend
+Find references to CHIPS Act,exact_term
+Quick question: is Veoneer a customer of NVIDIA?,relationship
+I want to know where is VMware Cloud Foundation discussed,exact_term
+Can you tell me what was the long-term debt reported by AVGO for 2022?,fact_lookup
+"Hey, does any filing mention Ponte Vecchio?",exact_term
+"Nvidia: earnings per share, the second quarter of 2021",fact_lookup
+What automotive revenue did AMD have in the most recent fiscal year?,fact_lookup
+micron technology long-term debt the second quarter of 2021,fact_lookup
+quick question: how has mu's operating cash flow developed over time?,trend
+"Hey, explain the impact of the chip shortage on MU",explanation
+How does Broadcom's total assets compare with Advanced Micro Devices's in the first quarter of fiscal 2024?,comparison
+Compare Broadcom and Qualcomm total liabilities in the third quarter of 2023,comparison
+who are applied materials's largest customers,relationship
+Please look up VMware Cloud Foundation in Texas Instruments's documents,exact_term
+"Hey, AMD compared to Texas Instruments on gross margin",comparison
+What was the SG&A reported by NVDA for the first quarter of fiscal 2024?,fact_lookup
+Please name Intel's main rivals?,relationship
+Can you tell me how is data center spending affecting Nvidia's business?,explanation
+how has advanced micro devices's data center revenue developed from 2021 to 2024?,trend
+i want to know which companies did nvidia acquire?,relationship
+How has AMD's cash and equivalents developed over fiscal 2022 and 2023?,trend
+"compare the automotive revenue of amat, broadcom and micron across fiscal 2021-2024",comparison
+How is industrial demand affecting Nvidia's business,explanation
+Quick question: did INTC complete the acquisition of Mobileye?,relationship
+Please plot Intel Corporation's R&D expenses over time.,trend
+Please why did NVIDIA's total assets decline in Q4 2021?,explanation
+i want to know does avgo rely on tsmc for manufacturing?,relationship
+Please show Broadcom's operating income from 2021 to 2024.,trend
+Can you tell me I need Advanced Micro Devices's research and development spending in 2023,fact_lookup
+Is VMware a customer of Micron?,relationship
+Broadcom total liabilities since 2021,trend
+Who are Applied Materials's largest customers,relationship
+Quick question: does INTC rely on Samsung for manufacturing according to its 10-K?,relationship
+i need amat's capex in the second quarter of 2021,fact_lookup
+can you tell me where is cowos discussed?,exact_term
+list amd's acquisitions?,relationship
+How does Qualcomm plan to respond to AI demand,explanation
+history of advanced micro devices's dividends between 2022 and 2024,trend
+"Hey, locate the term Ponte Vecchio",exact_term
+"Compare the operating margin of Advanced Micro Devices, NVDA and Qualcomm across fiscal 2021-2024.",comparison
+Quick question: why did Qualcomm's cash and equivalents decline in the fourth quarter of fiscal 2022?,explanation
+How did earnings per share at Broadcom evolve year over year,trend
+how does nvidia's sg&a compare with amat's in q4 2021,comparison
+Describe NVDA's strategy regarding supply constraints,explanation
+Can you tell me what risks does Broadcom see from geopolitical tensions with Taiwan?,explanation
+TI compared to Qualcomm on SG&A,comparison
+"please compare the capital expenditures of texas instruments, broadcom and qcom from 2021 to 2024.",comparison
+Please how high was Intel's long-term debt during the latest quarter?,fact_lookup
+I want to know which company had the highest dividends in 2022,comparison
+Which companies did Intel Corporation acquire?,relationship
+Rank the companies by free cash flow in 2024.,comparison
+Quick question: track Qualcomm's earnings per share since 2021,trend
+Can you tell me show AMAT's operating margin from FY21 to FY24.,trend
+Find NVIDIA's operating cash flow for fiscal Q2 2023.,fact_lookup
+What is behind Broadcom's growth,explanation
+what was the capital expenditures reported by mu for fy2024?,fact_lookup
+Who are QCOM's largest customers?,relationship
+tell me txn's operating margin for 2024,fact_lookup
+what is behind amat's growth?,explanation
+How did Nvidia's inventory change from 2021 to 2024?,trend
+Please find IDM 2.0,exact_term
+"Quick question: where does Broadcom use the phrase ""Entity List""?",exact_term
+texas instruments operating income q3 fy24,fact_lookup
+Can you tell me tell me Texas Instruments's share repurchases for the third quarter of 2023.,fact_lookup
+Explain the impact of customer concentration on NVDA.,explanation
+"Hey, show text with ""Entity List"" from Nvidia",exact_term
+Which of TI and Nvidia grew operating cash flow faster quarter by quarter in 2023?,comparison
+Does AMD have a joint venture with Pensando?,relationship
+What did Intel Corporation report as operating cash flow for the first quarter of fiscal 2024?,fact_lookup
+Can you tell me who is the CEO of AMD?,relationship
+please which companies collaborate with broadcom,relationship
+What drove Applied Materials's net sales in Q2 2022?,explanation
+What is Intel Corporation's net income for the second quarter of 2021?,fact_lookup
+I want to know what are the reasons for AMAT's weak automotive revenue?,explanation
+can you tell me track broadcom's operating margin across fiscal 2021-2024,trend
+applied materials compared to micron on automotive revenue,comparison
+Please does any filing mention Xilinx?,exact_term
+How much capital expenditures did Micron Technology report for 2021?,fact_lookup
+What does AMAT say about the VMware integration?,explanation
+Quick question: what are the main risk factors related to competition from Arm-based chips?,explanation
+please is intel corporation's inventory growing or declining since 2021?,trend
+What explains the change in Broadcom's dividends?,explanation
+quick question: who did intel buy,relationship
+What is the trend in QCOM's EPS between 2022 and 2024,trend
+"Where does AMAT use the phrase ""Meteor Lake""?",exact_term
+"Show text with ""DGX Cloud"" from TXN",exact_term
+Quick question: what was the net income reported by Qualcomm for FY2024?,fact_lookup
+"Hey, was AMAT's capex larger than Qualcomm's in the fourth quarter of fiscal 2022?",comparison
+track intel's data center revenue from fy21 to fy24.,trend
+"Hey, is Broadcom's total assets growing or declining during the past four fiscal years",trend
+MU net sales 2023,fact_lookup
+Can you tell me which foundries does AVGO use?,relationship
+"Please AMAT: capital expenditures, the latest quarter",fact_lookup
+What risks does NVDA see from the smartphone slowdown?,explanation
+show micron's earnings per share across fiscal 2021-2024.,trend
+does applied materials have a joint venture with brookfield,relationship
+Quick question: AVGO's operating income for each period during the past four fiscal years,trend
+"Hey, is Qualcomm's free cash flow growing or declining between 2022 and 2024?",trend
+Look up Omniverse in TXN's documents,exact_term
+Please compare AMAT and MU cash and equivalents in FY2024,comparison
+Did AVGO complete the acquisition of Apple,relationship
+Who does AMD partner with,relationship
+Plot QCOM's cash and equivalents during the past four fiscal years.,trend
+Quick question: tell me AVGO's capital expenditures for 2024.,fact_lookup
+who does micron technology compete with in gpus according to its 10-k?,relationship
+How does government subsidies affect the semiconductor industry?,explanation
+How large was INTC's capex in the second quarter of 2021,fact_lookup
+What are the main risk factors related to customer concentration?,explanation
+"Quick question: give me the net sales figure for Qualcomm, Q4 2021.",fact_lookup
+"Hey, operating cash flow of TXN in 2024?",fact_lookup
+"please ""1-gamma""",exact_term
+"Can you tell me ""Entity List""",exact_term
+Quick question: how does Micron Technology's free cash flow compare with Broadcom's in fiscal 2023,comparison
+Please how did free cash flow at Intel Corporation evolve from 2021 to 2024?,trend
+Difference between Micron Technology and Texas Instruments operating cash flow in the fourth quarter of fiscal 2022,comparison
+I want to know difference between Texas Instruments and AMD research and development spending in fiscal 2023,comparison
+Which customers account for most of NVIDIA's revenue,relationship
+I want to know rank the companies by total assets in the fourth quarter of fiscal 2022.,comparison
+Show Micron Technology's free cash flow over time.,trend
+"Hey, what does TXN say about geopolitical tensions with Taiwan?",explanation
+How does Applied Materials's operating margin compare with Micron Technology's in Q3 FY24,comparison
+"Can you tell me MU: operating margin, 2023",fact_lookup
+"Hey, who is the president of Micron according to its 10-K",relationship
+"Hey, what risks does Micron see from competition from Arm-based chips?",explanation
+History of Applied Materials's net sales across fiscal 2021-2024,trend
+Quick question: who are Intel's largest customers according to its 10-K?,relationship
+What risks does Qualcomm see from customer concentration?,explanation
+Can you tell me where is MI300 discussed?,exact_term
+Please texas Instruments compared to Advanced Micro Devices on capex,comparison
+"Compare the operating income of AVGO, MU and Applied Materials across fiscal 2021-2024.",comparison
+Locate the term Snapdragon,exact_term
+Find references to MI300X,exact_term
+"I want to know show text with ""DGX Cloud"" from AMD",exact_term
+search for tomahawk 5,exact_term
+"Hey, search for HBM",exact_term
+Quick question: tell me AVGO's research and development spending for the third quarter of 2023,fact_lookup
+"Micron: net sales, Q4 2021",fact_lookup
+Can you tell me what factors influence Micron Technology's net sales?,explanation
+"Quick question: find every mention of ""Ponte Vecchio"".",exact_term
+What was MU's research and development spending in FY2024?,fact_lookup
+Please what did Micron report as capital expenditures for the first quarter of fiscal 2024?,fact_lookup
+What are the reasons for MU's weak inventory?,explanation
+Who is the CEO of QCOM?,relationship
+I want to know how did R&D expenses at Intel evolve over fiscal 2022 and 2023?,trend
+How much capex did Nvidia report for 2024?,fact_lookup
+i want to know search for instinct,exact_term
+"Find every mention of ""Tower Semiconductor"".",exact_term
+Please list Intel's acquisitions according to its 10-K?,relationship
+how did txn's gaming revenue change across fiscal 2021-2024,trend
+"Hey, broadcom: earnings per share, Q2 2022",fact_lookup
+show txn's capex across fiscal 2021-2024.,trend
+Which of MU and Applied Materials grew inventory faster during the past four fiscal years,comparison
+History of AVGO's free cash flow from FY21 to FY24,trend
+"Hey, who are AMAT's competitors",relationship
+Can you tell me what is behind Broadcom's growth?,explanation
+Broadcom's revenue for each period over time,trend
+Please QCOM compared to INTC on operating cash flow,comparison
+I want to know which suppliers does AVGO depend on?,relationship
+"Hey, which foundries does QCOM use?",relationship
+Can you tell me tell me Qualcomm's share repurchases for the fourth quarter of fiscal 2022.,fact_lookup
+quick question: what are the main risk factors related to export controls on china,explanation
+can you tell me show applied materials's free cash flow across fiscal 2021-2024.,trend
+NVIDIA SG&A trend between 2022 and 2024,trend
+Who sits on AMD's board?,relationship
+Find Intel's dividends for FY2024.,fact_lookup
+I want to know who is NVIDIA's chief financial officer,relationship
+How does MU's total liabilities compare with TXN's in the latest quarter?,comparison
+"Which had higher cash and equivalents in 2022, Advanced Micro Devices or TI",comparison
+Quick question: TXN research and development spending trend quarter by quarter in 2023,trend
+Can you tell me look up Omniverse in Qualcomm's documents,exact_term
+Where is Meteor Lake discussed?,exact_term
+i want to know who manufactures chips for qualcomm,relationship
+"Hey, find every mention of ""EPYC"".",exact_term
+AVGO data center revenue Q4 2021,fact_lookup
+Does any filing mention IDM 2.0?,exact_term
+Is AVGO's total liabilities growing or declining over the last three years?,trend
+"Hey, compare the long-term debt of AVGO, Qualcomm and Intel during the past four fiscal years.",comparison
+Please who did Nvidia buy,relationship
+What capital expenditures did AVGO have in the fourth quarter of fiscal 2022?,fact_lookup
+how does supply constraints affect the semiconductor industry?,explanation
+Please what is the trend in NVIDIA's gaming revenue over fiscal 2022 and 2023?,trend
+"Hey, TI vs Micron gross margin fiscal Q2 2023",comparison
+locate the term omniverse,exact_term
+Difference between QCOM and TI operating cash flow in 2023,comparison
+What did INTC report as inventory for fiscal 2023,fact_lookup
+Quick question: AVGO share repurchases since 2021,trend
+Plot Micron Technology's capex over fiscal 2022 and 2023.,trend
+I want to know plot AMD's free cash flow in every quarter of fiscal 2024,trend
+Can you tell me plot MU's net sales from FY21 to FY24.,trend
+I want to know did Micron complete the acquisition of Xilinx,relationship
+"Passages containing ""Meteor Lake""",exact_term
+i want to know qualcomm dividends q1 fy2023,fact_lookup
+"Hey, micron share repurchases trend over the last three years",trend
+How does NVDA plan to respond to geopolitical tensions with Taiwan,explanation
+Please how has Intel's cost of revenue developed from FY21 to FY24?,trend
+Can you tell me how high was Micron Technology's long-term debt during Q4 2021?,fact_lookup
+Please how did Applied Materials's net sales change over the last three years?,trend
+"Hey, how did Micron's EPS change from 2021 to 2024?",trend
+"AVGO: EPS, the fourth quarter of fiscal 2022",fact_lookup
+Micron operating income trend from 2021 to 2024,trend
+Contrast TI's and AVGO's gaming revenue in FY2024.,comparison
+"Can you tell me which had higher dividends in Q2 2022, Texas Instruments or Qualcomm?",comparison
+"Hey, what drove Applied Materials's gross margin in the most recent fiscal year?",explanation
+I want to know applied Materials operating margin fiscal Q2 2023,fact_lookup
+What was MU's dividends in the latest quarter?,fact_lookup
+Find DGX Cloud,exact_term
+"Where does Intel Corporation use the phrase ""Grace CPU""?",exact_term
+Can you tell me who sits on AMD's board according to its 10-K?,relationship
+can you tell me which companies did txn acquire?,relationship
+Please meteor Lake mentions,exact_term
+Please how is customer concentration affecting TI's business?,explanation
+Qualcomm's R&D expenses for each period quarter by quarter in 2023,trend
+Can you tell me search for Tower Semiconductor,exact_term
+How has Qualcomm's free cash flow developed during the past four fiscal years?,trend
+"Hey, what is behind AMAT's growth?",explanation
+Please why is NVDA exposed to the VMware integration?,explanation
+Locate the term Jericho3-AI,exact_term
+Can you tell me how did the end of the crypto mining boom hurt Micron?,explanation
+"Passages containing ""Tower Semiconductor""",exact_term
+"Who had lower R&D expenses in 2024, Broadcom or NVIDIA",comparison
+I want to know difference between AMD and Micron revenue in the latest quarter,comparison
+Please which of NVIDIA and Micron Technology grew free cash flow faster in every quarter of fiscal 2024?,comparison
+"Hey, who does Intel Corporation compete with in GPUs?",relationship
+name the executive officers of intel corporation,relationship
+I want to know advanced Micro Devices compared to Qualcomm on net income,comparison
+"Where does NVDA use the phrase ""Instinct""",exact_term
+"I want to know find every mention of ""1-gamma"".",exact_term
+I want to know AMAT vs Micron Technology free cash flow the second quarter of 2021,comparison
+How has Micron Technology's operating cash flow developed year over year,trend
+Can you tell me who is the CEO of QCOM?,relationship
+Which companies collaborate with Intel Corporation according to its 10-K,relationship
+how did texas instruments's research and development spending change in every quarter of fiscal 2024?,trend
+Quick question: which documents mention Blackwell?,exact_term
+List the major customers of Broadcom according to its 10-K?,relationship
+i want to know which documents mention intel 4?,exact_term
+"hey, what risks does nvidia see from currency fluctuations",explanation
+Please micron Technology or Intel Corporation: who reported more operating cash flow in the fourth quarter of fiscal 2022?,comparison
+Can you tell me which company had the highest automotive revenue in 2022,comparison
+I want to know cost of revenue of Applied Materials in Q1 FY2023?,fact_lookup
+Why did revenue improve at TXN?,explanation
+"Hey, how much did Applied Materials pay for Samsung?",relationship
+"Hey, find every mention of ""Intel 4""",exact_term
+Quick question: TXN or AMAT: who reported more net sales in fiscal Q2 2023?,comparison
+Does NVIDIA have a joint venture with ZT Systems according to its 10-K?,relationship
+"Hey, AVGO free cash flow Q2 2022",fact_lookup
+"Hey, how did capital expenditures at AVGO evolve since 2021?",trend
+"can you tell me show text with ""jacinto"" from amd",exact_term
+I need AMD's operating income in Q3 FY24,fact_lookup
+Please where is 1-gamma discussed?,exact_term
+Describe MU's strategy regarding the shift to generative AI.,explanation
+How did competition from Arm-based chips hurt Intel Corporation,explanation
+Can you tell me how high was Intel Corporation's earnings per share during the fourth quarter of fiscal 2022?,fact_lookup
+Is Altera a rival of AVGO,relationship
+i want to know find micron's operating cash flow for 2022.,fact_lookup
+"Hey, which companies did AMD acquire?",relationship
+"Hey, find NVIDIA's total liabilities for Q1 FY2023.",fact_lookup
+Was NVIDIA's capex larger than Texas Instruments's in Q2 2022?,comparison
+Can you tell me how high was Broadcom's capex during Q4 2021?,fact_lookup
+Please history of NVIDIA's R&D expenses between 2022 and 2024,trend
+Was Advanced Micro Devices's revenue larger than Micron Technology's in FY2024?,comparison
+What is the trend in MU's capital expenditures over the last three years?,trend
+Please what was the net income reported by Advanced Micro Devices for Q2 2022?,fact_lookup
+What was INTC's capital expenditures in the third quarter of 2023,fact_lookup
+is kokusai electric a rival of amat?,relationship
+I want to know QCOM compared to AMD on operating income,comparison
+how does micron technology's capex compare with advanced micro devices's in the latest quarter?,comparison
+"""CUDA""",exact_term
+Quick question: did AVGO's automotive revenue increase during the past four fiscal years?,trend
+"give me the free cash flow figure for texas instruments, 2022.",fact_lookup
+I want to know qualcomm or Micron: who reported more R&D expenses in Q3 FY24?,comparison
+I want to know what share repurchases did INTC have in FY2024?,fact_lookup
+Quick question: how has Intel Corporation's cash and equivalents developed between 2022 and 2024?,trend
+Which companies compete with Intel Corporation,relationship
+"i want to know show text with ""spectrum-x"" from broadcom",exact_term
+Quick question: how much operating margin did QCOM report for the most recent fiscal year?,fact_lookup
+Can you tell me who manufactures chips for AVGO?,relationship
+which companies did amat acquire?,relationship
+quick question: show qcom's cash and equivalents over fiscal 2022 and 2023.,trend
+What are the reasons for Micron Technology's weak inventory?,explanation
+quick question: how does amd plan to respond to climate regulation?,explanation
+Can you tell me does NVDA rely on Altera for manufacturing?,relationship
+Please which documents mention VMware Cloud Foundation?,exact_term
+I want to know AVGO or AMAT: who reported more long-term debt in Q4 2021?,comparison
+Quick question: who manufactures chips for Qualcomm?,relationship
+"I want to know find every mention of ""Ryzen"".",exact_term
+is amd's capital expenditures growing or declining quarter by quarter in 2023?,trend
+"Hey, look up Section 301 in AMAT's documents",exact_term
+can you tell me compare nvidia and applied materials capex in q1 fy2023.,comparison
+Quick question: long-term debt of Advanced Micro Devices in Q2 2022?,fact_lookup
+"Give me the automotive revenue figure for Micron Technology, Q2 2022.",fact_lookup
+Can you tell me summarise what management says about government subsidies.,explanation
+Which documents mention Intel 4?,exact_term
+Quick question: how does Broadcom plan to respond to memory pricing?,explanation
+What drove AVGO's operating margin in the second quarter of 2021?,explanation
+"i want to know show text with ""vmware cloud foundation"" from texas instruments",exact_term
+Rank the companies by EPS in the second quarter of 2021.,comparison
+What was INTC's data center revenue in the third quarter of 2023?,fact_lookup
+"hey, which press releases contain hbm3e?",exact_term
+I want to know what risks does AVGO see from export controls on China?,explanation
+I want to know how does Intel's inventory compare with Qualcomm's in Q2 2022?,comparison
+Is Applied Materials's operating income growing or declining in every quarter of fiscal 2024?,trend
+Quick question: find Applied Materials's share repurchases for 2022,fact_lookup
+TXN long-term debt over time,trend
+"Show text with ""IDM 2.0"" from AMD",exact_term
+quick question: how did gross margin at broadcom evolve since 2021?,trend
+Can you tell me micron Technology or AMD: who reported more revenue in the third quarter of 2023?,comparison
+History of TI's free cash flow over time,trend
+AMD automotive revenue Q2 2022,fact_lookup
+Quick question: does any filing mention Entity List?,exact_term
+"hey, does any filing mention chips act?",exact_term
+where is chips act discussed?,exact_term
+Please compare AMD and AMAT total assets in Q1 FY2023.,comparison
+What is Intel's EPS for the fourth quarter of fiscal 2022?,fact_lookup
+Which company had the highest share repurchases in 2023,comparison
+"Passages containing ""EUV""",exact_term
+"hey, search for snapdragon",exact_term
+How does Texas Instruments plan to respond to industrial demand?,explanation
+TI operating income trend during the past four fiscal years,trend
+"Hey, QCOM or Micron: who reported more share repurchases in 2023?",comparison
+"Where does NVIDIA use the phrase ""HBM""?",exact_term
+i want to know qcom eps trend across fiscal 2021-2024,trend
+"Which had higher operating cash flow in 2024, Applied Materials or Advanced Micro Devices?",comparison
+"Broadcom: operating cash flow, fiscal year 2022",fact_lookup
+Which customers account for most of Applied Materials's revenue?,relationship
+Please who does Intel partner with?,relationship
+Quick question: does any filing mention Crucial?,exact_term
+Can you tell me find IDM 2.0,exact_term
+I want to know compare Advanced Micro Devices and Applied Materials earnings per share in fiscal 2023.,comparison
+Quick question: history of NVIDIA's research and development spending over fiscal 2022 and 2023,trend
+How does INTC's total assets compare with Texas Instruments's in fiscal year 2022,comparison
+I want to know what drove TXN's data center revenue in the first quarter of fiscal 2024?,explanation
+Quick question: find EUV,exact_term
+"Hey, summarise what management says about the inventory correction.",explanation
+"Can you tell me compare the gaming revenue of AMAT, QCOM and INTC from FY21 to FY24.",comparison
+can you tell me does any filing mention blackwell?,exact_term
+How high was QCOM's gaming revenue during 2021?,fact_lookup
+please rank the companies by total assets in 2023.,comparison
+"Give me the gross margin figure for Texas Instruments, the latest quarter",fact_lookup
+Can you tell me instinct mentions,exact_term
+Quick question: how high was AMD's revenue during the first quarter of fiscal 2024?,fact_lookup
+Who are Broadcom's largest customers according to its 10-K?,relationship
+Please which company had the highest inventory in Q4 2021?,comparison
+find tower semiconductor,exact_term
+find micron's gaming revenue for fiscal 2023.,fact_lookup
+Can you tell me how does MU's cash and equivalents compare with QCOM's in fiscal year 2022,comparison
+Can you tell me track AVGO's net income since 2021,trend
+I want to know what are the main risk factors related to currency fluctuations?,explanation
+Please list the major customers of QCOM,relationship
+I want to know does any filing mention CoWoS?,exact_term
+Rank the companies by EPS in 2021.,comparison
+What drove Advanced Micro Devices's data center revenue in fiscal 2023?,explanation
+Who are Nvidia's largest customers,relationship
+Please what is behind Broadcom's growth,explanation
+"Hey, describe Applied Materials's strategy regarding export controls on China",explanation
+"Hey, is VMware a customer of NVDA according to its 10-K",relationship
+Please how did Applied Materials's revenue change in every quarter of fiscal 2024?,trend
+how much operating cash flow did nvidia report for fiscal 2023?,fact_lookup
+Quick question: TI or AVGO: who reported more revenue in fiscal Q2 2023,comparison
+"Hey, where is Spectrum-X discussed?",exact_term
+Can you tell me list the major customers of INTC?,relationship
+"Please ""Tomahawk 5""",exact_term
+History of NVDA's operating margin between 2022 and 2024,trend
+Can you tell me does Applied Materials rely on Tower Semiconductor for manufacturing,relationship
+Can you tell me advanced Micro Devices's automotive revenue for each period across fiscal 2021-2024,trend
+Name Intel's main rivals?,relationship
+Please was Texas Instruments's revenue larger than Qualcomm's in the fourth quarter of fiscal 2022?,comparison
+"hey, how does amd plan to respond to ai demand?",explanation
+Which suppliers does AVGO depend on?,relationship
+Can you tell me broadcom compared to NVIDIA on SG&A,comparison
+"Hey, what is behind AMD's growth",explanation
+"Hey, intel: inventory, the fourth quarter of fiscal 2022",fact_lookup
+"Find every mention of ""Jericho3-AI""",exact_term
+Quick question: how did data center revenue at QCOM evolve during the past four fiscal years,trend
+I want to know what drove Micron's operating margin in 2024?,explanation
+find references to intel 4,exact_term
+Which foundries does INTC use,relationship
+Who does NVIDIA compete with in GPUs according to its 10-K?,relationship
+Quick question: find Qualcomm's data center revenue for the most recent fiscal year,fact_lookup
+Please what did Micron Technology report as SG&A for 2021?,fact_lookup
+why is amat exposed to the semiconductor downturn?,explanation
+TI compared to Advanced Micro Devices on cash and equivalents,comparison
+Which companies did TI acquire according to its 10-K?,relationship
+What does Qualcomm say about climate regulation?,explanation
+Please why did operating cash flow improve at AMAT?,explanation
+Difference between Broadcom and TXN SG&A in the most recent fiscal year,comparison
+"Hey, what is Applied Materials's operating margin for the first quarter of fiscal 2024?",fact_lookup
+i want to know compare advanced micro devices and texas instruments operating cash flow in fiscal 2023.,comparison
+Who manufactures chips for INTC,relationship
+Please how does Advanced Micro Devices plan to respond to the foundry strategy,explanation
+Is AMD's dividends growing or declining over fiscal 2022 and 2023?,trend
+i want to know nvidia compared to amd on research and development spending,comparison
+Contrast Micron's and Advanced Micro Devices's free cash flow in fiscal Q2 2023,comparison
+I want to know applied Materials share repurchases year over year,trend
+"Hey, what is the trend in INTC's total assets from 2021 to 2024?",trend
+Look up Entity List in Qualcomm's documents,exact_term
+Was AMAT's share repurchases larger than NVDA's in the latest quarter?,comparison
+Please who does QCOM partner with?,relationship
+I want to know which companies compete with NVDA?,relationship
+please which company had the highest gaming revenue in the third quarter of 2023?,comparison
+i want to know search for xilinx,exact_term
+"Hey, which executives left Intel",relationship
+Can you tell me why did Qualcomm's capex decline in the second quarter of 2021?,explanation
+Quick question: nvidia net sales Q3 FY24,fact_lookup
+Can you tell me who are Advanced Micro Devices's largest customers?,relationship
+can you tell me i need amd's long-term debt in 2022,fact_lookup
+which documents mention jacinto?,exact_term
+Why did Nvidia's data center revenue decline in Q2 2022?,explanation
+I want to know AVGO free cash flow over time,trend
+Is Advanced Micro Devices's capital expenditures growing or declining from 2021 to 2024?,trend
+I want to know which companies collaborate with TI?,relationship
+Please QCOM or AVGO: who reported more inventory in the third quarter of 2023?,comparison
+Quick question: what does Advanced Micro Devices say about geopolitical tensions with Taiwan?,explanation
+Can you tell me which companies did Qualcomm acquire according to its 10-K?,relationship
+Look up HBM in AVGO's documents,exact_term
+please name the executive officers of qcom,relationship
+Does AMD have a joint venture with Brookfield,relationship
+How does MU's operating margin compare with Nvidia's in the fourth quarter of fiscal 2022,comparison
+Tell me NVIDIA's inventory for Q1 FY2023,fact_lookup
+Who leads Texas Instruments according to its 10-K,relationship
+"Show text with ""AI PC"" from Qualcomm",exact_term
+can you tell me mu or amat: who reported more operating income in 2024?,comparison
+Please difference between NVDA and AVGO earnings per share in 2022,comparison
+Track Micron's inventory between 2022 and 2024.,trend
+Name the executive officers of AMAT,relationship
+Which company had the highest earnings per share in Q1 FY2023?,comparison
+"Find every mention of ""Section 301"".",exact_term
+How is currency fluctuations affecting AMD's business?,explanation
+I want to know does any filing mention EUV?,exact_term
+Is Qualcomm's gross margin growing or declining across fiscal 2021-2024,trend
+describe amat's strategy regarding industrial demand,explanation
+I want to know find Intel's gross margin for 2022.,fact_lookup
+Quick question: summarise what management says about industrial demand.,explanation
+Track TI's capex in every quarter of fiscal 2024.,trend
+I want to know who manufactures chips for Texas Instruments according to its 10-K?,relationship
+Tell me TXN's SG&A for the fourth quarter of fiscal 2022.,fact_lookup
+I want to know texas Instruments net income over fiscal 2022 and 2023,trend
+Why is AMD exposed to weak PC demand?,explanation
+"Where does AMD use the phrase ""Crucial""?",exact_term
+I need INTC's net income in 2021,fact_lookup
+IDM 2.0 mentions,exact_term
+Intel Corporation vs Broadcom long-term debt FY2024,comparison
+Rank the companies by long-term debt in fiscal year 2022.,comparison
+"Can you tell me passages containing ""Entity List""",exact_term
+I want to know where is EUV discussed?,exact_term
+Can you tell me capex of Intel in the third quarter of 2023?,fact_lookup
+Track TI's long-term debt over time.,trend
+Which press releases contain Blackwell?,exact_term
+I want to know who does Intel Corporation partner with according to its 10-K,relationship
+"Hey, why did net sales improve at Applied Materials?",explanation
+I want to know summarise what management says about the inventory correction.,explanation
+Advanced Micro Devices's dividends for each period across fiscal 2021-2024,trend
+Advanced Micro Devices total assets trend over time,trend
+Which businesses has Advanced Micro Devices taken over since 2021?,relationship
+Quick question: search for DGX Cloud,exact_term
+What are the reasons for Texas Instruments's weak operating cash flow?,explanation
+"Hey, was Qualcomm's cash and equivalents larger than AVGO's in fiscal year 2022",comparison
+"Hey, what acquisitions has Nvidia made",relationship
+"Hey, which had higher operating margin in Q1 FY2023, Advanced Micro Devices or Applied Materials",comparison
+Which companies compete with MU according to its 10-K?,relationship
+Rank the companies by cash and equivalents in fiscal year 2022.,comparison
+"Hey, how large was Intel Corporation's cost of revenue in 2022?",fact_lookup
+locate the term snapdragon,exact_term
+quick question: micron technology vs nvidia capital expenditures the latest quarter,comparison
+Can you tell me search for CHIPS Act,exact_term
+"I want to know who had lower EPS in 2021, AVGO or Qualcomm?",comparison
+Quick question: track QCOM's cash and equivalents over time.,trend
+Omniverse mentions,exact_term
+Can you tell me track Qualcomm's EPS across fiscal 2021-2024.,trend
+"Hey, intel Corporation: operating margin, Q4 2021",fact_lookup
+Which press releases contain Section 301?,exact_term
+Can you tell me why did TI's total assets decline in the second quarter of 2021,explanation
+Who does Intel Corporation compete with in GPUs?,relationship
+Please track Advanced Micro Devices's earnings per share year over year.,trend
+Please what happened to NVIDIA's deal with Pensando,relationship
+"hey, summarise what management says about the smartphone slowdown.",explanation
+TI free cash flow 2022,fact_lookup
+I want to know what is behind TXN's growth?,explanation
+"Hey, did INTC's free cash flow increase between 2022 and 2024",trend
+How does Broadcom's operating cash flow compare with QCOM's in the third quarter of 2023?,comparison
+"Hey, find Applied Materials's total liabilities for Q1 FY2023.",fact_lookup
+dividends of Texas Instruments in fiscal Q2 2023,fact_lookup
+Please where is Xilinx discussed,exact_term
+Find Grace CPU,exact_term
+Can you tell me how does MU's total liabilities compare with NVIDIA's in Q3 FY24,comparison
+"Hey, what was Micron's revenue in Q1 FY2023?",fact_lookup
+I want to know does any filing mention HBM3E?,exact_term
+Intel Corporation's research and development spending for each period between 2022 and 2024,trend
+"Hey, how did dividends at INTC evolve from 2021 to 2024?",trend
+"Can you tell me show text with ""Spectrum-X"" from TXN",exact_term
+Please AMD inventory 2023,fact_lookup
+Has Nvidia announced any mergers,relationship
+Please find INTC's SG&A for 2022,fact_lookup
+what drove broadcom's earnings per share in 2024?,explanation
+"I want to know compare the operating income of AVGO, Applied Materials and TI over time.",comparison
+Quick question: find Intel 4,exact_term
+Please explain the impact of customer concentration on TI.,explanation
+Difference between QCOM and Intel Corporation total assets in fiscal 2023,comparison
+"Hey, what factors influence AVGO's R&D expenses?",explanation
+Can you tell me contrast AVGO's and TXN's research and development spending in 2022,comparison
+Rank the companies by dividends in fiscal year 2022.,comparison
+I want to know what partnerships has Intel Corporation announced according to its 10-K?,relationship
+Please is Brookfield a rival of INTC?,relationship
+"Passages containing ""Snapdragon""",exact_term
+summarise what management says about the inventory correction.,explanation
+Quick question: how much research and development spending did INTC report for 2022?,fact_lookup
+Can you tell me what partnerships has AMD announced,relationship
+i want to know how did applied materials's total assets change between 2022 and 2024?,trend
+Is Samsung a rival of Nvidia?,relationship
+i want to know where is vmware cloud foundation discussed?,exact_term
+Please where is Crucial discussed?,exact_term
+total liabilities of Intel in the second quarter of 2021,fact_lookup
+"Hey, how does industrial demand affect the semiconductor industry",explanation
+I need Advanced Micro Devices's earnings per share in the third quarter of 2023,fact_lookup
+Is VMware a customer of Applied Materials according to its 10-K,relationship
+Can you tell me contrast INTC's and MU's cost of revenue in 2023.,comparison
+"Hey, which had higher R&D expenses in the second quarter of 2021, Nvidia or MU?",comparison
+Tell me Qualcomm's share repurchases for the most recent fiscal year.,fact_lookup
+Locate the term IDM 2.0,exact_term
+Please what does QCOM say about AI demand?,explanation
+What is the trend in Broadcom's operating cash flow from 2021 to 2024,trend
+Applied Materials vs Advanced Micro Devices capex 2021,comparison
+Rank the companies by data center revenue in FY2024.,comparison
+Please what risks does Texas Instruments see from competition from Arm-based chips?,explanation
+"Give me the gaming revenue figure for Broadcom, the second quarter of 2021.",fact_lookup
+"Passages containing ""Ryzen""",exact_term
+Can you tell me what is the trend in MU's total assets from 2021 to 2024?,trend
+please was applied materials's net income larger than qcom's in the fourth quarter of fiscal 2022?,comparison
+How did total assets at Intel evolve over the last three years,trend
+nvidia dividends 2021,fact_lookup
+Please how high was Broadcom's operating cash flow during Q3 FY24?,fact_lookup
+Which businesses has Micron taken over since 2021?,relationship
+I want to know how does weak PC demand affect the semiconductor industry?,explanation
+"hey, who does intel partner with according to its 10-k?",relationship
+I want to know what was the inventory reported by Micron Technology for Q2 2022?,fact_lookup
+"I want to know show text with ""HBM"" from Qualcomm",exact_term
+Please did INTC's operating cash flow increase in every quarter of fiscal 2024?,trend
+What explains the change in Qualcomm's R&D expenses,explanation
+"hey, locate the term intel 18a",exact_term
+what is nvda's net sales for the most recent fiscal year,fact_lookup
+Did NVDA's gross margin increase between 2022 and 2024?,trend
+"hey, ""arc""",exact_term
+Quick question: what inventory did Texas Instruments have in fiscal Q2 2023?,fact_lookup
+Can you tell me how does supply constraints affect the semiconductor industry?,explanation
+Can you tell me intel Corporation inventory between 2022 and 2024,trend
+Can you tell me where is Hyperscale discussed?,exact_term
+"Hey, search for CoWoS",exact_term
+How has Intel Corporation's research and development spending developed since 2021?,trend
+Quick question: how large was Qualcomm's capex in 2023?,fact_lookup
+Look up Gaudi 3 in Intel Corporation's documents,exact_term
+"Hey, how does Qualcomm's operating margin compare with Nvidia's in 2024",comparison
+Can you tell me who are Nvidia's competitors?,relationship
+Quick question: capex of Intel Corporation in 2023?,fact_lookup
+Find CHIPS Act,exact_term
+"Hey, did Qualcomm complete the acquisition of Apple",relationship
+Contrast QCOM's and Broadcom's operating income in 2021,comparison
+data center revenue of txn in fiscal year 2022?,fact_lookup
+Can you tell me what is the trend in AMAT's cash and equivalents over time?,trend
+I want to know who does NVDA compete with in GPUs,relationship
+"Hey, how does Micron's operating income compare with INTC's in FY2024?",comparison
+Can you tell me why did Intel's dividends decline in the third quarter of 2023?,explanation
+What partnerships has Intel announced?,relationship
+cash and equivalents of Intel in the second quarter of 2021?,fact_lookup
+Can you tell me plot Micron Technology's gaming revenue during the past four fiscal years.,trend
+"Hey, MU: EPS, the second quarter of 2021",fact_lookup
+"Hey, where does Applied Materials use the phrase ""CUDA""?",exact_term
+can you tell me how did total liabilities at qualcomm evolve since 2021?,trend
+"Quick question: give me the gross margin figure for Micron Technology, Q4 2021.",fact_lookup
+please where is intel 4 discussed,exact_term
+Micron Technology operating cash flow the second quarter of 2021,fact_lookup
+Quick question: track Applied Materials's SG&A year over year.,trend
+can you tell me what research and development spending did amat have in 2023?,fact_lookup
+Can you tell me name the executive officers of Broadcom according to its 10-K?,relationship
+"passages containing ""intel 18a""",exact_term
+Find IDM 2.0,exact_term
+Why is NVIDIA exposed to the semiconductor downturn?,explanation
+Can you tell me what are the main risk factors related to cybersecurity incidents?,explanation
+I want to know what is behind TI's growth?,explanation
+"hey, how does qcom's sg&a compare with texas instruments's in 2024?",comparison
+"Hey, intel capital expenditures over fiscal 2022 and 2023",trend
+What are the reasons for MU's weak operating margin,explanation
+Quick question: how large was QCOM's capital expenditures in fiscal 2023?,fact_lookup
+Please explain the impact of geopolitical tensions with Taiwan on Intel Corporation.,explanation
+I want to know how does Micron plan to respond to competition from Arm-based chips?,explanation
+"quick question: compare the share repurchases of ti, qcom and intel corporation over fiscal 2022 and 2023.",comparison
+Can you tell me how large was QCOM's data center revenue in fiscal Q2 2023,fact_lookup
+Can you tell me list the major customers of TXN,relationship
+Please does Applied Materials rely on Microsoft for manufacturing,relationship
+Please locate the term Hopper,exact_term
+quick question: track applied materials's cost of revenue quarter by quarter in 2023.,trend
+"give me the free cash flow figure for nvda, q1 fy2023",fact_lookup
+Please what factors influence Micron's operating cash flow,explanation
+what does micron technology say about geopolitical tensions with taiwan?,explanation
+can you tell me does qualcomm have a joint venture with tower semiconductor according to its 10-k?,relationship
+Can you tell me show Nvidia's free cash flow from 2021 to 2024.,trend
+can you tell me difference between texas instruments and amd sg&a in 2024,comparison
+Did Intel Corporation complete the acquisition of Nuvia according to its 10-K?,relationship
+Can you tell me show AMAT's inventory in every quarter of fiscal 2024,trend
+"Hey, what acquisitions has Micron made according to its 10-K?",relationship
+How much SG&A did Micron Technology report for the most recent fiscal year?,fact_lookup
+"Hey, how did supply constraints hurt AVGO",explanation
+Can you tell me how does Qualcomm's net sales compare with TXN's in the most recent fiscal year?,comparison
+I want to know why did Applied Materials's inventory decline in the most recent fiscal year?,explanation
+"Please ""AI PC""",exact_term
+what capital expenditures did ti have in the latest quarter?,fact_lookup
+Plot Applied Materials's gross margin since 2021.,trend
+I want to know what risks does MU see from climate regulation?,explanation
+I want to know what did TXN report as operating margin for FY2024,fact_lookup
+Quick question: how large was Nvidia's SG&A in Q1 FY2023,fact_lookup
+How has Intel Corporation's cost of revenue developed during the past four fiscal years?,trend
+Quick question: is Texas Instruments's operating income growing or declining since 2021?,trend
+"Hey, who does QCOM partner with",relationship
+Is AMD's research and development spending growing or declining across fiscal 2021-2024?,trend
+i want to know how has broadcom's capital expenditures developed during the past four fiscal years?,trend
+Who manufactures chips for Qualcomm according to its 10-K?,relationship
+I want to know name Broadcom's main rivals?,relationship
+"I want to know compare the dividends of Broadcom, Advanced Micro Devices and Micron from 2021 to 2024",comparison
+Please how large was QCOM's gross margin in 2022?,fact_lookup
+Please which businesses has Intel Corporation taken over since 2021?,relationship
+How did NVDA's data center revenue change across fiscal 2021-2024?,trend
+TI vs Broadcom net income the second quarter of 2021,comparison
+Can you tell me which companies compete with Broadcom,relationship
+Please which press releases contain CUDA?,exact_term
+Was TI's cash and equivalents larger than NVDA's in the fourth quarter of fiscal 2022?,comparison
+Which press releases contain Sitara?,exact_term
+Can you tell me why is TXN exposed to rising interest rates?,explanation
+"Hey, which had higher inventory in the fourth quarter of fiscal 2022, Applied Materials or Texas Instruments?",comparison
+How did competition from Arm-based chips hurt AVGO?,explanation
+Can you tell me I need Broadcom's cost of revenue in the most recent fiscal year,fact_lookup
+How does Broadcom's net sales compare with AMD's in FY2024?,comparison
+I want to know how did TI's net income change over time?,trend
+Explain the impact of geopolitical tensions with Taiwan on INTC.,explanation
+quick question: does amd rely on nuvia for manufacturing?,relationship
+Can you tell me difference between Micron Technology and AMD automotive revenue in Q2 2022,comparison
+Plot QCOM's automotive revenue quarter by quarter in 2023.,trend
+nvda or amat: who reported more operating cash flow in fiscal q2 2023?,comparison
+Quick question: what drove INTC's inventory in 2021?,explanation
+i want to know what is intel corporation's operating income for fiscal year 2022?,fact_lookup
+"Quick question: give me the capex figure for AVGO, the second quarter of 2021.",fact_lookup
+Can you tell me AMD or Broadcom: who reported more net income in fiscal 2023,comparison
+Quick question: how does cybersecurity incidents affect the semiconductor industry?,explanation
+"which had higher share repurchases in 2023, mu or advanced micro devices?",comparison
+Quick question: which foundries does AVGO use,relationship
+Please contrast Intel's and Applied Materials's inventory in Q2 2022.,comparison
+Please qualcomm's share repurchases for each period in every quarter of fiscal 2024,trend
+Find references to Jericho3-AI,exact_term
+Quick question: show Qualcomm's long-term debt since 2021.,trend
+"hey, show text with ""hopper"" from intc",exact_term
+"Hey, what are the reasons for QCOM's weak net income?",explanation
+Quick question: search for Meteor Lake,exact_term
+please how much earnings per share did amd report for the latest quarter?,fact_lookup
+"Show text with ""CoWoS"" from Intel",exact_term
+Quick question: what are the reasons for NVIDIA's weak capital expenditures?,explanation
+What was Broadcom's research and development spending in 2021?,fact_lookup
+"Hey, does any filing mention CHIPS Act?",exact_term
+I want to know why did automotive revenue improve at Broadcom?,explanation
+Quick question: what explains the change in Texas Instruments's share repurchases?,explanation
+Please why did cost of revenue improve at QCOM,explanation
+Who does QCOM compete with in GPUs according to its 10-K,relationship
+Quick question: hopper mentions,exact_term
+Which press releases contain IDM 2.0?,exact_term
+How does Texas Instruments's SG&A compare with Micron's in the third quarter of 2023,comparison
+Please list the major customers of AVGO?,relationship
+compare nvidia and applied materials total liabilities in fy2024.,comparison
+How does Applied Materials plan to respond to competition from Arm-based chips,explanation
+summarise what management says about ai demand.,explanation
+Who are INTC's largest customers according to its 10-K?,relationship
+Quick question: NVDA operating cash flow 2023,fact_lookup
+how does micron technology plan to respond to the vmware integration?,explanation
+can you tell me is altera a rival of qcom?,relationship
+i want to know what was intc's data center revenue in fiscal q2 2023?,fact_lookup
+please difference between qcom and advanced micro devices eps in q3 fy24,comparison
+I want to know which executives left TXN,relationship
+I want to know what did Intel report as R&D expenses for FY2024?,fact_lookup
+"Who had lower net income in the fourth quarter of fiscal 2022, Nvidia or AMAT",comparison
+Please micron Technology compared to AMAT on data center revenue,comparison
+Track QCOM's earnings per share across fiscal 2021-2024.,trend
+I want to know was the Arm deal by INTC terminated,relationship
+quick question: intel or broadcom: who reported more r&d expenses in 2023?,comparison
+What was TI's operating margin in the second quarter of 2021?,fact_lookup
+Quick question: which companies did Applied Materials acquire?,relationship
+Which company had the highest SG&A in 2022?,comparison
+Tell me Intel Corporation's R&D expenses for 2022.,fact_lookup
+Can you tell me how does climate regulation affect the semiconductor industry?,explanation
+"Hey, what explains the change in INTC's long-term debt",explanation
+I want to know describe Intel's strategy regarding the inventory correction.,explanation
+please why is intc exposed to supply constraints?,explanation
+Compare AVGO and NVDA operating income in fiscal 2023.,comparison
+I want to know why did automotive revenue improve at Intel?,explanation
+please show qcom's share repurchases over fiscal 2022 and 2023.,trend
+"Where does AMAT use the phrase ""MI300X""?",exact_term
+I want to know how high was Applied Materials's dividends during the first quarter of fiscal 2024?,fact_lookup
+Who runs Advanced Micro Devices?,relationship
+What are the main risk factors related to the semiconductor downturn,explanation
+Quick question: what is behind Texas Instruments's growth?,explanation
+"Give me the operating income figure for AMAT, fiscal Q2 2023",fact_lookup
+Who heads AMD's data center business?,relationship
+I want to know why did gaming revenue improve at Micron?,explanation
+Please how does Advanced Micro Devices plan to respond to export controls on China?,explanation
+Intel Corporation vs TI inventory the latest quarter,comparison
+Please which of Broadcom and TI grew net sales faster over time?,comparison
+"Hey, did Texas Instruments's inventory increase over time?",trend
+Is Broadcom's share repurchases growing or declining year over year?,trend
+I want to know does any filing mention AI PC?,exact_term
+Please look up HBM in Qualcomm's documents,exact_term
+I want to know track AMD's automotive revenue quarter by quarter in 2023.,trend
+"Hey, give me the cost of revenue figure for AMAT, the fourth quarter of fiscal 2022.",fact_lookup
+Can you tell me what are the main risk factors related to the smartphone slowdown?,explanation
+Can you tell me what risks does NVDA see from the end of the crypto mining boom?,explanation
+Contrast Micron's and QCOM's automotive revenue in Q1 FY2023.,comparison
+amd eps trend over time,trend
+Which documents mention HBM3E?,exact_term
+Quick question: what capex did Advanced Micro Devices have in 2022,fact_lookup
+History of NVDA's capital expenditures year over year,trend
+Intel Corporation automotive revenue trend in every quarter of fiscal 2024,trend
+"Give me the cost of revenue figure for Advanced Micro Devices, the third quarter of 2023",fact_lookup
+can you tell me what is the trend in advanced micro devices's automotive revenue over the last three years?,trend
+Was Applied Materials's research and development spending larger than Intel Corporation's in Q2 2022?,comparison
+History of Applied Materials's R&D expenses across fiscal 2021-2024,trend
+"hey, did nvda's earnings per share increase year over year?",trend
+Track Qualcomm's R&D expenses over time.,trend
+Show TXN's share repurchases year over year.,trend
+Can you tell me what does Intel Corporation say about supply constraints?,explanation
+Why did operating cash flow improve at MU?,explanation
+"Hey, compare TI and AVGO revenue in 2023.",comparison
+How is competition from Arm-based chips affecting Qualcomm's business?,explanation
+Quick question: AMAT compared to Qualcomm on net sales,comparison
+Please why is TXN exposed to supply constraints?,explanation
+Quick question: did AMAT's long-term debt increase in every quarter of fiscal 2024?,trend
+I want to know does any filing mention VMware Cloud Foundation?,exact_term
+Can you tell me how much earnings per share did Intel Corporation report for the fourth quarter of fiscal 2022,fact_lookup
+"Hey, why is Intel exposed to climate regulation",explanation
+"hey, intc automotive revenue in every quarter of fiscal 2024",trend
+Please compare Intel and Advanced Micro Devices data center revenue in the fourth quarter of fiscal 2022.,comparison
+Show Applied Materials's capex during the past four fiscal years.,trend
+Can you tell me what factors influence INTC's gaming revenue?,explanation
+What is the trend in INTC's cash and equivalents over fiscal 2022 and 2023,trend
+"Quick question: give me the revenue figure for Advanced Micro Devices, Q2 2022.",fact_lookup
+what drove advanced micro devices's cash and equivalents in fiscal q2 2023?,explanation
+How much operating margin did AMAT report for the second quarter of 2021?,fact_lookup
+Who is the CEO of Intel?,relationship
+Please which documents mention HBM3E?,exact_term
+Which documents mention VMware Cloud Foundation?,exact_term
+"Hey, where is CoWoS discussed",exact_term
+i want to know compare amd and qcom dividends in fiscal year 2022.,comparison
+"Hey, name AMAT's main rivals according to its 10-K?",relationship
+Quick question: what risks does INTC see from the inventory correction?,explanation
+Look up Section 301 in AMAT's documents,exact_term
+I want to know nvidia or Micron: who reported more inventory in Q3 FY24?,comparison
+I want to know search for Crucial,exact_term
+Which documents mention Crucial?,exact_term
+Show Intel Corporation's gaming revenue since 2021,trend
+"Hey, micron Technology: SG&A, the third quarter of 2023",fact_lookup
+"""Snapdragon""",exact_term
+How is geopolitical tensions with Taiwan affecting QCOM's business?,explanation
+Please difference between Broadcom and Micron Technology research and development spending in 2024,comparison
+Which company had the highest revenue in fiscal year 2022?,comparison
+Find Ryzen,exact_term
+How high was Micron Technology's earnings per share during fiscal 2023?,fact_lookup
+"I want to know where does Micron Technology use the phrase ""Instinct""?",exact_term
+i need micron technology's research and development spending in q2 2022,fact_lookup
+Rank the companies by gross margin in fiscal year 2022.,comparison
+i want to know how much net sales did qcom report for 2021?,fact_lookup
+What was the revenue reported by Qualcomm for 2024?,fact_lookup
+search for snapdragon,exact_term
+Hopper mentions,exact_term
+Can you tell me how does QCOM's operating cash flow compare with NVIDIA's in fiscal 2023?,comparison
+Please how large was AMD's cash and equivalents in fiscal 2023,fact_lookup
+please compare broadcom and micron sg&a in the second quarter of 2021.,comparison
+I want to know find TI's capital expenditures for 2023.,fact_lookup
+Tell me NVDA's capex for fiscal Q2 2023.,fact_lookup
+can you tell me which documents mention grace cpu?,exact_term
+Quick question: what partnerships has TI announced according to its 10-K?,relationship
+Which companies collaborate with Nvidia according to its 10-K,relationship
+Can you tell me how did INTC's long-term debt change over fiscal 2022 and 2023?,trend
+Tell me Advanced Micro Devices's operating cash flow for the second quarter of 2021.,fact_lookup
+what explains the change in avgo's sg&a,explanation
+What is the trend in Texas Instruments's long-term debt in every quarter of fiscal 2024?,trend
+"Hey, find Advanced Micro Devices's SG&A for 2021",fact_lookup
+"Compare the cost of revenue of Qualcomm, TXN and Applied Materials during the past four fiscal years",comparison
+Can you tell me how did cybersecurity incidents hurt Texas Instruments?,explanation
+tell me nvidia's capital expenditures for the latest quarter.,fact_lookup
+Can you tell me is TSMC a rival of Micron Technology?,relationship
+Can you tell me does AMD rely on Pensando for manufacturing?,relationship
+please qcom or mu: who reported more dividends in fy2024?,comparison
+which company had the highest share repurchases in the first quarter of fiscal 2024?,comparison
+Can you tell me what did MU report as EPS for FY2024,fact_lookup
+Plot Intel's SG&A between 2022 and 2024.,trend
+I want to know which of NVDA and AVGO grew dividends faster quarter by quarter in 2023?,comparison
+I want to know what is the trend in Advanced Micro Devices's total liabilities across fiscal 2021-2024?,trend
+Quick question: what factors influence Micron Technology's gross margin?,explanation
+Explain the impact of supply constraints on QCOM.,explanation
+I want to know how did the chip shortage hurt Advanced Micro Devices?,explanation
+"Can you tell me give me the data center revenue figure for MU, 2021.",fact_lookup
+I want to know which companies collaborate with Micron according to its 10-K?,relationship
+Can you tell me AVGO revenue trend since 2021,trend
+Please find AMAT's total liabilities for 2024.,fact_lookup
+Please why is NVIDIA exposed to the smartphone slowdown?,explanation
+"Hey, did QCOM's EPS increase over the last three years?",trend
+quick question: how much share repurchases did mu report for fiscal 2023,fact_lookup
+who is the ceo of intel corporation,relationship
+Please history of AVGO's gaming revenue over fiscal 2022 and 2023,trend
+data center revenue of applied materials in the fourth quarter of fiscal 2022?,fact_lookup
+"Hey, broadcom or TI: who reported more R&D expenses in Q4 2021?",comparison
+"Hey, who is the president of Applied Materials",relationship
+"Hey, which suppliers does Intel depend on?",relationship
+What partnerships has TXN announced,relationship
+Quick question: how does TXN's dividends compare with Advanced Micro Devices's in FY2024,comparison
+Why did Micron Technology's revenue decline in FY2024?,explanation
+Summarise what management says about AI demand.,explanation
+Can you tell me gross margin of TXN in Q4 2021?,fact_lookup
+I want to know how did INTC's capex change over fiscal 2022 and 2023?,trend
+"passages containing ""hyperscale""",exact_term
+Please how much data center revenue did AVGO report for the third quarter of 2023?,fact_lookup
+I want to know what is the trend in QCOM's earnings per share from FY21 to FY24?,trend
+Where is CHIPS Act discussed?,exact_term
+AVGO's capital expenditures for each period during the past four fiscal years,trend
+Please AMD total assets trend in every quarter of fiscal 2024,trend
+What are the main risk factors related to weak PC demand?,explanation
+"Hey, plot QCOM's R&D expenses since 2021.",trend
+Quick question: how does rising interest rates affect the semiconductor industry?,explanation
+Quick question: which companies compete with Broadcom according to its 10-K?,relationship
+Find AMD's dividends for Q3 FY24.,fact_lookup
+"Hey, who is the CEO of AVGO according to its 10-K?",relationship
+Quick question: which documents mention Snapdragon?,exact_term
+Does NVDA have a joint venture with Veoneer?,relationship
+"Give me the SG&A figure for QCOM, Q2 2022.",fact_lookup
+"give me the dividends figure for qualcomm, q3 fy24.",fact_lookup
+I want to know what is Broadcom's share repurchases for FY2024,fact_lookup
+Quick question: what is the trend in Micron's gaming revenue year over year?,trend
+can you tell me how does intc's earnings per share compare with amat's in 2023?,comparison
+Please what does Micron Technology say about export controls on China?,explanation
+"Please give me the share repurchases figure for Intel Corporation, fiscal Q2 2023.",fact_lookup
+I want to know how is the foundry strategy affecting INTC's business?,explanation
+Find references to EUV,exact_term
+please which customers account for most of nvidia's revenue?,relationship
+What does Micron say about weak PC demand?,explanation
+What risks does TXN see from supply constraints?,explanation
+I want to know what does INTC say about the chip shortage?,explanation
+"Hey, who are Micron's competitors?",relationship
+I want to know how has MU's EPS developed over time?,trend
+What risks does Advanced Micro Devices see from the VMware integration?,explanation
+Which documents mention Sitara,exact_term
+Which company had the highest automotive revenue in fiscal Q2 2023?,comparison
+"Which had higher operating cash flow in the fourth quarter of fiscal 2022, MU or AMAT?",comparison
+Does AVGO have a joint venture with Pensando?,relationship
+search for jericho3-ai,exact_term
+list advanced micro devices's acquisitions,relationship
+How did Qualcomm's capex change since 2021?,trend
+I want to know AMAT research and development spending trend across fiscal 2021-2024,trend
+How large was Qualcomm's capital expenditures in Q3 FY24,fact_lookup
+"Please give me the total liabilities figure for Texas Instruments, 2021",fact_lookup
+Does any filing mention Intel 18A?,exact_term
+Quick question: texas Instruments's operating income for each period during the past four fiscal years,trend
+Quick question: what is behind Micron Technology's growth,explanation
+"I want to know broadcom: SG&A, 2023",fact_lookup
+i want to know history of nvda's capital expenditures over time,trend
+I need MU's inventory in the most recent fiscal year,fact_lookup
+Can you tell me which company had the highest earnings per share in fiscal Q2 2023?,comparison
+Show Advanced Micro Devices's long-term debt quarter by quarter in 2023.,trend
+"I want to know give me the cost of revenue figure for Texas Instruments, fiscal year 2022.",fact_lookup
+"Hey, micron or AMAT: who reported more gaming revenue in 2021?",comparison
+Can you tell me was AMAT's operating cash flow larger than AMD's in 2023?,comparison
+quick question: what did amd report as data center revenue for the first quarter of fiscal 2024?,fact_lookup
+I want to know tell me AMAT's cost of revenue for the latest quarter.,fact_lookup
+What does Advanced Micro Devices say about supply constraints,explanation
+Tell me TI's operating margin for the first quarter of fiscal 2024,fact_lookup
+"Hey, what earnings per share did TXN have in fiscal Q2 2023?",fact_lookup
+which foundries does qualcomm use?,relationship
+I want to know how high was Texas Instruments's cost of revenue during 2023?,fact_lookup
+Can you tell me what is Micron's total liabilities for the most recent fiscal year?,fact_lookup
+Which suppliers does NVIDIA depend on?,relationship
+How does the end of the crypto mining boom affect the semiconductor industry?,explanation
+Who is the president of Intel Corporation according to its 10-K?,relationship
+"I want to know which had higher capex in fiscal Q2 2023, Nvidia or Micron Technology?",comparison
+Quick question: who leads AMAT?,relationship
+please which customers account for most of intel corporation's revenue according to its 10-k?,relationship
+"I want to know find every mention of ""AI PC"".",exact_term
+"Can you tell me find every mention of ""Arc""",exact_term
+what does amd say about data center spending?,explanation
+Plot TI's research and development spending quarter by quarter in 2023.,trend
+Please tell me Qualcomm's cost of revenue for Q4 2021,fact_lookup
+Qualcomm capital expenditures trend from FY21 to FY24,trend
+Find references to IDM 2.0,exact_term
+History of Texas Instruments's total liabilities since 2021,trend
+Search for Intel 18A,exact_term
+Track TI's data center revenue during the past four fiscal years,trend
+Can you tell me name Intel's main rivals,relationship
+List Advanced Micro Devices's acquisitions according to its 10-K?,relationship
+I want to know how did the smartphone slowdown hurt NVDA?,explanation
+i want to know what did advanced micro devices report as cost of revenue for 2021?,fact_lookup
+Please tower Semiconductor mentions,exact_term
+"I want to know micron: cash and equivalents, Q2 2022",fact_lookup
+Show Broadcom's total liabilities from FY21 to FY24.,trend
+"Hey, what is AMAT's total liabilities for fiscal 2023?",fact_lookup
+Which companies compete with Micron?,relationship
+Can you tell me how has Broadcom's EPS developed across fiscal 2021-2024,trend
+can you tell me who did amd buy?,relationship
+I want to know what acquisitions has Qualcomm made?,relationship
+Which of Advanced Micro Devices and Nvidia grew capital expenditures faster during the past four fiscal years?,comparison
+Who are QCOM's largest customers according to its 10-K,relationship
+"Show text with ""Sitara"" from Nvidia",exact_term
+net income of Micron in the third quarter of 2023?,fact_lookup
+Can you tell me find AMAT's SG&A for Q4 2021.,fact_lookup
+I want to know how high was AMD's revenue during Q2 2022,fact_lookup
+How high was Broadcom's operating margin during the most recent fiscal year,fact_lookup
+I want to know what SG&A did Intel have in 2021?,fact_lookup
+"Hey, how has AVGO's cash and equivalents developed year over year?",trend
+Can you tell me how large was AMD's SG&A in 2021?,fact_lookup
+"Hey, is MU working with Microsoft according to its 10-K?",relationship
+Quick question: find references to Xilinx,exact_term
+Please what was Micron Technology's cash and equivalents in 2024?,fact_lookup
+Can you tell me what R&D expenses did MU have in 2021?,fact_lookup
+"Hey, applied Materials or AMD: who reported more total liabilities in fiscal year 2022?",comparison
+Can you tell me was AMAT's SG&A larger than NVDA's in fiscal Q2 2023?,comparison
+Please how much operating margin did MU report for the third quarter of 2023?,fact_lookup
+what operating cash flow did amd have in 2021?,fact_lookup
+Where is Gaudi 3 discussed,exact_term
+"""Jacinto""",exact_term
+I want to know is Advanced Micro Devices's cost of revenue growing or declining year over year?,trend
+Look up Xilinx in Advanced Micro Devices's documents,exact_term
+I want to know rank the companies by EPS in the second quarter of 2021.,comparison
+Tell me Broadcom's total liabilities for fiscal year 2022.,fact_lookup
+Quick question: what is Applied Materials's cash and equivalents for Q3 FY24?,fact_lookup
+I want to know plot Applied Materials's net income during the past four fiscal years.,trend
+Can you tell me explain the impact of data center spending on NVIDIA.,explanation
+Applied Materials or Broadcom: who reported more EPS in fiscal Q2 2023?,comparison
+Quick question: name the executive officers of QCOM,relationship
+How large was Broadcom's operating margin in the third quarter of 2023?,fact_lookup
+"quick question: which had higher operating margin in fiscal 2023, micron technology or nvidia",comparison
+can you tell me rank the companies by research and development spending in q1 fy2023.,comparison
+Who are AMAT's competitors?,relationship
+How much data center revenue did AMD report for 2024?,fact_lookup
+"hey, did txn's long-term debt increase during the past four fiscal years?",trend
+I want to know I need QCOM's dividends in Q4 2021,fact_lookup
+"Hey, how is the shift to generative AI affecting NVDA's business?",explanation
+"Passages containing ""Blackwell""",exact_term
+Who are NVIDIA's largest customers?,relationship
+Please which company had the highest total liabilities in fiscal year 2022?,comparison
+Why did Micron's share repurchases decline in 2022?,explanation
+please how does memory pricing affect the semiconductor industry?,explanation
+What is behind QCOM's growth?,explanation
+i want to know which company had the highest operating income in 2023?,comparison
+Compare Broadcom and AMAT cash and equivalents in Q2 2022,comparison
+Quick question: how did capital expenditures at INTC evolve year over year?,trend
+What did NVIDIA report as operating income for 2024?,fact_lookup
+Can you tell me MI300 mentions,exact_term
+quick question: what automotive revenue did texas instruments have in q4 2021?,fact_lookup
+Quick question: is Micron working with Samsung,relationship
+Quick question: what was the operating cash flow reported by Texas Instruments for the third quarter of 2023?,fact_lookup
+"Show text with ""EUV"" from Intel Corporation",exact_term
+MU research and development spending trend over the last three years,trend
+SG&A of Intel Corporation in the second quarter of 2021?,fact_lookup
+Quick question: which documents mention Grace CPU?,exact_term
+Quick question: what are the reasons for Texas Instruments's weak earnings per share?,explanation
+cost of revenue of Micron in Q4 2021,fact_lookup
+Tell me TXN's cost of revenue for FY2024,fact_lookup
+"passages containing ""epyc""",exact_term
+how does qualcomm plan to respond to export controls on china?,explanation
+I want to know history of NVIDIA's share repurchases over fiscal 2022 and 2023,trend
+Which of Nvidia and Qualcomm grew SG&A faster over the last three years?,comparison
+"Hey, how much did Nvidia pay for Samsung",relationship
+"Hey, locate the term Entity List",exact_term
+what was intel's eps in q4 2021?,fact_lookup
+Quick question: why did Micron Technology's R&D expenses decline in the second quarter of 2021?,explanation
+Which suppliers does AMD depend on?,relationship
+can you tell me does txn have a joint venture with altera?,relationship
+i want to know search for vmware cloud foundation,exact_term
+gross margin of nvidia in the latest quarter?,fact_lookup
+What drove INTC's research and development spending in Q2 2022,explanation
+I want to know history of Qualcomm's capex year over year,trend
+Please look up Entity List in AMAT's documents,exact_term
+Which company had the highest research and development spending in the most recent fiscal year?,comparison
+Contrast AMAT's and AVGO's share repurchases in the latest quarter.,comparison
+Who is the president of Advanced Micro Devices?,relationship
+Can you tell me how does AVGO plan to respond to currency fluctuations?,explanation
+"I want to know show text with ""Hyperscale"" from Micron Technology",exact_term
+"Hey, passages containing ""H100""",exact_term
+TI research and development spending since 2021,trend
+Why is Texas Instruments exposed to government subsidies?,explanation
+"where does qualcomm use the phrase ""hyperscale""?",exact_term
+"Hey, where does NVDA use the phrase ""Tomahawk 5""?",exact_term
+Quick question: what was the earnings per share reported by TI for FY2024?,fact_lookup
+INTC capex between 2022 and 2024,trend
+Search for Snapdragon,exact_term
+Can you tell me qualcomm compared to NVDA on EPS,comparison
+Please which foundries does AMD use,relationship
+Quick question: what is Applied Materials's free cash flow for the most recent fiscal year?,fact_lookup
+Compare Broadcom and Advanced Micro Devices inventory in FY2024.,comparison
+"I want to know where does Intel Corporation use the phrase ""Jericho3-AI""?",exact_term
+please list the major customers of qualcomm?,relationship
+"I want to know give me the share repurchases figure for Micron, the fourth quarter of fiscal 2022.",fact_lookup
+Can you tell me revenue of Intel in 2022?,fact_lookup
+which businesses has qualcomm taken over since 2021?,relationship
+I want to know is AMD's earnings per share growing or declining since 2021?,trend
+Search for Instinct,exact_term
+Which customers account for most of Broadcom's revenue?,relationship
+Quick question: why did operating cash flow improve at Intel Corporation,explanation
+can you tell me where is hyperscale discussed?,exact_term
+Can you tell me who is Texas Instruments's chief financial officer,relationship
+Which customers account for most of Micron's revenue?,relationship
+"Quick question: find every mention of ""Arc"".",exact_term
+"Hey, locate the term MI300",exact_term
+How high was Broadcom's cost of revenue during the most recent fiscal year?,fact_lookup
+Can you tell me TXN's total assets for each period in every quarter of fiscal 2024,trend
+Which company had the highest gaming revenue in fiscal Q2 2023?,comparison
+"Can you tell me TXN: dividends, fiscal year 2022",fact_lookup
+Compare Texas Instruments and Qualcomm total liabilities in 2024.,comparison
+History of Texas Instruments's R&D expenses between 2022 and 2024,trend
+find references to crucial,exact_term
+"Who had lower total liabilities in the most recent fiscal year, Intel Corporation or Texas Instruments?",comparison
+NVDA compared to TI on total liabilities,comparison
+Explain the impact of competition from Arm-based chips on AMD.,explanation
+I want to know who manufactures chips for Intel Corporation according to its 10-K?,relationship
+Advanced Micro Devices's dividends for each period from FY21 to FY24,trend
+How does Broadcom plan to respond to weak PC demand?,explanation
+can you tell me summarise what management says about the chip shortage.,explanation
+Did AMAT complete the acquisition of Kokusai Electric according to its 10-K?,relationship
+"hey, amd vs nvidia sg&a 2024",comparison
+History of Broadcom's capex over time,trend
+compare micron technology and broadcom gaming revenue in the second quarter of 2021,comparison
+What are the main risk factors related to currency fluctuations?,explanation
+Compare Advanced Micro Devices and AVGO gaming revenue in 2021,comparison
+Which company had the highest R&D expenses in 2022?,comparison
+micron technology's operating cash flow for each period from fy21 to fy24,trend
+who did ti buy?,relationship
+Quick question: is NVIDIA's SG&A growing or declining in every quarter of fiscal 2024?,trend
+Find Arc,exact_term
+Please find references to Blackwell,exact_term
+Which customers account for most of Nvidia's revenue according to its 10-K?,relationship
+intc compared to amd on research and development spending,comparison
+"Hey, history of AVGO's EPS over time",trend
+Quick question: is AMD's net income growing or declining quarter by quarter in 2023?,trend
+Look up H100 in Applied Materials's documents,exact_term
+"Hey, micron Technology's SG&A for each period year over year",trend
+Advanced Micro Devices vs Intel Corporation capex fiscal Q2 2023,comparison
+NVIDIA vs INTC dividends the latest quarter,comparison
+Was NVDA's total liabilities larger than Applied Materials's in 2024,comparison
+i want to know how does intc's net income compare with avgo's in 2024?,comparison
+"Can you tell me which had higher cash and equivalents in FY2024, Nvidia or AMAT?",comparison
+Which press releases contain EPYC?,exact_term
+"I want to know passages containing ""EPYC""",exact_term
+"Hey, what are the main risk factors related to currency fluctuations?",explanation
+Please how did customer concentration hurt TXN?,explanation
+Please who are AVGO's largest customers,relationship
+"Quick question: find every mention of ""Instinct"".",exact_term
+locate the term foundry services,exact_term
+Quick question: what explains the change in Nvidia's net income,explanation
+"Hey, which foundries does TXN use",relationship
+Can you tell me what risks does AVGO see from the semiconductor downturn?,explanation
+Can you tell me how does NVDA plan to respond to memory pricing?,explanation
+Who manufactures chips for QCOM?,relationship
+"Who had lower gross margin in 2024, AMD or TI?",comparison
+What is AMD's research and development spending for 2024?,fact_lookup
+Quick question: who are QCOM's largest customers?,relationship
+Please contrast Applied Materials's and AMD's capital expenditures in the second quarter of 2021,comparison
+Has QCOM announced any mergers,relationship
+Please how did INTC's research and development spending change from 2021 to 2024?,trend
+Does any filing mention HBM3E,exact_term
+Quick question: broadcom capital expenditures fiscal year 2022,fact_lookup
+"Can you tell me AMD: SG&A, 2023",fact_lookup
+Quick question: is Microsoft a rival of NVDA,relationship
+Quick question: which of AVGO and NVDA grew capex faster between 2022 and 2024,comparison
+What factors influence AVGO's net sales?,explanation
+"Hey, which had higher net income in the most recent fiscal year, Micron Technology or TXN?",comparison
+I want to know which companies collaborate with Micron Technology?,relationship
+What is the trend in Qualcomm's operating margin from FY21 to FY24?,trend
+Summarise what management says about the semiconductor downturn.,explanation
+find txn's research and development spending for fiscal year 2022.,fact_lookup
+I want to know advanced Micro Devices's inventory for each period from FY21 to FY24,trend
+can you tell me how does qualcomm's operating income compare with nvda's in 2022?,comparison
+quick question: how does broadcom's cash and equivalents compare with intel's in q4 2021,comparison
+Difference between AMAT and NVIDIA operating cash flow in fiscal Q2 2023,comparison
+explain the impact of automotive demand on intc,explanation
+Can you tell me qualcomm operating margin trend over fiscal 2022 and 2023,trend
+"Please passages containing ""Grace CPU""",exact_term
+I want to know locate the term MI300,exact_term
+"""Ponte Vecchio""",exact_term
+Is AMAT's SG&A growing or declining quarter by quarter in 2023?,trend
+applied materials gaming revenue fiscal 2023,fact_lookup
+"Hey, which foundries does INTC use",relationship
+I want to know what automotive revenue did AVGO have in fiscal Q2 2023?,fact_lookup
+Quick question: rank the companies by free cash flow in 2023.,comparison
+What was Broadcom's long-term debt in Q4 2021?,fact_lookup
+What total assets did Micron Technology have in the second quarter of 2021?,fact_lookup
+Please which companies collaborate with Nvidia according to its 10-K?,relationship
+I want to know difference between Micron Technology and Advanced Micro Devices revenue in fiscal 2023,comparison
+"Please find every mention of ""Gaudi 3"".",exact_term
+How does Nvidia plan to respond to cybersecurity incidents?,explanation
+Can you tell me who does Broadcom partner with,relationship
+Can you tell me which customers account for most of AMD's revenue?,relationship
+Name Texas Instruments's main rivals?,relationship
+Please where is MI300 discussed?,exact_term
+List the major customers of Micron Technology according to its 10-K,relationship
+I want to know AVGO operating cash flow between 2022 and 2024,trend
+Intel Corporation's research and development spending for each period from FY21 to FY24,trend
+which press releases contain cowos?,exact_term
+"hey, find hopper",exact_term
+"Quick question: broadcom: inventory, fiscal 2023",fact_lookup
+Who is Advanced Micro Devices's chief financial officer?,relationship
+What was AVGO's free cash flow in Q1 FY2023?,fact_lookup
+who are broadcom's competitors,relationship
+"Please find every mention of ""DGX Cloud"".",exact_term
+What factors influence Broadcom's dividends,explanation
+rank the companies by revenue in the latest quarter.,comparison
+How much share repurchases did Nvidia report for fiscal 2023?,fact_lookup
+"Hey, EPYC mentions",exact_term
+Which executives left TXN according to its 10-K?,relationship
+Quick question: who are Qualcomm's largest customers,relationship
+Find references to Snapdragon,exact_term
+"please who had lower capex in fiscal year 2022, micron technology or intel corporation?",comparison
+Quick question: TXN free cash flow over fiscal 2022 and 2023,trend
+"Please which had higher total assets in the third quarter of 2023, TXN or NVIDIA?",comparison
+Which businesses has Intel Corporation taken over since 2021,relationship
+Can you tell me compare Intel and AMD cash and equivalents in Q4 2021.,comparison
+"Hey, what is the trend in Advanced Micro Devices's capex in every quarter of fiscal 2024?",trend
+Can you tell me QCOM or Applied Materials: who reported more gaming revenue in 2022?,comparison
+txn capex trend across fiscal 2021-2024,trend
+How high was TXN's total assets during the first quarter of fiscal 2024,fact_lookup
+Please broadcom compared to Texas Instruments on long-term debt,comparison
+"Hey, why did inventory improve at AMAT?",explanation
+Why did Intel's share repurchases decline in 2024?,explanation
+Who are Nvidia's largest customers?,relationship
+"Passages containing ""DGX Cloud""",exact_term
+Where is 1-gamma discussed?,exact_term
+what risks does intel see from the shift to generative ai?,explanation
+Which company had the highest net income in the third quarter of 2023?,comparison
+Can you tell me which customers account for most of TI's revenue,relationship
+Which customers account for most of NVIDIA's revenue according to its 10-K?,relationship
+Advanced Micro Devices gross margin Q3 FY24,fact_lookup
+"passages containing ""hopper""",exact_term
+I want to know how did Broadcom's data center revenue change year over year?,trend
+What happened to INTC's deal with Mobileye,relationship
+I want to know how much did NVIDIA pay for Pensando according to its 10-K?,relationship
+"Can you tell me which had higher operating income in 2024, Texas Instruments or AMAT?",comparison
+Micron Technology or AMAT: who reported more free cash flow in fiscal Q2 2023?,comparison
+Can you tell me was Advanced Micro Devices's free cash flow larger than Applied Materials's in fiscal Q2 2023?,comparison
+Does any filing mention Gaudi 3?,exact_term
+Please find references to Arc,exact_term
+"I want to know show text with ""Hyperscale"" from Broadcom",exact_term
+Contrast NVIDIA's and AVGO's gross margin in fiscal 2023.,comparison
+Explain the impact of climate regulation on AMAT.,explanation
+Why did Micron Technology's gross margin decline in the fourth quarter of fiscal 2022?,explanation
+Quick question: contrast Broadcom's and Micron Technology's R&D expenses in 2022.,comparison
+Look up Gaudi 3 in Broadcom's documents,exact_term
+"please who had lower operating income in fy2024, advanced micro devices or broadcom?",comparison
+"Hey, AVGO compared to Micron on cost of revenue",comparison
+I want to know track Intel's net sales over the last three years.,trend
+I want to know what capital expenditures did INTC have in the latest quarter?,fact_lookup
+Quick question: what was the dividends reported by Intel Corporation for 2024?,fact_lookup
+Please what is behind AMAT's growth,explanation
+Broadcom's earnings per share for each period over the last three years,trend
+"Hey, what is the trend in Nvidia's total liabilities in every quarter of fiscal 2024?",trend
+I want to know total assets of AMAT in 2024?,fact_lookup
+"Hey, compare Qualcomm and Broadcom EPS in 2023",comparison
+Quick question: why did total assets improve at MU,explanation
+Which documents mention CoWoS?,exact_term
+"Hey, which documents mention Arc?",exact_term
+"Passages containing ""Spectrum-X""",exact_term
+show broadcom's earnings per share during the past four fiscal years.,trend
+How large was INTC's gaming revenue in 2023,fact_lookup
+who is the president of advanced micro devices?,relationship
+Can you tell me difference between TXN and QCOM research and development spending in Q1 FY2023,comparison
+Search for Blackwell,exact_term
+Can you tell me what are the main risk factors related to customer concentration?,explanation
+How large was AMAT's data center revenue in Q4 2021,fact_lookup
+Who does Micron Technology partner with according to its 10-K?,relationship
+How much research and development spending did AMAT report for 2022?,fact_lookup
+"Passages containing ""Crucial""",exact_term
+Please how did NVIDIA's revenue change from FY21 to FY24,trend
+Please how did rising interest rates hurt Broadcom?,explanation
+"Hey, locate the term CUDA",exact_term
+"Hey, rank the companies by R&D expenses in FY2024.",comparison
+i want to know which documents mention hopper?,exact_term
+Please was NVDA's operating income larger than Micron's in the latest quarter?,comparison
+Quick question: how high was Advanced Micro Devices's share repurchases during Q4 2021?,fact_lookup
+"I want to know compare the net sales of Micron, Texas Instruments and AMD during the past four fiscal years.",comparison
+Can you tell me what is the trend in Micron Technology's total liabilities over fiscal 2022 and 2023?,trend
+"can you tell me show text with ""mi300"" from qualcomm",exact_term
+Did AMD's gaming revenue increase in every quarter of fiscal 2024,trend
+Quick question: compare AMD and QCOM R&D expenses in the fourth quarter of fiscal 2022.,comparison
+Can you tell me what factors influence Broadcom's cash and equivalents?,explanation
+"Hey, find references to Omniverse",exact_term
+"which had higher cost of revenue in the second quarter of 2021, intel or qcom?",comparison
+What explains the change in Qualcomm's EPS,explanation
+who does intc partner with,relationship
+How did Qualcomm's gaming revenue change across fiscal 2021-2024?,trend
+Quick question: who manufactures chips for MU according to its 10-K?,relationship
+"Can you tell me which had higher research and development spending in Q3 FY24, AVGO or Nvidia",comparison
+"Please find every mention of ""Grace CPU"".",exact_term
+I want to know plot AMAT's total assets since 2021.,trend
+I want to know TI operating cash flow the most recent fiscal year,fact_lookup
+AMD capital expenditures over fiscal 2022 and 2023,trend
+can you tell me how did climate regulation hurt avgo?,explanation
+"Who had lower EPS in the second quarter of 2021, Intel or AVGO",comparison
+Quick question: show Intel's earnings per share over time.,trend
+"hey, how is weak pc demand affecting broadcom's business?",explanation
+I want to know what was the earnings per share reported by MU for Q3 FY24?,fact_lookup
+"Please which had higher operating income in Q4 2021, INTC or Broadcom?",comparison
+Locate the term DGX Cloud,exact_term
+what is behind nvidia's growth?,explanation
+"Who had lower share repurchases in 2023, Texas Instruments or Applied Materials",comparison
+Is NVDA's free cash flow growing or declining between 2022 and 2024?,trend
+Please does AVGO rely on Apple for manufacturing?,relationship
+Which customers account for most of Advanced Micro Devices's revenue,relationship
+"Can you tell me AMD: capital expenditures, the most recent fiscal year",fact_lookup
+Track Intel Corporation's cash and equivalents during the past four fiscal years.,trend
+what did amat report as gaming revenue for q3 fy24?,fact_lookup
+"Hey, which foundries does AMD use according to its 10-K?",relationship
+i want to know which customers account for most of avgo's revenue?,relationship
+Search for CoWoS,exact_term
+"Hey, why did inventory improve at AMD?",explanation
+Which press releases contain Arc?,exact_term
+Quick question: history of Micron Technology's EPS from FY21 to FY24,trend
+quick question: what risks does nvidia see from the shift to generative ai?,explanation
+Describe Applied Materials's strategy regarding currency fluctuations.,explanation
+Advanced Micro Devices data center revenue since 2021,trend
+"Compare the cost of revenue of Micron Technology, TXN and AVGO from 2021 to 2024.",comparison
+Locate the term Blackwell,exact_term
+Find AMAT's R&D expenses for FY2024.,fact_lookup
+Applied Materials compared to MU on net sales,comparison
+Why did TI's dividends decline in the first quarter of fiscal 2024?,explanation
+Can you tell me what did NVDA report as net sales for FY2024?,fact_lookup
+What gross margin did Nvidia have in 2022?,fact_lookup
+What risks does Texas Instruments see from climate regulation?,explanation
+"hey, which of intel and amd grew cash and equivalents faster from fy21 to fy24?",comparison
+history of ti's operating cash flow over fiscal 2022 and 2023,trend
+Which executives left TI,relationship
+How does Texas Instruments's dividends compare with MU's in Q2 2022,comparison
+Quick question: which company had the highest operating margin in the second quarter of 2021?,comparison
+Quick question: how is competition from Arm-based chips affecting MU's business?,explanation
+"Who had lower SG&A in 2023, QCOM or Applied Materials",comparison
+Can you tell me which companies compete with AMAT,relationship
+"hey, has advanced micro devices announced any mergers according to its 10-k?",relationship
+Please what does INTC say about geopolitical tensions with Taiwan,explanation
+Please which executives left AMD,relationship
+I want to know MU's net sales for each period year over year,trend
+"Please broadcom: automotive revenue, fiscal Q2 2023",fact_lookup
+Please qualcomm operating margin over time,trend
+Please is Tower Semiconductor a customer of AVGO according to its 10-K?,relationship
+"Hey, who does NVIDIA partner with",relationship
+How does NVIDIA plan to respond to climate regulation?,explanation
+"Hey, what cost of revenue did QCOM have in 2021?",fact_lookup
+Please how did TI's net sales change over fiscal 2022 and 2023,trend
+can you tell me show amd's eps year over year.,trend
+"Give me the operating margin figure for Micron Technology, fiscal 2023.",fact_lookup
+"Who had lower R&D expenses in 2023, AMAT or Qualcomm?",comparison
+I want to know which foundries does QCOM use,relationship
+"Find every mention of ""Intel 4"".",exact_term
+NVDA vs AMAT operating margin Q3 FY24,comparison
+"Can you tell me who had lower cash and equivalents in Q1 FY2023, TXN or Qualcomm",comparison
+What did Micron report as operating income for the fourth quarter of fiscal 2022?,fact_lookup
+Rank the companies by capex in Q1 FY2023.,comparison
+Can you tell me what partnerships has QCOM announced,relationship
+quick question: how much did broadcom pay for veoneer,relationship
+"hey, passages containing ""intel 18a""",exact_term
+Please how much did Applied Materials pay for Nuvia,relationship
+I want to know what is the trend in NVDA's net sales during the past four fiscal years?,trend
+Please what factors influence Intel Corporation's total assets,explanation
+Contrast NVDA's and TI's inventory in the second quarter of 2021.,comparison
+Can you tell me find Omniverse,exact_term
+I need Qualcomm's capital expenditures in FY2024,fact_lookup
+Which companies did Micron acquire,relationship
+Why did INTC's operating income decline in 2022?,explanation
+I want to know what explains the change in Broadcom's R&D expenses?,explanation
+"Hey, was Intel's net sales larger than AMAT's in 2022?",comparison
+Quick question: track Qualcomm's operating income from 2021 to 2024.,trend
+Quick question: find IDM 2.0,exact_term
+How does TXN's EPS compare with Qualcomm's in the second quarter of 2021,comparison
+please which businesses has mu taken over since 2021,relationship
+Who is the president of Texas Instruments?,relationship
+How did the semiconductor downturn hurt Micron Technology,explanation
+Which companies compete with QCOM,relationship
+"Hey, what is the trend in Advanced Micro Devices's net sales year over year?",trend
+Intel's capex for each period over fiscal 2022 and 2023,trend
+Can you tell me who is the CEO of Broadcom?,relationship
+What partnerships has AVGO announced according to its 10-K?,relationship
+"Hey, difference between Micron and Applied Materials EPS in the third quarter of 2023",comparison
+what is the trend in qcom's earnings per share since 2021?,trend
+Did Intel's total assets increase over the last three years?,trend
+Can you tell me explain the impact of currency fluctuations on AMAT.,explanation
+quick question: what drove micron's operating cash flow in the first quarter of fiscal 2024,explanation
+Which press releases contain IDM 2.0,exact_term
+can you tell me who sits on texas instruments's board?,relationship
+Can you tell me was AMD's inventory larger than Intel Corporation's in the second quarter of 2021?,comparison
+What was MU's operating income in the third quarter of 2023?,fact_lookup
+"Find every mention of ""Entity List"".",exact_term
+"Hey, INTC compared to TXN on research and development spending",comparison
+What risks does AMAT see from automotive demand,explanation
+Was the VMware deal by MU terminated?,relationship
+I want to know QCOM or Broadcom: who reported more capital expenditures in the fourth quarter of fiscal 2022?,comparison
+How large was AVGO's capex in the latest quarter?,fact_lookup
+Quick question: history of AMD's net income during the past four fiscal years,trend
+I want to know describe AMD's strategy regarding the foundry strategy.,explanation
+please how did gross margin at applied materials evolve from fy21 to fy24?,trend
+Can you tell me plot INTC's operating margin in every quarter of fiscal 2024.,trend
+Please gross margin of NVIDIA in Q4 2021?,fact_lookup
+What is the trend in AVGO's free cash flow since 2021?,trend
+Which company had the highest automotive revenue in the first quarter of fiscal 2024?,comparison
+Contrast AMD's and TXN's SG&A in 2024,comparison
+"Can you tell me compare the capital expenditures of TI, NVDA and QCOM from FY21 to FY24.",comparison
+What did Micron report as R&D expenses for the first quarter of fiscal 2024,fact_lookup
+"Hey, which suppliers does Applied Materials depend on",relationship
+"hey, why is qualcomm exposed to currency fluctuations?",explanation
+"Which had higher SG&A in Q4 2021, Advanced Micro Devices or QCOM",comparison
+Can you tell me AVGO vs INTC total assets Q4 2021,comparison
+Difference between Micron Technology and Qualcomm total assets in Q2 2022,comparison
+Does Broadcom rely on Altera for manufacturing?,relationship
+Please which companies compete with Intel,relationship
+Quick question: how much gaming revenue did Advanced Micro Devices report for Q2 2022?,fact_lookup
+Please MU compared to Applied Materials on operating cash flow,comparison
+What explains the change in Applied Materials's free cash flow?,explanation
+Please why is Qualcomm exposed to government subsidies?,explanation
+What was the inventory reported by MU for fiscal Q2 2023,fact_lookup
+mi300 mentions,exact_term
+Quick question: what are the main risk factors related to memory pricing?,explanation
+texas instruments automotive revenue over time,trend
+Please broadcom or Advanced Micro Devices: who reported more long-term debt in Q4 2021?,comparison
+Is Nuvia a customer of Applied Materials,relationship
+"Hey, who had lower capital expenditures in fiscal year 2022, Intel Corporation or AMD?",comparison
+"Hey, summarise what management says about the smartphone slowdown.",explanation
+"I want to know give me the operating margin figure for Nvidia, 2022.",fact_lookup
+Who runs NVIDIA?,relationship
+"Hey, summarise what management says about weak PC demand",explanation
+NVDA total assets FY2024,fact_lookup
+How large was AMD's R&D expenses in the latest quarter?,fact_lookup
+"Hey, who are Advanced Micro Devices's largest customers?",relationship
+Which companies did AVGO acquire according to its 10-K?,relationship
+Intel Corporation cash and equivalents over fiscal 2022 and 2023,trend
+Can you tell me I need Advanced Micro Devices's gaming revenue in fiscal 2023,fact_lookup
+Please search for HBM3E,exact_term
+Quick question: applied Materials vs QCOM capital expenditures Q2 2022,comparison
+difference between qcom and nvidia capex in 2022,comparison
+Please which companies did Intel Corporation acquire according to its 10-K,relationship
+Who sits on Qualcomm's board?,relationship
+"Hey, who are Applied Materials's competitors according to its 10-K?",relationship
+How did operating margin at Micron evolve over time?,trend
+"Hey, which had higher operating income in 2021, AMAT or QCOM",comparison
+can you tell me broadcom's long-term debt for each period from fy21 to fy24,trend
+Please track MU's total liabilities year over year,trend
+Can you tell me how did QCOM's net income change over the last three years?,trend
+"Hey, how high was NVIDIA's dividends during Q2 2022?",fact_lookup
+Can you tell me find AMAT's SG&A for Q2 2022.,fact_lookup
+How did Qualcomm's inventory change year over year?,trend
+Can you tell me what is Micron Technology's earnings per share for the latest quarter?,fact_lookup
+Micron Technology vs TI total liabilities FY2024,comparison
+What are the main risk factors related to the smartphone slowdown?,explanation
+I want to know how does NVIDIA's capital expenditures compare with AMAT's in the latest quarter?,comparison
+Quick question: why did NVIDIA's dividends decline in 2021?,explanation
+Can you tell me track Nvidia's total assets over the last three years.,trend
+"Hey, which company had the highest operating income in the fourth quarter of fiscal 2022?",comparison
+Can you tell me show Intel Corporation's operating margin since 2021.,trend
+Was Advanced Micro Devices's SG&A larger than Qualcomm's in fiscal Q2 2023,comparison
+How did the end of the crypto mining boom hurt NVIDIA?,explanation
+Name the executive officers of NVIDIA,relationship
+"Hey, who is the president of Intel",relationship
+Can you tell me what is Qualcomm's net income for the latest quarter?,fact_lookup
+"Can you tell me show text with ""EUV"" from Advanced Micro Devices",exact_term
+"Hey, who leads AVGO",relationship
+Which of Micron Technology and AMAT grew net income faster over the last three years,comparison
+Why did TI's R&D expenses decline in the first quarter of fiscal 2024?,explanation
+How has NVDA's operating cash flow developed quarter by quarter in 2023?,trend
+how high was nvidia's research and development spending during q3 fy24?,fact_lookup
+"show text with ""tomahawk 5"" from broadcom",exact_term
+How does MU's total liabilities compare with AMAT's in 2023?,comparison
+Texas Instruments compared to AMAT on data center revenue,comparison
+is nuvia a customer of broadcom according to its 10-k?,relationship
+AMAT's share repurchases for each period since 2021,trend
+History of Nvidia's cost of revenue from 2021 to 2024,trend
+Can you tell me how does the VMware integration affect the semiconductor industry?,explanation
+history of nvidia's data center revenue over fiscal 2022 and 2023,trend
+Please did AMD's cash and equivalents increase over the last three years?,trend
+What gaming revenue did QCOM have in fiscal Q2 2023?,fact_lookup
+total assets of Advanced Micro Devices in fiscal 2023?,fact_lookup
+Can you tell me who are AMD's competitors?,relationship
+Quick question: who sits on Intel's board,relationship
+Explain the impact of the chip shortage on MU.,explanation
+"Please which had higher cash and equivalents in Q4 2021, Qualcomm or Broadcom?",comparison
+Which of Applied Materials and AVGO grew automotive revenue faster over fiscal 2022 and 2023,comparison
+What revenue did AMAT have in the most recent fiscal year?,fact_lookup
+What net sales did TI have in fiscal year 2022?,fact_lookup
+Which suppliers does NVDA depend on,relationship
+Qualcomm compared to Intel on total assets,comparison
+can you tell me how has intel corporation's total assets developed from 2021 to 2024,trend
+"Hey, what are the reasons for MU's weak dividends?",explanation
+How has Qualcomm's operating income developed quarter by quarter in 2023?,trend
+How much SG&A did Qualcomm report for Q2 2022?,fact_lookup
+Quick question: how much cost of revenue did Qualcomm report for fiscal 2023,fact_lookup
+how has intel corporation's cost of revenue developed across fiscal 2021-2024,trend
+quick question: why did intel's total assets decline in the most recent fiscal year?,explanation
+Why did AVGO's net income decline in the most recent fiscal year?,explanation
+How does Texas Instruments plan to respond to export controls on China?,explanation
+please why did nvidia's total assets decline in q3 fy24,explanation
+show intc's gross margin from fy21 to fy24.,trend
+Please does NVDA have a joint venture with ZT Systems?,relationship
+Can you tell me who leads TI?,relationship
+Intel Corporation revenue since 2021,trend
+"hey, what did texas instruments report as total liabilities for the second quarter of 2021?",fact_lookup
+Please who are TI's competitors?,relationship
+Which foundries does Applied Materials use?,relationship
+Find Intel's earnings per share for the fourth quarter of fiscal 2022,fact_lookup
+Section 301 mentions,exact_term
+Quick question: name the executive officers of Micron,relationship
+I want to know how is geopolitical tensions with Taiwan affecting Micron's business?,explanation
+Please AVGO's operating margin for each period between 2022 and 2024,trend
+Search for AI PC,exact_term
+Quick question: what is the trend in Intel's capex over fiscal 2022 and 2023?,trend
+Quick question: what explains the change in QCOM's operating cash flow,explanation
+Please contrast Broadcom's and Micron's R&D expenses in fiscal year 2022.,comparison
+How does manufacturing delays affect the semiconductor industry?,explanation
+Locate the term Tomahawk 5,exact_term
+"hey, amd compared to ti on net income",comparison
+Please what explains the change in Broadcom's operating margin?,explanation
+quick question: eps of amat in q3 fy24?,fact_lookup
+"Quick question: passages containing ""Hyperscale""",exact_term
+please difference between applied materials and intel corporation research and development spending in q4 2021,comparison
+1-gamma mentions,exact_term
+"Hey, how large was Qualcomm's research and development spending in fiscal Q2 2023?",fact_lookup
+How high was Advanced Micro Devices's total liabilities during the fourth quarter of fiscal 2022,fact_lookup
+Please what drove Advanced Micro Devices's capital expenditures in the third quarter of 2023?,explanation
+Is AVGO's R&D expenses growing or declining over time?,trend
+Can you tell me why did share repurchases improve at TI?,explanation
+name the executive officers of avgo?,relationship
+please find applied materials's sg&a for fy2024,fact_lookup
+I want to know what is Applied Materials's long-term debt for Q3 FY24?,fact_lookup
+Find AI PC,exact_term
+"Compare the net income of NVDA, AMD and Applied Materials year over year.",comparison
+Quick question: which company had the highest free cash flow in the third quarter of 2023?,comparison
+"Hey, who are Nvidia's largest customers according to its 10-K",relationship
+mu share repurchases since 2021,trend
+Quick question: what drove Advanced Micro Devices's revenue in Q2 2022?,explanation
+I want to know why is MU exposed to rising interest rates?,explanation
+I want to know how has Qualcomm's long-term debt developed since 2021?,trend
+What does Advanced Micro Devices say about the shift to generative AI?,explanation
+Track AMD's automotive revenue since 2021.,trend
+Why is Broadcom exposed to rising interest rates?,explanation
+Who is the president of NVDA according to its 10-K?,relationship
+Please which companies compete with Micron?,relationship
+Quick question: find references to Snapdragon,exact_term
+I want to know find references to CoWoS,exact_term
+I want to know how does the end of the crypto mining boom affect the semiconductor industry?,explanation
+Please list the major customers of INTC according to its 10-K?,relationship
+Can you tell me what drove AVGO's operating margin in the latest quarter,explanation
+QCOM vs AMAT earnings per share the first quarter of fiscal 2024,comparison
+"Show text with ""Intel 18A"" from QCOM",exact_term
+"Hey, cash and equivalents of Qualcomm in fiscal Q2 2023?",fact_lookup
+Locate the term Omniverse,exact_term
+Micron compared to Intel on net sales,comparison
+Where is Meteor Lake discussed,exact_term
+Is Apple a rival of INTC?,relationship
+Micron Technology or AMAT: who reported more capital expenditures in Q3 FY24?,comparison
+"show text with ""section 301"" from amd",exact_term
+I want to know why did SG&A improve at Intel Corporation,explanation
+"Hey, compare the free cash flow of QCOM, AMD and AVGO over time.",comparison
+Which company had the highest automotive revenue in FY2024?,comparison
+Quick question: what operating margin did Advanced Micro Devices have in fiscal 2023?,fact_lookup
+I want to know what explains the change in Applied Materials's earnings per share?,explanation
+quick question: what drove amat's cash and equivalents in the fourth quarter of fiscal 2022?,explanation
+Is AVGO's long-term debt growing or declining year over year,trend
+Who is NVDA's chief financial officer,relationship
+Quick question: which suppliers does AMAT depend on according to its 10-K?,relationship
+Quick question: what does Intel say about data center spending,explanation
+Quick question: what cash and equivalents did Advanced Micro Devices have in 2023,fact_lookup
+can you tell me which documents mention spectrum-x?,exact_term
+"Passages containing ""Intel 4""",exact_term
+what does advanced micro devices say about currency fluctuations,explanation
+Can you tell me how has TI's R&D expenses developed over the last three years?,trend
+Please explain the impact of manufacturing delays on Intel Corporation.,explanation
+search for ai pc,exact_term
+"Hey, who does AMD compete with in GPUs?",relationship
+I want to know what was Intel's earnings per share in 2021?,fact_lookup
+I want to know how large was Nvidia's earnings per share in fiscal 2023?,fact_lookup
+"Hey, advanced Micro Devices EPS between 2022 and 2024",trend
+i want to know who is the ceo of advanced micro devices according to its 10-k?,relationship
+How high was Qualcomm's capital expenditures during Q2 2022?,fact_lookup
+I want to know explain the impact of the VMware integration on QCOM.,explanation
+"Hey, passages containing ""Entity List""",exact_term
+"Hey, list Nvidia's acquisitions?",relationship
+"hey, what factors influence intel's cost of revenue?",explanation
+"Give me the inventory figure for Broadcom, 2022.",fact_lookup
+"i want to know who had lower eps in fiscal 2023, amat or nvidia?",comparison
+Can you tell me what factors influence Intel's total assets?,explanation
+Please which companies collaborate with QCOM,relationship
+"Hey, history of QCOM's cash and equivalents in every quarter of fiscal 2024",trend
+locate the term chips act,exact_term
+Please what was the R&D expenses reported by AVGO for fiscal 2023?,fact_lookup
+I want to know what acquisitions has TXN made?,relationship
+"Can you tell me compare the capital expenditures of AMAT, NVIDIA and MU over time.",comparison
+explain the impact of climate regulation on applied materials.,explanation
+I want to know contrast Qualcomm's and AMD's cost of revenue in the latest quarter.,comparison
+Find references to Crucial,exact_term
+What explains the change in Intel Corporation's operating cash flow,explanation
+I want to know history of AVGO's cost of revenue since 2021,trend
+Quick question: what cost of revenue did AMAT have in Q3 FY24,fact_lookup
+Quick question: what are the reasons for Qualcomm's weak data center revenue?,explanation
+How did industrial demand hurt TI?,explanation
+Tell me Advanced Micro Devices's total liabilities for the third quarter of 2023,fact_lookup
+"Hey, show text with ""Arc"" from INTC",exact_term
+"Hey, list the major customers of AMD",relationship
+"passages containing ""hbm""",exact_term
+I want to know what was NVDA's total assets in 2022,fact_lookup
+Quick question: is AMD's R&D expenses growing or declining year over year,trend
+Summarise what management says about memory pricing,explanation
+"Hey, history of Micron Technology's total assets in every quarter of fiscal 2024",trend
+I want to know compare Broadcom and AMD earnings per share in 2023.,comparison
+What are the main risk factors related to memory pricing?,explanation
+Can you tell me how did AMD's capex change from 2021 to 2024?,trend
+"Hey, what are the reasons for Intel's weak research and development spending",explanation
+"Compare the EPS of Intel Corporation, Advanced Micro Devices and Qualcomm from 2021 to 2024.",comparison
+Please show QCOM's operating cash flow from FY21 to FY24.,trend
+"Passages containing ""Arc""",exact_term
+I want to know summarise what management says about the smartphone slowdown,explanation
+Please is Tower Semiconductor a rival of Intel Corporation?,relationship
+"AVGO: gross margin, the second quarter of 2021",fact_lookup
+Why did AMAT's EPS decline in Q4 2021?,explanation
+Who was appointed CFO at QCOM?,relationship
+What is the trend in AVGO's free cash flow over fiscal 2022 and 2023?,trend
+Quick question: advanced Micro Devices or AMAT: who reported more capital expenditures in the third quarter of 2023?,comparison
+Can you tell me what explains the change in NVIDIA's data center revenue,explanation
+"Hey, how has INTC's gaming revenue developed during the past four fiscal years",trend
+Quick question: explain the impact of geopolitical tensions with Taiwan on Micron Technology.,explanation
+"Hey, which companies collaborate with Nvidia?",relationship
+I want to know history of Intel Corporation's SG&A from 2021 to 2024,trend
+which executives left avgo,relationship
+Please what did Intel Corporation report as free cash flow for FY2024?,fact_lookup
+Who sits on AMD's board,relationship
+i want to know who are nvidia's largest customers,relationship
+How has Applied Materials's total assets developed from 2021 to 2024?,trend
+Tell me INTC's operating margin for the latest quarter.,fact_lookup
+"Which had higher gaming revenue in 2021, Nvidia or Advanced Micro Devices?",comparison
+Please does any filing mention Section 301?,exact_term
+Please difference between Nvidia and Applied Materials R&D expenses in fiscal 2023,comparison
+Please how high was Qualcomm's free cash flow during fiscal Q2 2023?,fact_lookup
+Look up Intel 4 in Applied Materials's documents,exact_term
+TI compared to NVIDIA on gaming revenue,comparison
+I want to know what did QCOM report as earnings per share for fiscal 2023?,fact_lookup
+How high was TXN's total assets during Q4 2021,fact_lookup
+What are the reasons for TI's weak operating cash flow?,explanation
+Please how did net income at NVIDIA evolve quarter by quarter in 2023?,trend
+what is amd's automotive revenue for the latest quarter?,fact_lookup
+which suppliers does amat depend on according to its 10-k?,relationship
+What was the SG&A reported by AMD for fiscal year 2022?,fact_lookup
+Can you tell me which press releases contain Grace CPU?,exact_term
+difference between intel and applied materials dividends in the second quarter of 2021,comparison
+Quick question: tell me Intel's inventory for 2024.,fact_lookup
+Quick question: search for EUV,exact_term
+Quick question: xilinx mentions,exact_term
+Why did revenue improve at Texas Instruments,explanation
+"Compare the automotive revenue of Micron Technology, Broadcom and Intel Corporation between 2022 and 2024.",comparison
+"Find every mention of ""MI300X""",exact_term
+Please summarise what management says about customer concentration.,explanation
+I want to know who does AMD partner with?,relationship
+I want to know search for Meteor Lake,exact_term
+Please search for foundry services,exact_term
+how did qcom's research and development spending change across fiscal 2021-2024?,trend
+Quick question: what are the reasons for AVGO's weak gaming revenue?,explanation
+What drove AMAT's total liabilities in Q4 2021?,explanation
+Quick question: rank the companies by earnings per share in the second quarter of 2021.,comparison
+"I want to know show text with ""CUDA"" from Texas Instruments",exact_term
+Can you tell me how high was Qualcomm's capex during the second quarter of 2021?,fact_lookup
+How has NVDA's share repurchases developed over fiscal 2022 and 2023,trend
+Can you tell me share repurchases of NVDA in 2022?,fact_lookup
+I want to know what did Intel Corporation report as R&D expenses for Q3 FY24?,fact_lookup
+I want to know how has Broadcom's operating margin developed since 2021?,trend
+"Hey, which companies compete with Applied Materials?",relationship
+TI compared to AVGO on share repurchases,comparison
+Can you tell me look up Blackwell in Intel Corporation's documents,exact_term
+Quick question: which press releases contain Crucial?,exact_term
+How did geopolitical tensions with Taiwan hurt Nvidia?,explanation
+Where is IDM 2.0 discussed,exact_term
+AI PC mentions,exact_term
+Describe Micron's strategy regarding cybersecurity incidents.,explanation
+"Hey, show text with ""Instinct"" from AVGO",exact_term
+Who runs TI according to its 10-K?,relationship
+Can you tell me what does TXN say about memory pricing?,explanation
+Please how has NVIDIA's automotive revenue developed year over year,trend
+Does any filing mention Entity List?,exact_term
+"Hey, explain the impact of export controls on China on Texas Instruments.",explanation
+Who are Advanced Micro Devices's competitors,relationship
+Quick question: where is CHIPS Act discussed?,exact_term
+list the major customers of intel according to its 10-k,relationship
+Quick question: why did Nvidia's research and development spending decline in 2024?,explanation
+I want to know which documents mention Spectrum-X?,exact_term
+Blackwell mentions,exact_term
+who was appointed cfo at advanced micro devices,relationship
+Please what drove INTC's cash and equivalents in Q4 2021?,explanation
+What is the trend in Micron's operating income in every quarter of fiscal 2024?,trend
+Why did Texas Instruments's operating income decline in 2022,explanation
+"Hey, who does TXN partner with?",relationship
+Please what drove Broadcom's SG&A in fiscal Q2 2023?,explanation
+How did export controls on China hurt AMAT?,explanation
+"Can you tell me where does Qualcomm use the phrase ""Xilinx""",exact_term
+Tell me QCOM's cost of revenue for the latest quarter.,fact_lookup
+can you tell me how has broadcom's operating cash flow developed since 2021?,trend
+Does any filing mention Tomahawk 5,exact_term
+Find Spectrum-X,exact_term
+AMAT vs TI operating cash flow the second quarter of 2021,comparison
+"Hey, is ZT Systems a customer of NVDA?",relationship
+Please which suppliers does NVIDIA depend on,relationship
+Explain the impact of cybersecurity incidents on AMD.,explanation
+"Which had higher automotive revenue in fiscal year 2022, INTC or MU",comparison
+"Hey, how has TI's capital expenditures developed over time?",trend
+How has Nvidia's earnings per share developed between 2022 and 2024?,trend
+Which companies compete with NVDA,relationship
+Does any filing mention Jericho3-AI?,exact_term
+Gaudi 3 mentions,exact_term
+Quick question: name AMD's main rivals?,relationship
+I want to know what are the main risk factors related to weak PC demand?,explanation
+Who manufactures chips for Applied Materials according to its 10-K?,relationship
+Can you tell me which documents mention EUV?,exact_term
+Does AVGO rely on Veoneer for manufacturing,relationship
+I want to know find references to Omniverse,exact_term
+"Can you tell me show text with ""Intel 4"" from MU",exact_term
+"Hey, name TI's main rivals?",relationship
+quick question: what are the reasons for intc's weak gross margin?,explanation
+"hey, what does mu say about the chip shortage",explanation
+Why did Advanced Micro Devices's operating income decline in Q2 2022?,explanation
+Please find references to Xilinx,exact_term
+I want to know what are the main risk factors related to industrial demand?,explanation
+Please compare Nvidia and AMAT cash and equivalents in the second quarter of 2021.,comparison
+I want to know did Applied Materials's capital expenditures increase year over year,trend
+"Compare the operating income of Applied Materials, TI and Advanced Micro Devices from FY21 to FY24.",comparison
+How does government subsidies affect the semiconductor industry,explanation
+Show Advanced Micro Devices's EPS quarter by quarter in 2023.,trend
+What is the trend in Broadcom's automotive revenue over time?,trend
+How has Micron's operating margin developed from 2021 to 2024?,trend
+Can you tell me explain the impact of government subsidies on TXN.,explanation
+Which companies collaborate with Nvidia according to its 10-K?,relationship
+Please who heads Advanced Micro Devices's data center business according to its 10-K,relationship
+"Show text with ""CHIPS Act"" from AMAT",exact_term
+I want to know why did total assets improve at AVGO?,explanation
+What partnerships has MU announced?,relationship
+"hey, qcom's share repurchases for each period from fy21 to fy24",trend
+Was the Altera deal by AMAT terminated?,relationship
+Please QCOM revenue trend since 2021,trend
+List the major customers of MU according to its 10-K?,relationship
+I want to know where is Blackwell discussed?,exact_term
+"Quick question: compare the R&D expenses of Intel, QCOM and TI over the last three years",comparison
+What factors influence TXN's R&D expenses,explanation
+"Find every mention of ""CUDA""",exact_term
+Can you tell me show Intel Corporation's revenue quarter by quarter in 2023,trend
+Quick question: why is Nvidia exposed to government subsidies?,explanation
+"Hey, how is data center spending affecting Micron Technology's business?",explanation
+Please what was the earnings per share reported by Applied Materials for the latest quarter?,fact_lookup
+Advanced Micro Devices compared to AVGO on operating income,comparison
+Did AMAT's EPS increase year over year?,trend
+Does Micron Technology rely on Xilinx for manufacturing?,relationship
+Quick question: difference between Intel and Applied Materials cost of revenue in the second quarter of 2021,comparison
+Which company had the highest data center revenue in the second quarter of 2021?,comparison
+Where is Omniverse discussed?,exact_term
+"please show text with ""crucial"" from micron technology",exact_term
+Quick question: which press releases contain Instinct?,exact_term
+Intel Corporation or Advanced Micro Devices: who reported more share repurchases in Q1 FY2023,comparison
+"I want to know where does MU use the phrase ""Crucial""?",exact_term
+"Hey, how does the chip shortage affect the semiconductor industry?",explanation
+Quick question: NVIDIA or TXN: who reported more inventory in the third quarter of 2023?,comparison
+"Hey, what was the R&D expenses reported by Intel for Q3 FY24?",fact_lookup
+Please how did free cash flow at Advanced Micro Devices evolve quarter by quarter in 2023,trend
+Can you tell me compare Applied Materials and NVIDIA operating income in 2021.,comparison
+Quick question: INTC or Nvidia: who reported more capex in the most recent fiscal year?,comparison
+Did INTC's inventory increase from 2021 to 2024,trend
+"Which had higher gaming revenue in FY2024, Intel Corporation or MU?",comparison
+How did the foundry strategy hurt Qualcomm,explanation
+is samsung a customer of nvidia,relationship
+I want to know AMD vs Applied Materials dividends fiscal year 2022,comparison
+Why is Advanced Micro Devices exposed to currency fluctuations?,explanation
+Quick question: NVIDIA total assets over time,trend
+why is amat exposed to supply constraints?,explanation
+why did research and development spending improve at qcom,explanation
+Qualcomm SG&A during the past four fiscal years,trend
+Why is AVGO exposed to supply constraints?,explanation
+Which company had the highest inventory in FY2024?,comparison
+Can you tell me which press releases contain Ponte Vecchio,exact_term
+"Which had higher share repurchases in the third quarter of 2023, AMD or MU?",comparison
+"Hey, what is behind Nvidia's growth?",explanation
+amat revenue trend since 2021,trend
+"Hey, how large was AMD's operating margin in fiscal year 2022",fact_lookup
+Which of TXN and INTC grew share repurchases faster in every quarter of fiscal 2024?,comparison
+i want to know how does competition from arm-based chips affect the semiconductor industry?,explanation
+"""Crucial""",exact_term
+Texas Instruments gross margin trend from FY21 to FY24,trend
+MU's total assets for each period quarter by quarter in 2023,trend
+Quick question: list the major customers of Intel,relationship
+Who was appointed CFO at AVGO?,relationship
+Which of NVDA and Applied Materials grew earnings per share faster since 2021?,comparison
+TXN compared to Advanced Micro Devices on EPS,comparison
+"Hey, what drove TI's EPS in the third quarter of 2023?",explanation
+"Please intel: share repurchases, 2021",fact_lookup
+"MU: total liabilities, Q1 FY2023",fact_lookup
+"Hey, who does Applied Materials compete with in GPUs according to its 10-K?",relationship
+What free cash flow did NVIDIA have in 2024?,fact_lookup
+"Hey, rank the companies by total assets in Q4 2021.",comparison
+operating cash flow of AMD in the third quarter of 2023?,fact_lookup
+"""Entity List""",exact_term
+Can you tell me how does TI plan to respond to cybersecurity incidents,explanation
+I want to know what is the trend in Nvidia's dividends in every quarter of fiscal 2024?,trend
+Please operating income of Intel Corporation in the first quarter of fiscal 2024?,fact_lookup
+Can you tell me how did Advanced Micro Devices's data center revenue change during the past four fiscal years,trend
+i want to know look up tomahawk 5 in qualcomm's documents,exact_term
+Quick question: did Micron's total assets increase since 2021?,trend
+How did cash and equivalents at AMAT evolve in every quarter of fiscal 2024?,trend
+Which press releases contain foundry services?,exact_term
+Who are Qualcomm's largest customers?,relationship
+I want to know which customers account for most of Micron's revenue,relationship
+Quick question: locate the term HBM3E,exact_term
+Show Intel's revenue over fiscal 2022 and 2023,trend
+Please who manufactures chips for Qualcomm,relationship
+Can you tell me which suppliers does MU depend on,relationship
+Did Advanced Micro Devices's gross margin increase over fiscal 2022 and 2023,trend
+Quick question: what risks does AMD see from climate regulation?,explanation
+Please what explains the change in MU's operating margin?,explanation
+quick question: what is qcom's net income for fiscal 2023?,fact_lookup
+What are the reasons for NVDA's weak capex?,explanation
+what was the operating cash flow reported by qualcomm for the fourth quarter of fiscal 2022?,fact_lookup
+List the major customers of Micron Technology?,relationship
+Can you tell me how much did AMD pay for Microsoft,relationship
+can you tell me track micron's r&d expenses over time.,trend
+"hey, avgo gaming revenue trend since 2021",trend
+data center revenue of INTC in 2023,fact_lookup
+"Compare the long-term debt of MU, QCOM and AMAT quarter by quarter in 2023.",comparison
+Find Intel's net income for fiscal 2023.,fact_lookup
+What factors influence Advanced Micro Devices's earnings per share?,explanation
+Which company had the highest total assets in the third quarter of 2023?,comparison
+can you tell me was the nuvia deal by applied materials terminated,relationship
+"Quick question: who had lower earnings per share in fiscal year 2022, QCOM or TI?",comparison
+How high was Advanced Micro Devices's cost of revenue during fiscal Q2 2023?,fact_lookup
+"Hey, how is the semiconductor downturn affecting NVDA's business?",explanation
+Quick question: QCOM vs MU total liabilities Q4 2021,comparison
+"show text with ""euv"" from advanced micro devices",exact_term
+I want to know what was QCOM's revenue in fiscal Q2 2023?,fact_lookup
+Where is EUV discussed?,exact_term
+"Please compare the EPS of Intel Corporation, Applied Materials and Micron from 2021 to 2024",comparison
+Who manufactures chips for Qualcomm,relationship
+"Hey, how does Applied Materials plan to respond to industrial demand?",explanation
+Can you tell me search for Omniverse,exact_term
+Advanced Micro Devices's cost of revenue for each period across fiscal 2021-2024,trend
+What factors influence Texas Instruments's operating margin?,explanation
+I want to know difference between Intel Corporation and TXN dividends in Q3 FY24,comparison
+What risks does Micron Technology see from weak PC demand?,explanation
+I want to know how high was Broadcom's total assets during the third quarter of 2023?,fact_lookup
+qcom vs ti operating margin q1 fy2023,comparison
+What drove Advanced Micro Devices's inventory in fiscal 2023?,explanation
+I want to know how much operating income did Qualcomm report for Q4 2021?,fact_lookup
+I want to know what did TI report as net income for 2021,fact_lookup
+Look up Intel 4 in Broadcom's documents,exact_term
+"compare the eps of qualcomm, advanced micro devices and ti from fy21 to fy24.",comparison
+"Show text with ""foundry services"" from Texas Instruments",exact_term
+Please what partnerships has Broadcom announced,relationship
+Can you tell me AVGO vs Applied Materials operating cash flow FY2024,comparison
+Quick question: find references to Jacinto,exact_term
+Can you tell me summarise what management says about the inventory correction.,explanation
+Quick question: how much cash and equivalents did INTC report for Q3 FY24?,fact_lookup
+TI vs Qualcomm gross margin fiscal year 2022,comparison
+I want to know locate the term Xilinx,exact_term
+I want to know which customers account for most of QCOM's revenue,relationship
+I want to know what acquisitions has Intel made,relationship
+"Hey, what drove AVGO's operating margin in Q2 2022?",explanation
+Quick question: QCOM operating income the third quarter of 2023,fact_lookup
+Why did QCOM's SG&A decline in the third quarter of 2023,explanation
+"Hey, track QCOM's gross margin during the past four fiscal years.",trend
+Is Pensando a customer of Broadcom?,relationship
+How does cybersecurity incidents affect the semiconductor industry?,explanation
+"Hey, plot Micron's total assets in every quarter of fiscal 2024.",trend
+"Passages containing ""Gaudi 3""",exact_term
+"hey, how much did nvda pay for altera according to its 10-k?",relationship
+Please what drove Micron's research and development spending in the first quarter of fiscal 2024,explanation
+Track Advanced Micro Devices's data center revenue over time.,trend
+How large was AMD's free cash flow in the second quarter of 2021?,fact_lookup
+Can you tell me what are the main risk factors related to the semiconductor downturn?,explanation
+I want to know rank the companies by automotive revenue in Q1 FY2023.,comparison
+What does QCOM say about the chip shortage?,explanation
+Quick question: which executives left Texas Instruments?,relationship
+is applied materials's research and development spending growing or declining since 2021?,trend
+"please compare the operating cash flow of ti, amd and micron over the last three years.",comparison
+"hey, i need broadcom's capex in fiscal year 2022",fact_lookup
+Applied Materials operating cash flow trend in every quarter of fiscal 2024,trend
+Can you tell me which executives left MU?,relationship
+I want to know NVDA or Intel Corporation: who reported more gross margin in fiscal year 2022?,comparison
+who is the president of ti?,relationship
+"Can you tell me ""Sitara""",exact_term
+AVGO compared to TXN on long-term debt,comparison
+"Show text with ""Section 301"" from Qualcomm",exact_term
+EPS of TI in 2022?,fact_lookup
+Which documents mention Tower Semiconductor?,exact_term
+What is TI's gaming revenue for fiscal year 2022?,fact_lookup
+I want to know what partnerships has Qualcomm announced,relationship
+quick question: plot avgo's share repurchases over the last three years.,trend
+Can you tell me does any filing mention Tomahawk 5?,exact_term
+which suppliers does broadcom depend on,relationship
+"Hey, does Qualcomm rely on Kokusai Electric for manufacturing",relationship
+Please is NVDA working with Mobileye?,relationship
+Please QCOM or Broadcom: who reported more data center revenue in Q1 FY2023?,comparison

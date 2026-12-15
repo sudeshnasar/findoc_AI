@@ -1,0 +1,73 @@
+
+===== chunks =====
+reduced corpus: {'documents': 237, 'chunks': 8295}; 50 queries
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  42%|████▏     | 43/103 [00:00<00:00, 422.32it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 590.23it/s]
+{'chunks': 'system chunks', 'method': 'bm25', 'n_chunks': 8295, 'mean_words': 280, 'hit@1': 0.68, 'hit@5': 0.8, 'hit@10': 0.82, 'mrr@10': 0.72, 'build_s': 11.8, 'index_mb': 8.2, 'query_ms_median': 0.0}
+{'chunks': 'system chunks', 'method': 'dense', 'n_chunks': 8295, 'mean_words': 280, 'hit@1': 0.32, 'hit@5': 0.58, 'hit@10': 0.82, 'mrr@10': 0.441, 'build_s': 1366.6, 'index_mb': 23.9, 'query_ms_median': 16.05}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2196.19it/s]
+{'chunks': '128 words', 'method': 'bm25', 'n_chunks': 18246, 'mean_words': 127, 'hit@1': 0.42, 'hit@5': 0.58, 'hit@10': 0.68, 'mrr@10': 0.4923, 'build_s': 4.3, 'index_mb': 9.6, 'query_ms_median': 1.85}
+{'chunks': '128 words', 'method': 'dense', 'n_chunks': 18246, 'mean_words': 127, 'hit@1': 0.38, 'hit@5': 0.54, 'hit@10': 0.62, 'mrr@10': 0.4505, 'build_s': 1040.0, 'index_mb': 26.7, 'query_ms_median': 27.76}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  57%|█████▋    | 59/103 [00:00<00:00, 575.65it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 838.65it/s]
+{'chunks': '256 words', 'method': 'bm25', 'n_chunks': 9186, 'mean_words': 253, 'hit@1': 0.5, 'hit@5': 0.66, 'hit@10': 0.72, 'mrr@10': 0.5506, 'build_s': 11.2, 'index_mb': 8.1, 'query_ms_median': 0.54}
+{'chunks': '256 words', 'method': 'dense', 'n_chunks': 9186, 'mean_words': 253, 'hit@1': 0.4, 'hit@5': 0.64, 'hit@10': 0.7, 'mrr@10': 0.4836, 'build_s': 1441.4, 'index_mb': 26.7, 'query_ms_median': 25.25}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  20%|██        | 21/103 [00:00<00:00, 176.67it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 731.57it/s]
+{'chunks': '512 words', 'method': 'bm25', 'n_chunks': 4649, 'mean_words': 499, 'hit@1': 0.58, 'hit@5': 0.74, 'hit@10': 0.84, 'mrr@10': 0.652, 'build_s': 7.3, 'index_mb': 6.9, 'query_ms_median': 0.0}
+{'chunks': '512 words', 'method': 'dense', 'n_chunks': 4649, 'mean_words': 499, 'hit@1': 0.42, 'hit@5': 0.64, 'hit@10': 0.72, 'mrr@10': 0.5019, 'build_s': 1328.3, 'index_mb': 26.6, 'query_ms_median': 31.36}
+       chunks method  n_chunks  mean_words  hit@1  hit@5  hit@10  mrr@10  build_s  index_mb  query_ms_median
+system chunks   bm25      8295         280   0.68   0.80    0.82  0.7200     11.8       8.2             0.00
+system chunks  dense      8295         280   0.32   0.58    0.82  0.4410   1366.6      23.9            16.05
+    128 words   bm25     18246         127   0.42   0.58    0.68  0.4923      4.3       9.6             1.85
+    128 words  dense     18246         127   0.38   0.54    0.62  0.4505   1040.0      26.7            27.76
+    256 words   bm25      9186         253   0.50   0.66    0.72  0.5506     11.2       8.1             0.54
+    256 words  dense      9186         253   0.40   0.64    0.70  0.4836   1441.4      26.7            25.25
+    512 words   bm25      4649         499   0.58   0.74    0.84  0.6520      7.3       6.9             0.00
+    512 words  dense      4649         499   0.42   0.64    0.72  0.5019   1328.3      26.6            31.36
+{
+  "documents": 237,
+  "chunks": 8295
+}
+===== chunks done in 5231s
+
+===== embed =====
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1186.88it/s]
+{'model': 'MiniLM-L6 (22M)', 'dims': 384, 'windows': 16345, 'hit@1': 0.32, 'hit@5': 0.58, 'hit@10': 0.82, 'mrr@10': 0.441, 'encode_s_total': 1513.9, 'encode_ms_per_window': 92.6, 'query_ms_median': 31.49, 'index_mb': 23.9, 'model_ram_mb_approx': 169}
+Could not fetch README.md from 'BAAI/bge-small-en-v1.5' (TypeError: process() takes no keyword arguments). Model will load without a model card.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 44/199 [00:00<00:00, 437.30it/s]Loading weights:  75%|███████▌  | 150/199 [00:00<00:00, 762.68it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 888.56it/s]
+Traceback (most recent call last):
+  File "C:\Users\sudes\Desktop\FinDoc_AI\src\resource_experiments.py", line 484, in <module>
+    EXPERIMENTS[name]()
+  File "C:\Users\sudes\Desktop\FinDoc_AI\src\resource_experiments.py", line 216, in exp_embed
+    r = Retrievers(ch, path)
+        ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\Desktop\FinDoc_AI\src\resource_experiments.py", line 144, in __init__
+    self.vectors = d.model.encode(texts, batch_size=32, normalize_embeddings=True,
+                   ^^^^^^^
+  File "C:\Users\sudes\Desktop\FinDoc_AI\src\retrieval.py", line 224, in model
+    self._model = SentenceTransformer(self.model_name, device="cpu")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\sentence_transformers\util\decorators.py", line 46, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\sentence_transformers\sentence_transformer\model.py", line 207, in __init__
+    super().__init__(
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\sentence_transformers\base\model.py", line 290, in __init__
+    modules, self.module_kwargs = self._load_modules(
+                                  ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\sentence_transformers\base\model.py", line 1253, in _load_modules
+    return self._load_config_modules(model_name_or_path, **load_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\sentence_transformers\base\model.py", line 1473, in _load_config_modules
+    module = module_class.load(
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\sentence_transformers\base\modules\transformer.py", line 2687, in load
+    return cls(model_name_or_path=model_name_or_path, **init_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\sentence_transformers\util\decorators.py", line 92, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\sentence_transformers\base\modules\transformer.py", line 914, in __init__
+    self.processor = AutoProcessor.from_pretrained(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\models\auto\processing_auto.py", line 368, in from_pretrained
+    raise ValueError(
+ValueError: Unrecognized processing class in BAAI/bge-small-en-v1.5. Can't instantiate a processor, a tokenizer, an image processor, a video processor or a feature extractor for this model. Make sure the repository contains the files of at least one of those processing classes.

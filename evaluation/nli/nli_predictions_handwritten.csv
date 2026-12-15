@@ -1,0 +1,37 @@
+﻿premise,hypothesis,label,kind,majority,lexical,rules,deberta_zero,hybrid_zero
+"In 2023, we mutually agreed with Tower Semiconductor to terminate the agreement to acquire Tower due to our inability to obtain regulatory approvals in a timely manner.",Intel's planned acquisition of Tower Semiconductor did not go through.,entailment,handwritten,neutral,neutral,neutral,entailment,entailment
+AMD completed the acquisition of Xilinx in February 2022.,AMD now owns Xilinx.,entailment,handwritten,neutral,neutral,neutral,entailment,entailment
+"Revenue was a record, driven by strong demand for our data center products.",Data center demand contributed to the record revenue.,entailment,handwritten,neutral,entailment,neutral,entailment,entailment
+Gross margin decreased primarily due to lower revenue and higher inventory reserves.,Inventory reserves weighed on gross margin.,entailment,handwritten,neutral,neutral,neutral,entailment,entailment
+We rely on third-party foundries such as TSMC to manufacture our products.,The company does not make all of its products in its own factories.,entailment,handwritten,neutral,neutral,neutral,entailment,entailment
+Micron's results were affected by significant declines in memory pricing during fiscal 2023.,Memory prices fell in fiscal 2023.,entailment,handwritten,neutral,neutral,neutral,entailment,entailment
+"Broadcom completed its acquisition of VMware on November 22, 2023.",Broadcom closed the VMware deal in late 2023.,entailment,handwritten,neutral,neutral,neutral,entailment,entailment
+The U.S. government imposed new license requirements on exports of our A100 and H100 products to China.,Some NVIDIA products now need an export license to be shipped to China.,entailment,handwritten,neutral,neutral,neutral,entailment,entailment
+"Patrick Gelsinger was appointed Chief Executive Officer effective February 15, 2021.",Gelsinger became CEO in 2021.,entailment,handwritten,neutral,neutral,neutral,entailment,entailment
+Revenue decreased 12.5% compared with the prior year due to weaker industrial demand.,Revenue fell year over year.,entailment,handwritten,neutral,neutral,neutral,entailment,entailment
+Handset revenue declined as consumer demand for smartphones weakened.,Weaker smartphone demand hurt handset revenue.,entailment,handwritten,neutral,neutral,neutral,entailment,entailment
+Applied Materials returned $5.3 billion to shareholders through share repurchases and dividends.,Applied Materials paid money back to its shareholders.,entailment,handwritten,neutral,neutral,neutral,entailment,entailment
+"In 2023, we mutually agreed with Tower Semiconductor to terminate the agreement to acquire Tower due to our inability to obtain regulatory approvals in a timely manner.",Intel successfully completed its acquisition of Tower Semiconductor in 2023.,contradiction,handwritten,neutral,neutral,neutral,contradiction,contradiction
+Gross margin decreased primarily due to lower revenue and higher inventory reserves.,Gross margin improved thanks to higher revenue.,contradiction,handwritten,neutral,entailment,neutral,contradiction,contradiction
+Revenue decreased 15% year over year due to lower PC demand.,Revenue grew year over year.,contradiction,handwritten,neutral,entailment,neutral,contradiction,contradiction
+NVIDIA terminated the Arm share purchase agreement due to significant regulatory challenges.,NVIDIA completed the purchase of Arm.,contradiction,handwritten,neutral,entailment,neutral,contradiction,contradiction
+We manufacture the majority of our products in our own fabrication facilities.,The company outsources almost all of its chip production.,contradiction,handwritten,neutral,neutral,neutral,contradiction,contradiction
+Demand for our AI accelerators exceeded supply throughout the year.,Supply of AI accelerators exceeded demand for the whole year.,contradiction,handwritten,neutral,entailment,neutral,contradiction,contradiction
+Micron reported a net loss for fiscal 2023.,Micron was profitable in fiscal 2023.,contradiction,handwritten,neutral,neutral,neutral,contradiction,contradiction
+The company did not repurchase any shares during the quarter.,The company bought back shares during the quarter.,contradiction,handwritten,neutral,neutral,neutral,contradiction,contradiction
+Bob Swan stepped down as CEO and was succeeded by Pat Gelsinger.,Bob Swan remained CEO after Gelsinger's appointment.,contradiction,handwritten,neutral,neutral,neutral,contradiction,contradiction
+Operating expenses increased due to higher compensation and headcount.,Operating expenses fell because of lower headcount.,contradiction,handwritten,neutral,neutral,neutral,contradiction,contradiction
+Our inventory levels declined during the year as we reduced production.,Inventory levels rose during the year.,contradiction,handwritten,neutral,entailment,neutral,contradiction,contradiction
+Broadcom expects fiscal 2024 revenue of approximately $50 billion.,Broadcom expects fiscal 2024 revenue of about $40 billion.,contradiction,handwritten,neutral,contradiction,contradiction,contradiction,contradiction
+Intel's revenue was $54.2 billion in 2023.,Intel's revenue was $63.1 billion in 2022.,neutral,handwritten,neutral,contradiction,neutral,neutral,neutral
+AMD's data center segment revenue grew 7% in 2023.,AMD's total revenue grew 7% in 2023.,neutral,handwritten,neutral,entailment,neutral,neutral,neutral
+"Revenue was a record $18.12 billion, up 206% from a year ago.",Gaming revenue was $2.86 billion.,neutral,handwritten,neutral,contradiction,contradiction,neutral,contradiction
+Micron's revenue for fiscal Q1 2025 was $8.71 billion.,Micron's revenue for fiscal Q4 2024 was $7.75 billion.,neutral,handwritten,neutral,contradiction,neutral,neutral,neutral
+Qualcomm's non-GAAP EPS was $2.75 for the quarter.,Qualcomm's GAAP EPS was $2.02 for the quarter.,neutral,handwritten,neutral,contradiction,neutral,neutral,neutral
+NVIDIA's revenue rose sharply in fiscal 2024.,AMD's revenue rose sharply in fiscal 2024.,neutral,handwritten,neutral,entailment,neutral,contradiction,contradiction
+We rely on TSMC to manufacture our GPUs.,TSMC is the world's largest contract chip manufacturer.,neutral,handwritten,neutral,neutral,neutral,neutral,neutral
+"Texas Instruments is building new 300-millimeter fabs in Sherman, Texas.",Texas Instruments' revenue increased in 2022.,neutral,handwritten,neutral,neutral,neutral,neutral,neutral
+Broadcom completed its acquisition of VMware in November 2023.,VMware's revenue grew in 2022.,neutral,handwritten,neutral,neutral,neutral,neutral,neutral
+Semiconductor Systems revenue declined in fiscal 2023.,Total company revenue declined in fiscal 2023.,neutral,handwritten,neutral,neutral,neutral,neutral,neutral
+Intel recorded restructuring charges in 2022.,Intel's headcount increased in 2022.,neutral,handwritten,neutral,neutral,neutral,contradiction,contradiction
+Operating margin was 30% on a non-GAAP basis.,Operating margin was 22% on a GAAP basis.,neutral,handwritten,neutral,entailment,neutral,neutral,neutral

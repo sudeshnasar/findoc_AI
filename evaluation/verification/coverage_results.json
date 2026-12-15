@@ -1,0 +1,65 @@
+{
+  "n_items": 192,
+  "seed": 2026,
+  "by_kind": {
+    "complete": 48,
+    "complete_paraphrase": 24,
+    "no_company": 24,
+    "no_year": 24,
+    "no_figure": 24,
+    "no_measure": 24,
+    "one_company": 12,
+    "one_period": 12
+  },
+  "methods": {
+    "missing-information check (rules from the parsed question)": {
+      "accuracy": 0.9792,
+      "precision_incomplete": 0.9677,
+      "recall_incomplete": 1.0,
+      "f1_incomplete": 0.9836,
+      "removed_part_named_correctly": 1.0
+    },
+    "baseline: question-word overlap": {
+      "accuracy": 0.7135,
+      "precision_incomplete": 0.7559,
+      "recall_incomplete": 0.8,
+      "f1_incomplete": 0.7773,
+      "auroc": 0.6930555555555555,
+      "threshold_tuned_on_test": 0.833
+    },
+    "baseline: LLM asked 'is the answer complete?' (Qwen)": {
+      "accuracy": 0.7552,
+      "precision_incomplete": 0.7296,
+      "recall_incomplete": 0.9667,
+      "f1_incomplete": 0.8315,
+      "auroc": 0.6465277777777778,
+      "threshold_tuned_on_test": 0.984,
+      "at_0.5": {
+        "accuracy": 0.3802,
+        "precision_incomplete": 1.0,
+        "recall_incomplete": 0.0083,
+        "f1_incomplete": 0.0165
+      }
+    }
+  },
+  "flag_rate_by_kind": {
+    "complete": 0.0,
+    "complete_paraphrase": 0.167,
+    "no_company": 1.0,
+    "no_figure": 1.0,
+    "no_measure": 1.0,
+    "no_year": 1.0,
+    "one_company": 1.0,
+    "one_period": 1.0
+  },
+  "llm_flag_rate_by_kind_at_0.5": {
+    "complete": 0.0,
+    "complete_paraphrase": 0.0,
+    "no_company": 0.0,
+    "no_figure": 0.042,
+    "no_measure": 0.0,
+    "no_year": 0.0,
+    "one_company": 0.0,
+    "one_period": 0.0
+  }
+}

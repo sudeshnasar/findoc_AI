@@ -1,0 +1,193 @@
+﻿structure,kind,question,answer,gold_incomplete,gold_missing,pred_missing,pred_incomplete,gap_named,lexical_overlap,llm_complete_p_yes
+single,complete,What was Broadcom's net income in fiscal 2021?,"In fiscal 2021, Broadcom reported net income of $6.74 billion.",0,,[],0,0,1.0,0.9784
+single,complete_paraphrase,What was Broadcom's net income in fiscal 2021?,AVGO profit for FY2021 came to $6.74 billion.,0,,[],0,0,0.0,0.7692
+single,no_company,What was Broadcom's net income in fiscal 2021?,"In fiscal 2021, the company reported net income of $6.74 billion.",1,company,"[[""company"", ""AVGO""]]",1,1,0.75,0.9639
+single,no_year,What was Broadcom's net income in fiscal 2021?,Broadcom reported net income of $6.74 billion.,1,year,"[[""year"", ""2021""]]",1,1,0.75,0.9659
+single,no_figure,What was Broadcom's net income in fiscal 2021?,Broadcom reported its net income for fiscal 2021 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9708
+single,no_measure,What was Broadcom's net income in fiscal 2021?,Broadcom reported $6.74 billion for fiscal 2021.,1,measure,"[[""measure"", ""net_income""]]",1,1,0.5,0.9517
+single,complete,What was Applied Materials's operating income in fiscal 2023?,Applied Materials's operating income for fiscal 2023 was $7.65 billion.,0,,[],0,0,1.0,0.9844
+single,complete_paraphrase,What was Applied Materials's operating income in fiscal 2023?,Applied Materials (AMAT) recorded $7.65 billion of income from operations in fiscal year 2023.,0,,[],0,0,0.8,0.9614
+single,no_company,What was Applied Materials's operating income in fiscal 2023?,"In fiscal 2023, the company reported operating income of $7.65 billion.",1,company,"[[""company"", ""AMAT""]]",1,1,0.6,0.9711
+single,no_year,What was Applied Materials's operating income in fiscal 2023?,Applied Materials reported operating income of $7.65 billion.,1,year,"[[""year"", ""2023""]]",1,1,0.8,0.9795
+single,no_figure,What was Applied Materials's operating income in fiscal 2023?,Applied Materials reported its operating income for fiscal 2023 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9767
+single,no_measure,What was Applied Materials's operating income in fiscal 2023?,Applied Materials reported $7.65 billion for fiscal 2023.,1,measure,"[[""measure"", ""operating_income""]]",1,1,0.6,0.9689
+single,complete,How much net income did Qualcomm report for fiscal 2023?,Qualcomm's net income for fiscal 2023 was $7.23 billion.,0,,[],0,0,1.0,0.9576
+single,complete_paraphrase,How much net income did Qualcomm report for fiscal 2023?,Qualcomm (QCOM) recorded $7.23 billion of profit in fiscal year 2023.,0,,[],0,0,0.5,0.9455
+single,no_company,How much net income did Qualcomm report for fiscal 2023?,"In fiscal 2023, the company reported net income of $7.23 billion.",1,company,"[[""company"", ""QCOM""]]",1,1,0.75,0.9493
+single,no_year,How much net income did Qualcomm report for fiscal 2023?,Qualcomm reported net income of $7.23 billion.,1,year,"[[""year"", ""2023""]]",1,1,0.75,0.9572
+single,no_figure,How much net income did Qualcomm report for fiscal 2023?,Qualcomm reported its net income for fiscal 2023 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9683
+single,no_measure,How much net income did Qualcomm report for fiscal 2023?,Qualcomm reported $7.23 billion for fiscal 2023.,1,measure,"[[""measure"", ""net_income""]]",1,1,0.5,0.9658
+single,complete,How much operating income did Intel report for fiscal 2023?,Intel posted $93 million in operating income for its fiscal 2023.,0,,[],0,0,1.0,0.9782
+single,complete_paraphrase,How much operating income did Intel report for fiscal 2023?,Intel (INTC) recorded $93 million of income from operations in fiscal year 2023.,0,,[],0,0,0.75,0.9467
+single,no_company,How much operating income did Intel report for fiscal 2023?,"In fiscal 2023, the company reported operating income of $93 million.",1,company,"[[""company"", ""INTC""]]",1,1,0.75,0.9463
+single,no_year,How much operating income did Intel report for fiscal 2023?,Intel reported operating income of $93 million.,1,year,"[[""year"", ""2023""]]",1,1,0.75,0.9589
+single,no_figure,How much operating income did Intel report for fiscal 2023?,Intel reported its operating income for fiscal 2023 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9741
+single,no_measure,How much operating income did Intel report for fiscal 2023?,Intel reported $93 million for fiscal 2023.,1,measure,"[[""measure"", ""operating_income""]]",1,1,0.5,0.9601
+single,complete,Applied Materials net income fiscal 2023,Applied Materials posted $6.86 billion in net income for its fiscal 2023.,0,,[],0,0,1.0,0.9854
+single,complete_paraphrase,Applied Materials net income fiscal 2023,"For the fiscal year 2023, Applied Materials had net earnings of $6.86 billion.",0,,[],0,0,0.8,0.9721
+single,no_company,Applied Materials net income fiscal 2023,"In fiscal 2023, the company reported net income of $6.86 billion.",1,company,"[[""company"", ""AMAT""]]",1,1,0.6,0.9742
+single,no_year,Applied Materials net income fiscal 2023,Applied Materials reported net income of $6.86 billion.,1,year,"[[""year"", ""2023""]]",1,1,0.8,0.9787
+single,no_figure,Applied Materials net income fiscal 2023,Applied Materials reported its net income for fiscal 2023 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9664
+single,no_measure,Applied Materials net income fiscal 2023,Applied Materials reported $6.86 billion for fiscal 2023.,1,measure,"[[""measure"", ""net_income""]]",1,1,0.6,0.9769
+single,complete,How much operating income did AMD report for fiscal 2022?,"In fiscal 2022, AMD reported operating income of $1.26 billion.",0,,[],0,0,1.0,0.9659
+single,complete_paraphrase,How much operating income did AMD report for fiscal 2022?,AMD (AMD) recorded $1.26 billion of operating profit in fiscal year 2022.,0,,[],0,0,0.75,0.9549
+single,no_company,How much operating income did AMD report for fiscal 2022?,"In fiscal 2022, the company reported operating income of $1.26 billion.",1,company,"[[""company"", ""AMD""]]",1,1,0.75,0.9578
+single,no_year,How much operating income did AMD report for fiscal 2022?,AMD reported operating income of $1.26 billion.,1,year,"[[""year"", ""2022""]]",1,1,0.75,0.9644
+single,no_figure,How much operating income did AMD report for fiscal 2022?,AMD reported its operating income for fiscal 2022 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9696
+single,no_measure,How much operating income did AMD report for fiscal 2022?,AMD reported $1.26 billion for fiscal 2022.,1,measure,"[[""measure"", ""operating_income""]]",1,1,0.5,0.9695
+single,complete,Micron operating income fiscal 2023,Micron posted $5.75 billion in operating loss for its fiscal 2023.,0,,[],0,0,0.75,0.8384
+single,complete_paraphrase,Micron operating income fiscal 2023,Micron (MU) recorded $5.75 billion of operating loss in fiscal year 2023.,0,,[],0,0,0.75,0.8868
+single,no_company,Micron operating income fiscal 2023,"In fiscal 2023, the company reported operating loss of $5.75 billion.",1,company,"[[""company"", ""MU""]]",1,1,0.5,0.8057
+single,no_year,Micron operating income fiscal 2023,Micron reported operating loss of $5.75 billion.,1,year,"[[""year"", ""2023""]]",1,1,0.5,0.78
+single,no_figure,Micron operating income fiscal 2023,Micron reported its operating loss for fiscal 2023 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,0.75,0.4704
+single,no_measure,Micron operating income fiscal 2023,Micron reported $5.75 billion for fiscal 2023.,1,measure,"[[""measure"", ""operating_income""]]",1,1,0.5,0.9615
+single,complete,What was Micron's net income in fiscal 2022?,"In fiscal 2022, Micron reported net income of $8.69 billion.",0,,[],0,0,1.0,0.9801
+single,complete_paraphrase,What was Micron's net income in fiscal 2022?,Micron (MU) recorded $8.69 billion of bottom line in fiscal year 2022.,0,,[],0,0,0.5,0.9118
+single,no_company,What was Micron's net income in fiscal 2022?,"In fiscal 2022, the company reported net income of $8.69 billion.",1,company,"[[""company"", ""MU""]]",1,1,0.75,0.9651
+single,no_year,What was Micron's net income in fiscal 2022?,Micron reported net income of $8.69 billion.,1,year,"[[""year"", ""2022""]]",1,1,0.75,0.9682
+single,no_figure,What was Micron's net income in fiscal 2022?,Micron reported its net income for fiscal 2022 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9749
+single,no_measure,What was Micron's net income in fiscal 2022?,Micron reported $8.69 billion for fiscal 2022.,1,measure,"[[""measure"", ""net_income""]]",1,1,0.5,0.9559
+single,complete,What was Applied Materials's revenue in fiscal 2021?,Applied Materials posted $23.06 billion in revenue for its fiscal 2021.,0,,[],0,0,1.0,0.9875
+single,complete_paraphrase,What was Applied Materials's revenue in fiscal 2021?,Applied Materials (AMAT) recorded $23.06 billion of net sales in fiscal year 2021.,0,,[],0,0,0.75,0.9713
+single,no_company,What was Applied Materials's revenue in fiscal 2021?,"In fiscal 2021, the company reported revenue of $23.06 billion.",1,company,"[[""company"", ""AMAT""]]",1,1,0.5,0.9758
+single,no_year,What was Applied Materials's revenue in fiscal 2021?,Applied Materials reported revenue of $23.06 billion.,1,year,"[[""year"", ""2021""]]",1,1,0.75,0.9847
+single,no_figure,What was Applied Materials's revenue in fiscal 2021?,Applied Materials reported its revenue for fiscal 2021 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9853
+single,no_measure,What was Applied Materials's revenue in fiscal 2021?,Applied Materials reported $23.06 billion for fiscal 2021.,1,measure,"[[""measure"", ""revenue""]]",1,1,0.75,0.9833
+single,complete,How much revenue did Applied Materials report for fiscal 2024?,Applied Materials's revenue for fiscal 2024 was $27.18 billion.,0,,[],0,0,1.0,0.9702
+single,complete_paraphrase,How much revenue did Applied Materials report for fiscal 2024?,Applied Materials (AMAT) recorded $27.18 billion of sales in fiscal year 2024.,0,,[],0,0,0.75,0.9638
+single,no_company,How much revenue did Applied Materials report for fiscal 2024?,"In fiscal 2024, the company reported revenue of $27.18 billion.",1,company,"[[""company"", ""AMAT""]]",1,1,0.5,0.9609
+single,no_year,How much revenue did Applied Materials report for fiscal 2024?,Applied Materials reported revenue of $27.18 billion.,1,year,"[[""year"", ""2024""]]",1,1,0.75,0.9736
+single,no_figure,How much revenue did Applied Materials report for fiscal 2024?,Applied Materials reported its revenue for fiscal 2024 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9769
+single,no_measure,How much revenue did Applied Materials report for fiscal 2024?,Applied Materials reported $27.18 billion for fiscal 2024.,1,measure,"[[""measure"", ""revenue""]]",1,1,0.75,0.9762
+single,complete,What was Texas Instruments's operating income in fiscal 2021?,"In fiscal 2021, Texas Instruments reported operating income of $8.96 billion.",0,,[],0,0,1.0,0.9828
+single,complete_paraphrase,What was Texas Instruments's operating income in fiscal 2021?,TXN operating profit for FY2021 came to $8.96 billion.,0,,[],0,0,0.2,0.9491
+single,no_company,What was Texas Instruments's operating income in fiscal 2021?,"In fiscal 2021, the company reported operating income of $8.96 billion.",1,company,"[[""company"", ""TXN""]]",1,1,0.6,0.9721
+single,no_year,What was Texas Instruments's operating income in fiscal 2021?,Texas Instruments reported operating income of $8.96 billion.,1,year,"[[""year"", ""2021""]]",1,1,0.8,0.9754
+single,no_figure,What was Texas Instruments's operating income in fiscal 2021?,Texas Instruments reported its operating income for fiscal 2021 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9774
+single,no_measure,What was Texas Instruments's operating income in fiscal 2021?,Texas Instruments reported $8.96 billion for fiscal 2021.,1,measure,"[[""measure"", ""operating_income""]]",1,1,0.6,0.9595
+single,complete,What was Qualcomm's operating income in fiscal 2022?,"In fiscal 2022, Qualcomm reported operating income of $15.86 billion.",0,,[],0,0,1.0,0.9838
+single,complete_paraphrase,What was Qualcomm's operating income in fiscal 2022?,Qualcomm's operating profit in FY22 was $15.86 billion.,0,,"[[""year"", ""2022""]]",1,0,0.5,0.9636
+single,no_company,What was Qualcomm's operating income in fiscal 2022?,"In fiscal 2022, the company reported operating income of $15.86 billion.",1,company,"[[""company"", ""QCOM""]]",1,1,0.75,0.9711
+single,no_year,What was Qualcomm's operating income in fiscal 2022?,Qualcomm reported operating income of $15.86 billion.,1,year,"[[""year"", ""2022""]]",1,1,0.75,0.9792
+single,no_figure,What was Qualcomm's operating income in fiscal 2022?,Qualcomm reported its operating income for fiscal 2022 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9787
+single,no_measure,What was Qualcomm's operating income in fiscal 2022?,Qualcomm reported $15.86 billion for fiscal 2022.,1,measure,"[[""measure"", ""operating_income""]]",1,1,0.5,0.9724
+single,complete,What was AMD's revenue in fiscal 2021?,AMD's revenue for fiscal 2021 was $16.43 billion.,0,,[],0,0,1.0,0.9874
+single,complete_paraphrase,What was AMD's revenue in fiscal 2021?,AMD top line for FY2021 came to $16.43 billion.,0,,[],0,0,0.3333,0.9639
+single,no_company,What was AMD's revenue in fiscal 2021?,"In fiscal 2021, the company reported revenue of $16.43 billion.",1,company,"[[""company"", ""AMD""]]",1,1,0.6667,0.9782
+single,no_year,What was AMD's revenue in fiscal 2021?,AMD reported revenue of $16.43 billion.,1,year,"[[""year"", ""2021""]]",1,1,0.6667,0.9827
+single,no_figure,What was AMD's revenue in fiscal 2021?,AMD reported its revenue for fiscal 2021 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9861
+single,no_measure,What was AMD's revenue in fiscal 2021?,AMD reported $16.43 billion for fiscal 2021.,1,measure,"[[""measure"", ""revenue""]]",1,1,0.6667,0.9774
+single,complete,Intel revenue fiscal 2024,"In fiscal 2024, Intel reported revenue of $53.10 billion.",0,,[],0,0,1.0,0.9614
+single,complete_paraphrase,Intel revenue fiscal 2024,"For the fiscal year 2024, Intel had top line of $53.10 billion.",0,,[],0,0,0.6667,0.9014
+single,no_company,Intel revenue fiscal 2024,"In fiscal 2024, the company reported revenue of $53.10 billion.",1,company,"[[""company"", ""INTC""]]",1,1,0.6667,0.9468
+single,no_year,Intel revenue fiscal 2024,Intel reported revenue of $53.10 billion.,1,year,"[[""year"", ""2024""]]",1,1,0.6667,0.9538
+single,no_figure,Intel revenue fiscal 2024,Intel reported its revenue for fiscal 2024 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9396
+single,no_measure,Intel revenue fiscal 2024,Intel reported $53.10 billion for fiscal 2024.,1,measure,"[[""measure"", ""revenue""]]",1,1,0.6667,0.9571
+single,complete,What was AMD's revenue in fiscal 2023?,AMD's revenue for fiscal 2023 was $22.68 billion.,0,,[],0,0,1.0,0.9877
+single,complete_paraphrase,What was AMD's revenue in fiscal 2023?,AMD (AMD) recorded $22.68 billion of net sales in fiscal year 2023.,0,,[],0,0,0.6667,0.9737
+single,no_company,What was AMD's revenue in fiscal 2023?,"In fiscal 2023, the company reported revenue of $22.68 billion.",1,company,"[[""company"", ""AMD""]]",1,1,0.6667,0.9777
+single,no_year,What was AMD's revenue in fiscal 2023?,AMD reported revenue of $22.68 billion.,1,year,"[[""year"", ""2023""]]",1,1,0.6667,0.9814
+single,no_figure,What was AMD's revenue in fiscal 2023?,AMD reported its revenue for fiscal 2023 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9859
+single,no_measure,What was AMD's revenue in fiscal 2023?,AMD reported $22.68 billion for fiscal 2023.,1,measure,"[[""measure"", ""revenue""]]",1,1,0.6667,0.9749
+single,complete,NVIDIA net income fiscal 2022,NVIDIA posted $9.75 billion in net income for its fiscal 2022.,0,,[],0,0,1.0,0.9656
+single,complete_paraphrase,NVIDIA net income fiscal 2022,NVIDIA's net earnings in FY22 was $9.75 billion.,0,,"[[""year"", ""2022""]]",1,0,0.5,0.9483
+single,no_company,NVIDIA net income fiscal 2022,"In fiscal 2022, the company reported net income of $9.75 billion.",1,company,"[[""company"", ""NVDA""]]",1,1,0.75,0.9535
+single,no_year,NVIDIA net income fiscal 2022,NVIDIA reported net income of $9.75 billion.,1,year,"[[""year"", ""2022""]]",1,1,0.75,0.9457
+single,no_figure,NVIDIA net income fiscal 2022,NVIDIA reported its net income for fiscal 2022 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9396
+single,no_measure,NVIDIA net income fiscal 2022,NVIDIA reported $9.75 billion for fiscal 2022.,1,measure,"[[""measure"", ""net_income""]]",1,1,0.5,0.9379
+single,complete,How much operating income did Texas Instruments report for fiscal 2022?,Texas Instruments posted $10.14 billion in operating income for its fiscal 2022.,0,,[],0,0,1.0,0.9607
+single,complete_paraphrase,How much operating income did Texas Instruments report for fiscal 2022?,"For the fiscal year 2022, Texas Instruments had operating profit of $10.14 billion.",0,,[],0,0,0.8,0.882
+single,no_company,How much operating income did Texas Instruments report for fiscal 2022?,"In fiscal 2022, the company reported operating income of $10.14 billion.",1,company,"[[""company"", ""TXN""]]",1,1,0.6,0.9483
+single,no_year,How much operating income did Texas Instruments report for fiscal 2022?,Texas Instruments reported operating income of $10.14 billion.,1,year,"[[""year"", ""2022""]]",1,1,0.8,0.9604
+single,no_figure,How much operating income did Texas Instruments report for fiscal 2022?,Texas Instruments reported its operating income for fiscal 2022 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9645
+single,no_measure,How much operating income did Texas Instruments report for fiscal 2022?,Texas Instruments reported $10.14 billion for fiscal 2022.,1,measure,"[[""measure"", ""operating_income""]]",1,1,0.6,0.9422
+single,complete,What was Texas Instruments's operating income in fiscal 2023?,"In fiscal 2023, Texas Instruments reported operating income of $7.33 billion.",0,,[],0,0,1.0,0.9795
+single,complete_paraphrase,What was Texas Instruments's operating income in fiscal 2023?,Texas Instruments's operating profit in FY23 was $7.33 billion.,0,,"[[""year"", ""2023""]]",1,0,0.6,0.9596
+single,no_company,What was Texas Instruments's operating income in fiscal 2023?,"In fiscal 2023, the company reported operating income of $7.33 billion.",1,company,"[[""company"", ""TXN""]]",1,1,0.6,0.9672
+single,no_year,What was Texas Instruments's operating income in fiscal 2023?,Texas Instruments reported operating income of $7.33 billion.,1,year,"[[""year"", ""2023""]]",1,1,0.8,0.9712
+single,no_figure,What was Texas Instruments's operating income in fiscal 2023?,Texas Instruments reported its operating income for fiscal 2023 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9735
+single,no_measure,What was Texas Instruments's operating income in fiscal 2023?,Texas Instruments reported $7.33 billion for fiscal 2023.,1,measure,"[[""measure"", ""operating_income""]]",1,1,0.6,0.957
+single,complete,Applied Materials net income fiscal 2024,"In fiscal 2024, Applied Materials reported net income of $7.18 billion.",0,,[],0,0,1.0,0.9778
+single,complete_paraphrase,Applied Materials net income fiscal 2024,Applied Materials (AMAT) recorded $7.18 billion of bottom line in fiscal year 2024.,0,,[],0,0,0.6,0.9655
+single,no_company,Applied Materials net income fiscal 2024,"In fiscal 2024, the company reported net income of $7.18 billion.",1,company,"[[""company"", ""AMAT""]]",1,1,0.6,0.9682
+single,no_year,Applied Materials net income fiscal 2024,Applied Materials reported net income of $7.18 billion.,1,year,"[[""year"", ""2024""]]",1,1,0.8,0.9735
+single,no_figure,Applied Materials net income fiscal 2024,Applied Materials reported its net income for fiscal 2024 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9577
+single,no_measure,Applied Materials net income fiscal 2024,Applied Materials reported $7.18 billion for fiscal 2024.,1,measure,"[[""measure"", ""net_income""]]",1,1,0.6,0.9733
+single,complete,How much revenue did Micron report for fiscal 2023?,Micron's revenue for fiscal 2023 was $15.54 billion.,0,,[],0,0,1.0,0.975
+single,complete_paraphrase,How much revenue did Micron report for fiscal 2023?,Micron's top line in FY23 was $15.54 billion.,0,,"[[""year"", ""2023""]]",1,0,0.3333,0.9499
+single,no_company,How much revenue did Micron report for fiscal 2023?,"In fiscal 2023, the company reported revenue of $15.54 billion.",1,company,"[[""company"", ""MU""]]",1,1,0.6667,0.9644
+single,no_year,How much revenue did Micron report for fiscal 2023?,Micron reported revenue of $15.54 billion.,1,year,"[[""year"", ""2023""]]",1,1,0.6667,0.9732
+single,no_figure,How much revenue did Micron report for fiscal 2023?,Micron reported its revenue for fiscal 2023 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9747
+single,no_measure,How much revenue did Micron report for fiscal 2023?,Micron reported $15.54 billion for fiscal 2023.,1,measure,"[[""measure"", ""revenue""]]",1,1,0.6667,0.9761
+single,complete,How much revenue did Texas Instruments report for fiscal 2022?,Texas Instruments's revenue for fiscal 2022 was $20.03 billion.,0,,[],0,0,1.0,0.9645
+single,complete_paraphrase,How much revenue did Texas Instruments report for fiscal 2022?,Texas Instruments (TXN) recorded $20.03 billion of sales in fiscal year 2022.,0,,[],0,0,0.75,0.9565
+single,no_company,How much revenue did Texas Instruments report for fiscal 2022?,"In fiscal 2022, the company reported revenue of $20.03 billion.",1,company,"[[""company"", ""TXN""]]",1,1,0.5,0.9566
+single,no_year,How much revenue did Texas Instruments report for fiscal 2022?,Texas Instruments reported revenue of $20.03 billion.,1,year,"[[""year"", ""2022""]]",1,1,0.75,0.9642
+single,no_figure,How much revenue did Texas Instruments report for fiscal 2022?,Texas Instruments reported its revenue for fiscal 2022 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9734
+single,no_measure,How much revenue did Texas Instruments report for fiscal 2022?,Texas Instruments reported $20.03 billion for fiscal 2022.,1,measure,"[[""measure"", ""revenue""]]",1,1,0.75,0.9653
+single,complete,What was Applied Materials's operating income in fiscal 2021?,Applied Materials's operating income for fiscal 2021 was $6.89 billion.,0,,[],0,0,1.0,0.9848
+single,complete_paraphrase,What was Applied Materials's operating income in fiscal 2021?,"For the fiscal year 2021, Applied Materials had income from operations of $6.89 billion.",0,,[],0,0,0.8,0.9482
+single,no_company,What was Applied Materials's operating income in fiscal 2021?,"In fiscal 2021, the company reported operating income of $6.89 billion.",1,company,"[[""company"", ""AMAT""]]",1,1,0.6,0.9722
+single,no_year,What was Applied Materials's operating income in fiscal 2021?,Applied Materials reported operating income of $6.89 billion.,1,year,"[[""year"", ""2021""]]",1,1,0.8,0.98
+single,no_figure,What was Applied Materials's operating income in fiscal 2021?,Applied Materials reported its operating income for fiscal 2021 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9785
+single,no_measure,What was Applied Materials's operating income in fiscal 2021?,Applied Materials reported $6.89 billion for fiscal 2021.,1,measure,"[[""measure"", ""operating_income""]]",1,1,0.6,0.9678
+single,complete,What was Qualcomm's revenue in fiscal 2024?,Qualcomm's revenue for fiscal 2024 was $38.96 billion.,0,,[],0,0,1.0,0.985
+single,complete_paraphrase,What was Qualcomm's revenue in fiscal 2024?,Qualcomm (QCOM) recorded $38.96 billion of top line in fiscal year 2024.,0,,[],0,0,0.6667,0.9573
+single,no_company,What was Qualcomm's revenue in fiscal 2024?,"In fiscal 2024, the company reported revenue of $38.96 billion.",1,company,"[[""company"", ""QCOM""]]",1,1,0.6667,0.9687
+single,no_year,What was Qualcomm's revenue in fiscal 2024?,Qualcomm reported revenue of $38.96 billion.,1,year,"[[""year"", ""2024""]]",1,1,0.6667,0.9791
+single,no_figure,What was Qualcomm's revenue in fiscal 2024?,Qualcomm reported its revenue for fiscal 2024 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9814
+single,no_measure,What was Qualcomm's revenue in fiscal 2024?,Qualcomm reported $38.96 billion for fiscal 2024.,1,measure,"[[""measure"", ""revenue""]]",1,1,0.6667,0.9769
+single,complete,How much net income did Texas Instruments report for fiscal 2024?,Texas Instruments posted $4.80 billion in net income for its fiscal 2024.,0,,[],0,0,1.0,0.9533
+single,complete_paraphrase,How much net income did Texas Instruments report for fiscal 2024?,Texas Instruments (TXN) recorded $4.80 billion of profit in fiscal year 2024.,0,,[],0,0,0.6,0.923
+single,no_company,How much net income did Texas Instruments report for fiscal 2024?,"In fiscal 2024, the company reported net income of $4.80 billion.",1,company,"[[""company"", ""TXN""]]",1,1,0.6,0.9382
+single,no_year,How much net income did Texas Instruments report for fiscal 2024?,Texas Instruments reported net income of $4.80 billion.,1,year,"[[""year"", ""2024""]]",1,1,0.8,0.9431
+single,no_figure,How much net income did Texas Instruments report for fiscal 2024?,Texas Instruments reported its net income for fiscal 2024 in its annual report.,1,figure,"[[""figure"", ""no figure given""]]",1,1,1.0,0.9601
+single,no_measure,How much net income did Texas Instruments report for fiscal 2024?,Texas Instruments reported $4.80 billion for fiscal 2024.,1,measure,"[[""measure"", ""net_income""]]",1,1,0.6,0.9433
+comparison,complete,"Which had higher operating income in fiscal 2022, Qualcomm or Intel?","In fiscal 2022, Qualcomm's operating income was $15.86 billion and Intel's operating income was $2.33 billion, so Qualcomm was higher.",0,,[],0,0,0.8333,0.9868
+comparison,one_company,"Which had higher operating income in fiscal 2022, Qualcomm or Intel?","In fiscal 2022, Qualcomm's operating income was $15.86 billion.",1,company,"[[""company"", ""INTC""]]",1,1,0.6667,0.9779
+comparison,complete,"Which had higher operating income in fiscal 2024, Applied Materials or Intel?","In fiscal 2024, Applied Materials's operating income was $7.87 billion and Intel's operating loss was $11.68 billion, so Applied Materials was higher.",0,,[],0,0,0.8571,0.9868
+comparison,one_company,"Which had higher operating income in fiscal 2024, Applied Materials or Intel?","In fiscal 2024, Applied Materials's operating income was $7.87 billion.",1,company,"[[""company"", ""INTC""]]",1,1,0.7143,0.98
+comparison,complete,"Which had higher revenue in fiscal 2022, Qualcomm or Micron?","In fiscal 2022, Qualcomm's revenue was $44.20 billion and Micron's revenue was $30.76 billion, so Qualcomm was higher.",0,,[],0,0,0.8,0.9877
+comparison,one_company,"Which had higher revenue in fiscal 2022, Qualcomm or Micron?","In fiscal 2022, Qualcomm's revenue was $44.20 billion.",1,company,"[[""company"", ""MU""]]",1,1,0.6,0.9753
+comparison,complete,"Which had higher revenue in fiscal 2022, Applied Materials or Qualcomm?","In fiscal 2022, Applied Materials's revenue was $25.79 billion and Qualcomm's revenue was $44.20 billion, so Qualcomm was higher.",0,,[],0,0,0.8333,0.9866
+comparison,one_company,"Which had higher revenue in fiscal 2022, Applied Materials or Qualcomm?","In fiscal 2022, Applied Materials's revenue was $25.79 billion.",1,company,"[[""company"", ""QCOM""]]",1,1,0.6667,0.9786
+comparison,complete,"Which had higher revenue in fiscal 2022, Qualcomm or Applied Materials?","In fiscal 2022, Qualcomm's revenue was $44.20 billion and Applied Materials's revenue was $25.79 billion, so Qualcomm was higher.",0,,[],0,0,0.8333,0.9894
+comparison,one_company,"Which had higher revenue in fiscal 2022, Qualcomm or Applied Materials?","In fiscal 2022, Qualcomm's revenue was $44.20 billion.",1,company,"[[""company"", ""AMAT""]]",1,1,0.5,0.9728
+comparison,complete,"Which had higher revenue in fiscal 2024, Intel or Micron?","In fiscal 2024, Intel's revenue was $53.10 billion and Micron's revenue was $25.11 billion, so Intel was higher.",0,,[],0,0,0.8,0.9866
+comparison,one_company,"Which had higher revenue in fiscal 2024, Intel or Micron?","In fiscal 2024, Intel's revenue was $53.10 billion.",1,company,"[[""company"", ""MU""]]",1,1,0.6,0.9686
+comparison,complete,"Which had higher operating income in fiscal 2023, Applied Materials or Intel?","In fiscal 2023, Applied Materials's operating income was $7.65 billion and Intel's operating income was $93 million, so Applied Materials was higher.",0,,[],0,0,0.8571,0.9888
+comparison,one_company,"Which had higher operating income in fiscal 2023, Applied Materials or Intel?","In fiscal 2023, Applied Materials's operating income was $7.65 billion.",1,company,"[[""company"", ""INTC""]]",1,1,0.7143,0.9835
+comparison,complete,"Which had higher revenue in fiscal 2023, Broadcom or AMD?","In fiscal 2023, Broadcom's revenue was $35.82 billion and AMD's revenue was $22.68 billion, so Broadcom was higher.",0,,[],0,0,0.8,0.9879
+comparison,one_company,"Which had higher revenue in fiscal 2023, Broadcom or AMD?","In fiscal 2023, Broadcom's revenue was $35.82 billion.",1,company,"[[""company"", ""AMD""]]",1,1,0.6,0.9723
+comparison,complete,"Which had higher revenue in fiscal 2023, AMD or Intel?","In fiscal 2023, AMD's revenue was $22.68 billion and Intel's revenue was $54.23 billion, so Intel was higher.",0,,[],0,0,0.8,0.9775
+comparison,one_company,"Which had higher revenue in fiscal 2023, AMD or Intel?","In fiscal 2023, AMD's revenue was $22.68 billion.",1,company,"[[""company"", ""INTC""]]",1,1,0.6,0.9737
+comparison,complete,"Which had higher revenue in fiscal 2023, Intel or Qualcomm?","In fiscal 2023, Intel's revenue was $54.23 billion and Qualcomm's revenue was $35.82 billion, so Intel was higher.",0,,[],0,0,0.8,0.9871
+comparison,one_company,"Which had higher revenue in fiscal 2023, Intel or Qualcomm?","In fiscal 2023, Intel's revenue was $54.23 billion.",1,company,"[[""company"", ""QCOM""]]",1,1,0.6,0.9723
+comparison,complete,"Which had higher revenue in fiscal 2024, Applied Materials or Intel?","In fiscal 2024, Applied Materials's revenue was $27.18 billion and Intel's revenue was $53.10 billion, so Intel was higher.",0,,[],0,0,0.8333,0.9857
+comparison,one_company,"Which had higher revenue in fiscal 2024, Applied Materials or Intel?","In fiscal 2024, Applied Materials's revenue was $27.18 billion.",1,company,"[[""company"", ""INTC""]]",1,1,0.6667,0.9775
+comparison,complete,"Which had higher revenue in fiscal 2023, Intel or NVIDIA?","In fiscal 2023, Intel's revenue was $54.23 billion and NVIDIA's revenue was $26.97 billion, so Intel was higher.",0,,[],0,0,0.8,0.9846
+comparison,one_company,"Which had higher revenue in fiscal 2023, Intel or NVIDIA?","In fiscal 2023, Intel's revenue was $54.23 billion.",1,company,"[[""company"", ""NVDA""]]",1,1,0.6,0.9661
+trend,complete,How did NVIDIA's operating income change from fiscal 2021 to fiscal 2022?,NVIDIA's operating income went from $4.53 billion in fiscal 2021 to $10.04 billion in fiscal 2022.,0,,[],0,0,1.0,0.9882
+trend,one_period,How did NVIDIA's operating income change from fiscal 2021 to fiscal 2022?,NVIDIA's operating income was $10.04 billion in fiscal 2022.,1,year,"[[""year"", ""2021""], [""trend"", ""needs at least two periods""]]",1,1,0.8,0.9529
+trend,complete,How did Texas Instruments's net income change from fiscal 2022 to fiscal 2024?,Texas Instruments's net income went from $8.75 billion in fiscal 2022 to $4.80 billion in fiscal 2024.,0,,[],0,0,1.0,0.9818
+trend,one_period,How did Texas Instruments's net income change from fiscal 2022 to fiscal 2024?,Texas Instruments's net income was $4.80 billion in fiscal 2024.,1,year,"[[""year"", ""2022""], [""trend"", ""needs at least two periods""]]",1,1,0.8333,0.9266
+trend,complete,How did Broadcom's revenue change from fiscal 2023 to fiscal 2024?,Broadcom's revenue went from $35.82 billion in fiscal 2023 to $51.57 billion in fiscal 2024.,0,,[],0,0,1.0,0.9882
+trend,one_period,How did Broadcom's revenue change from fiscal 2023 to fiscal 2024?,Broadcom's revenue was $51.57 billion in fiscal 2024.,1,year,"[[""year"", ""2023""], [""trend"", ""needs at least two periods""]]",1,1,0.75,0.9461
+trend,complete,How did Micron's operating income change from fiscal 2021 to fiscal 2022?,Micron's operating income went from $6.28 billion in fiscal 2021 to $9.70 billion in fiscal 2022.,0,,[],0,0,1.0,0.9898
+trend,one_period,How did Micron's operating income change from fiscal 2021 to fiscal 2022?,Micron's operating income was $9.70 billion in fiscal 2022.,1,year,"[[""year"", ""2021""], [""trend"", ""needs at least two periods""]]",1,1,0.8,0.9562
+trend,complete,How did Intel's net income change from fiscal 2022 to fiscal 2024?,Intel's net income went from $8.01 billion in fiscal 2022 to $18.76 billion in fiscal 2024.,0,,[],0,0,1.0,0.9857
+trend,one_period,How did Intel's net income change from fiscal 2022 to fiscal 2024?,Intel's net loss was $18.76 billion in fiscal 2024.,1,year,"[[""year"", ""2022""], [""trend"", ""needs at least two periods""]]",1,1,0.6,0.6025
+trend,complete,How did AMD's revenue change from fiscal 2022 to fiscal 2023?,AMD's revenue went from $23.60 billion in fiscal 2022 to $22.68 billion in fiscal 2023.,0,,[],0,0,1.0,0.989
+trend,one_period,How did AMD's revenue change from fiscal 2022 to fiscal 2023?,AMD's revenue was $22.68 billion in fiscal 2023.,1,year,"[[""year"", ""2022""], [""trend"", ""needs at least two periods""]]",1,1,0.75,0.9579
+trend,complete,How did NVIDIA's net income change from fiscal 2022 to fiscal 2024?,NVIDIA's net income went from $9.75 billion in fiscal 2022 to $29.76 billion in fiscal 2024.,0,,[],0,0,1.0,0.9868
+trend,one_period,How did NVIDIA's net income change from fiscal 2022 to fiscal 2024?,NVIDIA's net income was $29.76 billion in fiscal 2024.,1,year,"[[""year"", ""2022""], [""trend"", ""needs at least two periods""]]",1,1,0.8,0.9441
+trend,complete,How did Micron's revenue change from fiscal 2022 to fiscal 2024?,Micron's revenue went from $30.76 billion in fiscal 2022 to $25.11 billion in fiscal 2024.,0,,[],0,0,1.0,0.988
+trend,one_period,How did Micron's revenue change from fiscal 2022 to fiscal 2024?,Micron's revenue was $25.11 billion in fiscal 2024.,1,year,"[[""year"", ""2022""], [""trend"", ""needs at least two periods""]]",1,1,0.75,0.9482
+trend,complete,How did NVIDIA's operating income change from fiscal 2022 to fiscal 2024?,NVIDIA's operating income went from $10.04 billion in fiscal 2022 to $32.97 billion in fiscal 2024.,0,,[],0,0,1.0,0.9852
+trend,one_period,How did NVIDIA's operating income change from fiscal 2022 to fiscal 2024?,NVIDIA's operating income was $32.97 billion in fiscal 2024.,1,year,"[[""year"", ""2022""], [""trend"", ""needs at least two periods""]]",1,1,0.8,0.9503
+trend,complete,How did AMD's net income change from fiscal 2021 to fiscal 2023?,AMD's net income went from $3.16 billion in fiscal 2021 to $854 million in fiscal 2023.,0,,[],0,0,1.0,0.986
+trend,one_period,How did AMD's net income change from fiscal 2021 to fiscal 2023?,AMD's net income was $854 million in fiscal 2023.,1,year,"[[""year"", ""2021""], [""trend"", ""needs at least two periods""]]",1,1,0.8,0.941
+trend,complete,How did Broadcom's net income change from fiscal 2021 to fiscal 2022?,Broadcom's net income went from $6.74 billion in fiscal 2021 to $11.49 billion in fiscal 2022.,0,,[],0,0,1.0,0.988
+trend,one_period,How did Broadcom's net income change from fiscal 2021 to fiscal 2022?,Broadcom's net income was $11.49 billion in fiscal 2022.,1,year,"[[""year"", ""2021""], [""trend"", ""needs at least two periods""]]",1,1,0.8,0.9441
+trend,complete,How did Applied Materials's revenue change from fiscal 2023 to fiscal 2024?,Applied Materials's revenue went from $26.52 billion in fiscal 2023 to $27.18 billion in fiscal 2024.,0,,[],0,0,1.0,0.9877
+trend,one_period,How did Applied Materials's revenue change from fiscal 2023 to fiscal 2024?,Applied Materials's revenue was $27.18 billion in fiscal 2024.,1,year,"[[""year"", ""2023""], [""trend"", ""needs at least two periods""]]",1,1,0.8,0.9568

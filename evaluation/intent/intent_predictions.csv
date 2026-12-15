@@ -1,0 +1,121 @@
+﻿query,intent,reviewed,majority,rules,tfidf_lr,frozen_lr,zero_shot_nli,minilm_ft_seed13,minilm_ft_seed42,minilm_ft_seed7
+What was Nvidia's total revenue in the third quarter of fiscal 2024?,fact_lookup,1,comparison,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+How much net income did Qualcomm report for fiscal year 2023?,fact_lookup,1,comparison,explanation,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+Intel EPS Q2 2022,fact_lookup,1,comparison,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+Tell me Broadcom's operating income for its fiscal 2022.,fact_lookup,1,comparison,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+What did Micron spend on R&D in fiscal 2021?,fact_lookup,1,comparison,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+Applied Materials gross margin in the most recent quarter,fact_lookup,1,comparison,comparison,comparison,trend,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+How much cash did AMD have at the end of 2023?,fact_lookup,1,comparison,explanation,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+TI's capital expenditures for 2022?,fact_lookup,1,comparison,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+What were Texas Instruments' revenues in Q4 2021?,fact_lookup,1,comparison,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+Give me NVDA's diluted earnings per share for Q1 FY2023.,fact_lookup,1,comparison,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+What was Qualcomm's long-term debt at the end of fiscal 2024?,fact_lookup,1,comparison,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+How large were Broadcom's total assets in fiscal 2023?,fact_lookup,1,comparison,explanation,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+Micron operating cash flow fiscal Q3 2024,fact_lookup,1,comparison,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+what was amd's gross margin in q3 2022,fact_lookup,1,comparison,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+How much revenue did Intel's Data Center and AI group generate in 2023?,fact_lookup,1,comparison,explanation,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+Net loss reported by Intel for the second quarter of 2022?,fact_lookup,1,comparison,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+AMAT revenue for the quarter ended January 2023,fact_lookup,1,comparison,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+What free cash flow did Broadcom generate in fiscal 2024?,fact_lookup,1,comparison,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+How much did Nvidia pay out in dividends in fiscal 2022?,fact_lookup,1,comparison,explanation,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+Operating expenses of Micron in the first quarter of fiscal 2023,fact_lookup,1,comparison,explanation,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup,fact_lookup
+How has Nvidia's revenue developed from fiscal 2021 to fiscal 2024?,trend,1,comparison,explanation,trend,trend,trend,trend,trend,trend
+Show Intel's gross margin over the past four years.,trend,1,comparison,fact_lookup,trend,trend,trend,trend,trend,trend
+Micron quarterly net income across fiscal 2023,trend,1,comparison,fact_lookup,fact_lookup,fact_lookup,trend,trend,trend,trend
+Track AMD's R&D spending between 2021 and 2024.,trend,1,comparison,trend,trend,trend,trend,trend,trend,trend
+Has Qualcomm's revenue been growing or shrinking since 2022?,trend,1,comparison,trend,trend,trend,trend,trend,trend,trend
+Texas Instruments capex trend 2021-2024,trend,1,comparison,trend,trend,trend,trend,trend,trend,trend
+How did Broadcom's operating income evolve year over year?,trend,1,comparison,explanation,trend,trend,fact_lookup,trend,trend,trend
+Applied Materials revenue by quarter in fiscal 2022,trend,1,comparison,fact_lookup,trend,fact_lookup,fact_lookup,trend,trend,trend
+Plot Intel's operating cash flow for each year from 2021 to 2024,trend,1,comparison,trend,trend,trend,trend,trend,trend,trend
+What is the trajectory of AMD's gross margin since 2021?,trend,1,comparison,trend,trend,trend,trend,trend,trend,trend
+Nvidia data center revenue quarter by quarter during fiscal 2024,trend,1,comparison,trend,trend,trend,trend,trend,trend,trend
+How did Micron's inventory levels change over fiscal 2022 and 2023?,trend,1,comparison,explanation,trend,trend,trend,trend,trend,trend
+Qualcomm EPS history 2021 through 2024,trend,1,comparison,trend,trend,trend,trend,trend,trend,trend
+Year-over-year change in TI's revenue for every year in the dataset,trend,1,comparison,fact_lookup,trend,trend,trend,trend,trend,trend
+Show me how Broadcom's long-term debt moved after 2022.,trend,1,comparison,fact_lookup,trend,trend,trend,trend,trend,trend
+Intel net income over time,trend,1,comparison,trend,trend,trend,trend,trend,trend,trend
+Did Applied Materials' R&D expense rise each year from 2021 to 2024?,trend,1,comparison,trend,trend,trend,trend,trend,trend,trend
+AMD revenue in each quarter of 2023,trend,1,comparison,fact_lookup,fact_lookup,trend,trend,trend,trend,trend
+How has Nvidia's operating income changed over the last three fiscal years?,trend,1,comparison,explanation,trend,trend,trend,trend,trend,trend
+Evolution of Micron's capital expenditures from FY21 to FY24,trend,1,comparison,fact_lookup,trend,trend,trend,trend,trend,trend
+Compare Nvidia and AMD data center revenue in 2023.,comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+"Which had higher gross margin in fiscal 2024, Broadcom or Qualcomm?",comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+Intel vs AMD R&D spending 2022,comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+How does Micron's net income compare with Texas Instruments' in 2023?,comparison,1,comparison,comparison,comparison,comparison,trend,comparison,comparison,comparison
+Rank the eight companies by revenue in fiscal 2024.,comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+Was Applied Materials more profitable than Intel in 2022?,comparison,1,comparison,comparison,comparison,comparison,trend,comparison,comparison,comparison
+NVDA versus INTC operating income Q4 2023,comparison,1,comparison,comparison,fact_lookup,comparison,comparison,comparison,comparison,comparison
+Which company spent the most on capex in 2022?,comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+Compare the revenue growth of Qualcomm and Broadcom between 2021 and 2023.,comparison,1,comparison,comparison,comparison,trend,trend,comparison,comparison,comparison
+"Who had a larger cash balance at the end of 2023, AMD or Nvidia?",comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+TI or Micron: which reported higher operating margins in fiscal 2022?,comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+Compare EPS of Broadcom and Qualcomm for their latest fiscal year.,comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+"Which of Intel, AMD and Nvidia grew revenue fastest in 2023?",comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+Difference between Micron and Applied Materials total assets in fiscal 2024,comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+How do Nvidia's and Broadcom's AI revenues compare?,comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+Compare Intel's and AMD's capital spending in 2023.,comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+Which semiconductor company in the dataset had the lowest net income in 2022?,comparison,1,comparison,comparison,comparison,comparison,fact_lookup,comparison,comparison,comparison
+Qualcomm vs Texas Instruments R&D intensity in 2024,comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+Contrast the gross margins of Micron and Nvidia in fiscal 2023.,comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+"Between Broadcom and AMD, who had more long-term debt in 2024?",comparison,1,comparison,comparison,comparison,comparison,comparison,comparison,comparison,comparison
+Which companies has Nvidia acquired?,relationship,1,comparison,relationship,relationship,relationship,comparison,relationship,relationship,relationship
+Who is the chief financial officer of Micron?,relationship,1,comparison,relationship,relationship,relationship,comparison,relationship,relationship,relationship
+Who replaced Bob Swan as Intel CEO?,relationship,1,comparison,relationship,relationship,relationship,comparison,relationship,relationship,relationship
+What did AMD pay for Xilinx?,relationship,1,comparison,comparison,relationship,relationship,comparison,relationship,relationship,relationship
+List Qualcomm's main customers.,relationship,1,comparison,relationship,relationship,relationship,comparison,relationship,relationship,relationship
+Which foundries does Nvidia depend on to manufacture its chips?,relationship,1,comparison,relationship,relationship,relationship,comparison,relationship,relationship,relationship
+Who are Texas Instruments' competitors according to its 10-K?,relationship,1,comparison,relationship,relationship,relationship,comparison,relationship,relationship,relationship
+What happened to Intel's deal to buy Tower Semiconductor?,relationship,1,comparison,comparison,relationship,relationship,comparison,relationship,relationship,relationship
+Which firms did Broadcom take over between 2021 and 2024?,relationship,1,comparison,explanation,trend,relationship,comparison,relationship,relationship,relationship
+Who runs Applied Materials?,relationship,1,comparison,relationship,relationship,relationship,comparison,relationship,relationship,relationship
+Does Apple appear as a customer of Qualcomm or Broadcom?,relationship,1,comparison,comparison,relationship,relationship,comparison,relationship,relationship,relationship
+Which companies does Intel collaborate with on its foundry business?,relationship,1,comparison,relationship,relationship,relationship,comparison,relationship,relationship,relationship
+Who leads Nvidia?,relationship,1,comparison,relationship,relationship,relationship,comparison,relationship,relationship,relationship
+Name the board members of Texas Instruments.,relationship,1,comparison,explanation,relationship,relationship,fact_lookup,relationship,relationship,relationship
+Which suppliers does Micron rely on?,relationship,1,comparison,relationship,relationship,relationship,comparison,relationship,relationship,relationship
+Did Nvidia complete the Arm acquisition?,relationship,1,comparison,comparison,relationship,relationship,comparison,relationship,relationship,relationship
+Who are AMD's main rivals in data center CPUs?,relationship,1,comparison,relationship,relationship,relationship,comparison,relationship,relationship,relationship
+Partnerships announced by Applied Materials,relationship,1,comparison,relationship,relationship,relationship,comparison,relationship,relationship,relationship
+Who did Micron appoint as CFO?,relationship,1,comparison,relationship,relationship,relationship,fact_lookup,relationship,relationship,relationship
+What companies did Qualcomm acquire in the automotive sector?,relationship,1,comparison,relationship,explanation,relationship,comparison,relationship,relationship,relationship
+"Find every mention of ""IDM 2.0"".",exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+Which documents talk about the CHIPS Act?,exact_term,1,comparison,explanation,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+Passages mentioning Blackwell,exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+"Where is ""HBM3E"" discussed?",exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+"Show text containing ""Snapdragon X Elite""",exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+Search for Gaudi 3,exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+"Which filings mention ""VMware Cloud Foundation""?",exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+"""Intel 18A"" mentions",exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+Find references to CoWoS packaging,exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+"Look up ""MI300X""",exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+"Does any document mention ""Grace Hopper""?",exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+"Mentions of the term ""Section 232""",exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+"Find ""advanced packaging"" in Applied Materials releases",exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+"Where does Texas Instruments use the phrase ""300-millimeter""?",exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+"""non-GAAP gross margin"" definition text",exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+Search H100 export license,exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+"Find occurrences of ""Sapphire Rapids""",exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+"Text with ""Zen 4""",exact_term,1,comparison,exact_term,exact_term,exact_term,explanation,exact_term,exact_term,exact_term
+"Which press releases contain ""record revenue""?",exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+"Find the phrase ""Entity List""",exact_term,1,comparison,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term,exact_term
+Why did Intel's profitability collapse in 2022?,explanation,1,comparison,explanation,explanation,explanation,trend,explanation,explanation,explanation
+What is driving Nvidia's data center growth?,explanation,1,comparison,explanation,explanation,explanation,trend,explanation,explanation,explanation
+Explain the impact of US export controls on chip sales to China.,explanation,1,comparison,explanation,explanation,explanation,explanation,explanation,explanation,explanation
+What risks does Micron highlight about memory pricing?,explanation,1,comparison,explanation,explanation,explanation,trend,explanation,explanation,explanation
+How is AI changing Broadcom's business?,explanation,1,comparison,explanation,explanation,explanation,comparison,explanation,explanation,explanation
+What were the reasons behind AMD's weak client segment in 2023?,explanation,1,comparison,relationship,explanation,explanation,trend,explanation,explanation,explanation
+Describe Applied Materials' strategy for advanced semiconductor manufacturing.,explanation,1,comparison,explanation,explanation,relationship,explanation,explanation,explanation,explanation
+What does Qualcomm say about its dependence on smartphones?,explanation,1,comparison,explanation,explanation,explanation,comparison,explanation,explanation,explanation
+How do supply chain disruptions affect these companies?,explanation,1,comparison,explanation,explanation,explanation,comparison,explanation,explanation,explanation
+Why does Texas Instruments invest so heavily in new fabs?,explanation,1,comparison,explanation,explanation,explanation,comparison,explanation,explanation,explanation
+What caused the inventory correction in the PC market?,explanation,1,comparison,explanation,explanation,explanation,trend,explanation,explanation,explanation
+How does Intel plan to regain process leadership?,explanation,1,comparison,relationship,explanation,explanation,explanation,explanation,explanation,explanation
+What are the main cybersecurity risks disclosed?,explanation,1,comparison,explanation,explanation,explanation,explanation,explanation,explanation,explanation
+Summarise Nvidia's outlook commentary for the coming quarter.,explanation,1,comparison,explanation,fact_lookup,explanation,fact_lookup,trend,explanation,explanation
+In what ways does the VMware acquisition change Broadcom's revenue mix?,explanation,1,comparison,comparison,explanation,explanation,comparison,explanation,explanation,explanation
+What factors affect demand for semiconductor equipment?,explanation,1,comparison,explanation,explanation,explanation,explanation,explanation,explanation,explanation
+How exposed is Micron to customers in China?,explanation,1,comparison,relationship,explanation,relationship,explanation,explanation,explanation,explanation
+Explain why gross margins fell for memory makers in 2023.,explanation,1,comparison,explanation,explanation,explanation,trend,explanation,explanation,explanation
+What does management say about pricing pressure in analog chips?,explanation,1,comparison,explanation,explanation,explanation,explanation,explanation,explanation,explanation
+How are rising interest rates discussed in the filings?,explanation,1,comparison,explanation,explanation,explanation,exact_term,explanation,explanation,explanation

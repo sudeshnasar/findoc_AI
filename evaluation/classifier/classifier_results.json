@@ -1,0 +1,119 @@
+{
+  "_rules_headline_removed_predictions": {
+    "other": 156,
+    "annual_report": 32,
+    "earnings_release": 18,
+    "earnings_presentation": 16,
+    "cfo_commentary": 15
+  },
+  "majority": {
+    "accuracy": 0.5527,
+    "macro_f1": 0.1187
+  },
+  "rules_with_metadata": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "rules_upload_scenario": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "tfidf_lr_head_stratified5": {
+    "accuracy": 0.9789,
+    "macro_f1": 0.8803
+  },
+  "tfidf_lr_full_stratified5": {
+    "accuracy": 0.9662,
+    "macro_f1": 0.8778
+  },
+  "tfidf_lr_head_leave_company_out": {
+    "accuracy": 0.8397,
+    "macro_f1": 0.4525
+  },
+  "tfidf_lr_full_leave_company_out": {
+    "accuracy": 0.8397,
+    "macro_f1": 0.47
+  },
+  "rules_headline_removed": {
+    "accuracy": 0.4979,
+    "macro_f1": 0.5988
+  },
+  "tfidf_lr_headline_removed_stratified5": {
+    "accuracy": 0.9747,
+    "macro_f1": 0.8199
+  },
+  "hybrid": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "hybrid_headline_removed": {
+    "accuracy": 0.9789,
+    "macro_f1": 0.8228
+  },
+  "_timings_s": {
+    "tfidf_lr_head_stratified5": 2.03,
+    "tfidf_lr_full_stratified5": 23.6,
+    "tfidf_lr_head_leave_company_out": 2.83,
+    "tfidf_lr_full_leave_company_out": 34.99
+  },
+  "_n_documents": 237,
+  "_class_counts": {
+    "earnings_release": 131,
+    "other": 37,
+    "annual_report": 32,
+    "earnings_presentation": 16,
+    "cfo_commentary": 16,
+    "guidance_update": 5
+  },
+  "_per_class_tfidf_lr_head_leave_company_out": {
+    "annual_report": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 32.0
+    },
+    "earnings_release": {
+      "precision": 0.873,
+      "recall": 1.0,
+      "f1-score": 0.932,
+      "support": 131.0
+    },
+    "cfo_commentary": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 16.0
+    },
+    "earnings_presentation": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 16.0
+    },
+    "guidance_update": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 5.0
+    },
+    "other": {
+      "precision": 0.655,
+      "recall": 0.973,
+      "f1-score": 0.783,
+      "support": 37.0
+    },
+    "accuracy": 0.8396624472573839,
+    "macro avg": {
+      "precision": 0.421,
+      "recall": 0.495,
+      "f1-score": 0.452,
+      "support": 237.0
+    },
+    "weighted avg": {
+      "precision": 0.72,
+      "recall": 0.84,
+      "f1-score": 0.773,
+      "support": 237.0
+    }
+  }
+}

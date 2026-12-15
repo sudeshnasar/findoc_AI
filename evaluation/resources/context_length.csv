@@ -1,0 +1,3 @@
+﻿context_budget_tokens,n,accuracy,said_not_found,prompt_tokens_mean,latency_s_median,latency_s_p90,tokens_per_s
+512,25,0.56,0,596,9.61,14.34,3.64
+2048,25,0.68,2,2139,17.93,20.92,1.83

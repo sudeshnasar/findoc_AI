@@ -1,0 +1,11 @@
+﻿query_id,chunk_id,manual,auto
+E01,PR-INTC-2ce6335031ce:body:w300_o50:text:11,1,2
+E01,PR-INTC-65b78603b36d:body:w300_o50:text:0,1,2
+E01,10K-INTC-5f0e4b52f86f:1:w300_o50:text:1,2,2
+E01,PR-INTC-92e4f68ae150:body:w300_o50:text:3,1,2
+E01,PR-INTC-65b78603b36d:body:w300_o50:text:1,1,2
+E01,10K-INTC-cf91ff60eeab:1:w300_o50:text:22,2,2
+E01,PR-INTC-e039f1f0dbd9:body:w300_o50:text:5,2,0
+E01,10K-INTC-5f0e4b52f86f:1:w300_o50:text:5,2,2
+E01,PR-INTC-65b78603b36d:body:w300_o50:text:5,1,0
+E01,PR-INTC-e039f1f0dbd9:body:w300_o50:text:4,1,0

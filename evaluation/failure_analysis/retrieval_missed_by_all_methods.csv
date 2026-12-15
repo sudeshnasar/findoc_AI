@@ -1,0 +1,4 @@
+﻿query_id,query,query_type,reference_answer,verified_by
+S05,What does Applied Materials say about demand from China?,semantic,High share of revenue from China; export rules restrict some shipments,no supporting passage found - check by hand
+T03,Intel operating income trend from 2021 to 2024,temporal,INTC operating_income FY2021 = $19.456B; INTC operating_income FY2022 = $2.334B; INTC operating_income FY2023 = $93M; INTC operating_income FY2024 = $-11.678B,answer found in source document (auto)
+T05,Applied Materials annual revenue 2021 to 2024,temporal,AMAT revenue FY2021 = $23.063B; AMAT revenue FY2022 = $25.785B; AMAT revenue FY2023 = $26.517B; AMAT revenue FY2024 = $27.176B,answer found in source document (auto)

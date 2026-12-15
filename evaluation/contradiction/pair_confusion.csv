@@ -1,0 +1,8 @@
+﻿gold,contradiction,consistent,revision,period,entity,scope,terminology
+contradiction,6,0,0,0,0,0,0
+consistent,0,6,0,0,0,0,0
+revision,0,0,5,0,0,1,0
+period,0,0,0,6,0,0,0
+entity,0,0,0,0,6,0,0
+scope,0,0,0,0,0,6,0
+terminology,0,0,0,0,0,0,6

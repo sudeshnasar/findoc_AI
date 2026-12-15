@@ -1,0 +1,7 @@
+,annual_report,earnings_release,cfo_commentary,earnings_presentation,guidance_update,other
+annual_report,32,0,0,0,0,0
+earnings_release,0,131,0,0,0,0
+cfo_commentary,0,16,0,0,0,0
+earnings_presentation,0,0,0,0,0,16
+guidance_update,0,2,0,0,0,3
+other,0,1,0,0,0,36

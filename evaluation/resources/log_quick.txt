@@ -1,0 +1,209 @@
+
+===== models =====
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4639.22it/s]
+Loading weights:   0%|          | 0/190 [00:00<?, ?it/s]Loading weights:   6%|▌         | 11/190 [00:00<00:03, 49.21it/s]Loading weights: 100%|██████████| 190/190 [00:00<00:00, 786.04it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+  flan-t5-small (77M) E01 ok=0 1404tok 1.3s
+  flan-t5-small (77M) E03 ok=0 1418tok 1.3s
+  flan-t5-small (77M) E05 ok=0 1349tok 1.1s
+  flan-t5-small (77M) E07 ok=0 1286tok 1.1s
+  flan-t5-small (77M) E09 ok=0 1389tok 1.2s
+  flan-t5-small (77M) N01 ok=1 1619tok 1.4s
+  flan-t5-small (77M) N03 ok=0 1890tok 2.0s
+  flan-t5-small (77M) N05 ok=0 1453tok 1.8s
+  flan-t5-small (77M) N07 ok=0 1539tok 1.5s
+  flan-t5-small (77M) N09 ok=0 1614tok 1.6s
+  flan-t5-small (77M) T01 ok=0 1658tok 1.7s
+  flan-t5-small (77M) T03 ok=0 1420tok 1.4s
+  flan-t5-small (77M) T05 ok=0 1628tok 1.4s
+  flan-t5-small (77M) T07 ok=0 1562tok 1.3s
+  flan-t5-small (77M) R01 ok=1 1421tok 1.1s
+  flan-t5-small (77M) R03 ok=0 1398tok 1.4s
+  flan-t5-small (77M) R05 ok=0 1544tok 3.6s
+  flan-t5-small (77M) R07 ok=0 1322tok 1.0s
+  flan-t5-small (77M) R09 ok=1 1569tok 1.4s
+  flan-t5-small (77M) C01 ok=0 1447tok 1.2s
+  flan-t5-small (77M) C03 ok=0 1524tok 1.2s
+  flan-t5-small (77M) C05 ok=0 1426tok 1.6s
+  flan-t5-small (77M) M01 ok=1 1574tok 1.9s
+  flan-t5-small (77M) M03 ok=0 1508tok 1.1s
+  flan-t5-small (77M) M05 ok=1 1642tok 2.8s
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   8%|▊         | 23/290 [00:00<00:01, 180.56it/s]Loading weights:  18%|█▊        | 53/290 [00:00<00:01, 210.24it/s]Loading weights:  27%|██▋       | 77/290 [00:00<00:00, 220.20it/s]Loading weights:  34%|███▍      | 100/290 [00:00<00:00, 213.01it/s]Loading weights:  45%|████▌     | 131/290 [00:00<00:00, 224.29it/s]Loading weights:  54%|█████▍    | 156/290 [00:00<00:00, 216.89it/s]Loading weights:  63%|██████▎   | 184/290 [00:00<00:00, 222.68it/s]Loading weights:  71%|███████▏  | 207/290 [00:00<00:00, 218.31it/s]Loading weights:  79%|███████▉  | 229/290 [00:01<00:00, 212.98it/s]Loading weights:  87%|████████▋ | 251/290 [00:01<00:00, 205.71it/s]Loading weights:  95%|█████████▌| 276/290 [00:01<00:00, 213.01it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 222.28it/s]
+  Qwen2.5-0.5B E01 ok=1 1404tok 14.3s
+  Qwen2.5-0.5B E03 ok=1 1379tok 15.4s
+  Qwen2.5-0.5B E05 ok=1 1300tok 20.4s
+  Qwen2.5-0.5B E07 ok=1 1242tok 12.9s
+  Qwen2.5-0.5B E09 ok=0 1297tok 8.6s
+  Qwen2.5-0.5B N01 ok=1 1654tok 19.5s
+  Qwen2.5-0.5B N03 ok=1 2055tok 16.2s
+  Qwen2.5-0.5B N05 ok=1 1585tok 12.9s
+  Qwen2.5-0.5B N07 ok=0 1708tok 13.0s
+  Qwen2.5-0.5B N09 ok=0 1613tok 12.8s
+  Qwen2.5-0.5B T01 ok=0 1838tok 15.3s
+  Qwen2.5-0.5B T03 ok=0 1489tok 11.8s
+  Qwen2.5-0.5B T05 ok=1 1797tok 17.9s
+  Qwen2.5-0.5B T07 ok=0 1606tok 18.6s
+  Qwen2.5-0.5B R01 ok=1 1344tok 13.5s
+  Qwen2.5-0.5B R03 ok=1 1327tok 14.1s
+  Qwen2.5-0.5B R05 ok=1 1394tok 14.5s
+  Qwen2.5-0.5B R07 ok=1 1330tok 11.1s
+  Qwen2.5-0.5B R09 ok=1 1654tok 12.7s
+  Qwen2.5-0.5B C01 ok=1 1483tok 14.6s
+  Qwen2.5-0.5B C03 ok=1 1603tok 16.7s
+  Qwen2.5-0.5B C05 ok=0 1451tok 19.5s
+  Qwen2.5-0.5B M01 ok=1 1495tok 14.0s
+  Qwen2.5-0.5B M03 ok=1 1504tok 12.1s
+  Qwen2.5-0.5B M05 ok=1 1792tok 14.9s
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   3%|▎         | 11/338 [00:00<00:03, 100.33it/s]Loading weights:   7%|▋         | 22/338 [00:00<00:03, 85.87it/s] Loading weights:   9%|▉         | 31/338 [00:00<00:05, 59.39it/s]Loading weights:  11%|█         | 38/338 [00:00<00:04, 60.66it/s]Loading weights:  14%|█▍        | 47/338 [00:00<00:04, 61.71it/s]Loading weights:  16%|█▌        | 54/338 [00:00<00:04, 57.32it/s]Loading weights:  18%|█▊        | 60/338 [00:00<00:05, 55.53it/s]Loading weights:  21%|██        | 71/338 [00:01<00:04, 62.83it/s]Loading weights:  23%|██▎       | 78/338 [00:01<00:04, 63.08it/s]Loading weights:  25%|██▌       | 85/338 [00:01<00:04, 54.64it/s]Loading weights:  28%|██▊       | 95/338 [00:01<00:04, 59.59it/s]Loading weights:  31%|███▏      | 106/338 [00:01<00:03, 65.55it/s]Loading weights:  33%|███▎      | 113/338 [00:01<00:04, 54.22it/s]Loading weights:  35%|███▌      | 119/338 [00:02<00:04, 51.54it/s]Loading weights:  38%|███▊      | 129/338 [00:02<00:03, 55.34it/s]Loading weights:  41%|████      | 137/338 [00:02<00:03, 59.42it/s]Loading weights:  43%|████▎     | 144/338 [00:02<00:03, 59.38it/s]Loading weights:  45%|████▍     | 151/338 [00:02<00:03, 61.64it/s]Loading weights:  47%|████▋     | 158/338 [00:02<00:03, 55.64it/s]Loading weights:  49%|████▊     | 164/338 [00:02<00:03, 50.32it/s]Loading weights:  51%|█████     | 171/338 [00:02<00:03, 52.20it/s]Loading weights:  54%|█████▎    | 181/338 [00:03<00:02, 56.08it/s]Loading weights:  55%|█████▌    | 187/338 [00:03<00:02, 51.98it/s]Loading weights:  58%|█████▊    | 197/338 [00:03<00:02, 50.86it/s]Loading weights:  61%|██████    | 207/338 [00:03<00:02, 58.13it/s]Loading weights:  64%|██████▍   | 216/338 [00:03<00:02, 55.47it/s]Loading weights:  66%|██████▌   | 222/338 [00:03<00:02, 44.60it/s]Loading weights:  69%|██████▊   | 232/338 [00:04<00:02, 46.07it/s]Loading weights:  74%|███████▎  | 249/338 [00:04<00:01, 66.14it/s]Loading weights:  76%|███████▌  | 257/338 [00:04<00:01, 56.45it/s]Loading weights:  78%|███████▊  | 264/338 [00:04<00:01, 57.94it/s]Loading weights:  80%|████████  | 271/338 [00:04<00:01, 48.50it/s]Loading weights:  83%|████████▎ | 281/338 [00:04<00:00, 58.08it/s]Loading weights:  85%|████████▌ | 288/338 [00:05<00:00, 52.41it/s]Loading weights:  87%|████████▋ | 294/338 [00:05<00:00, 45.56it/s]Loading weights:  92%|█████████▏| 310/338 [00:05<00:00, 67.49it/s]Loading weights:  94%|█████████▍| 318/338 [00:05<00:00, 58.82it/s]Loading weights:  96%|█████████▌| 325/338 [00:05<00:00, 52.21it/s]Loading weights: 100%|██████████| 338/338 [00:05<00:00, 57.62it/s]
+  Qwen2.5-1.5B E01 ok=1 1404tok 53.8s
+  Qwen2.5-1.5B E03 ok=1 1379tok 66.7s
+  Qwen2.5-1.5B E05 ok=1 1300tok 60.9s
+  Qwen2.5-1.5B E07 ok=0 1242tok 29.6s
+  Qwen2.5-1.5B E09 ok=0 1297tok 28.3s
+  Qwen2.5-1.5B N01 ok=1 1654tok 37.0s
+  Qwen2.5-1.5B N03 ok=1 2055tok 43.2s
+  Qwen2.5-1.5B N05 ok=0 1585tok 33.9s
+  Qwen2.5-1.5B N07 ok=0 1708tok 36.9s
+  Qwen2.5-1.5B N09 ok=1 1613tok 37.5s
+  Qwen2.5-1.5B T01 ok=1 1838tok 58.3s
+  Qwen2.5-1.5B T03 ok=0 1489tok 46.9s
+  Qwen2.5-1.5B T05 ok=1 1797tok 60.7s
+  Qwen2.5-1.5B T07 ok=0 1606tok 72.5s
+  Qwen2.5-1.5B R01 ok=0 1344tok 33.1s
+  Qwen2.5-1.5B R03 ok=1 1327tok 54.0s
+  Qwen2.5-1.5B R05 ok=1 1394tok 39.2s
+  Qwen2.5-1.5B R07 ok=1 1330tok 61.7s
+  Qwen2.5-1.5B R09 ok=1 1654tok 45.6s
+  Qwen2.5-1.5B C01 ok=0 1483tok 45.5s
+  Qwen2.5-1.5B C03 ok=0 1603tok 56.6s
+  Qwen2.5-1.5B C05 ok=0 1451tok 66.1s
+  Qwen2.5-1.5B M01 ok=1 1495tok 74.4s
+  Qwen2.5-1.5B M03 ok=0 1504tok 40.3s
+  Qwen2.5-1.5B M05 ok=1 1792tok 66.3s
+              model  params_m  load_s  ram_mb_approx  n  accuracy  said_not_found  prompt_tokens_mean  latency_s_median  latency_s_p90  tokens_per_s
+flan-t5-small (77M)        77     0.8            319 25      0.20               0                1504              1.37           1.95          8.54
+       Qwen2.5-0.5B       494     2.3           1942 25      0.72               1                1534             14.28          19.12          2.42
+       Qwen2.5-1.5B      1544     7.3           4253 25      0.56               6                1534             46.88          66.54          0.71
+===== models done in 1690s
+
+===== context =====
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2178.17it/s]
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   8%|▊         | 24/290 [00:00<00:01, 218.10it/s]Loading weights:  16%|█▌        | 47/290 [00:00<00:01, 193.72it/s]Loading weights:  23%|██▎       | 68/290 [00:00<00:01, 194.70it/s]Loading weights:  30%|███       | 88/290 [00:00<00:01, 189.89it/s]Loading weights:  39%|███▊      | 112/290 [00:00<00:00, 200.09it/s]Loading weights:  46%|████▌     | 133/290 [00:00<00:00, 179.73it/s]Loading weights:  53%|█████▎    | 154/290 [00:00<00:00, 183.04it/s]Loading weights:  60%|█████▉    | 173/290 [00:00<00:00, 180.03it/s]Loading weights:  66%|██████▌   | 192/290 [00:01<00:00, 176.40it/s]Loading weights:  72%|███████▏  | 210/290 [00:01<00:00, 177.35it/s]Loading weights:  79%|███████▊  | 228/290 [00:01<00:00, 178.08it/s]Loading weights:  87%|████████▋ | 251/290 [00:01<00:00, 193.00it/s]Loading weights:  93%|█████████▎| 271/290 [00:01<00:00, 183.26it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 190.33it/s]
+  ctx=512 E01 ok=0 602tok 10.6s
+  ctx=512 E03 ok=1 587tok 16.4s
+  ctx=512 E05 ok=1 596tok 23.9s
+  ctx=512 E07 ok=1 595tok 11.0s
+  ctx=512 E09 ok=1 568tok 7.5s
+  ctx=512 N01 ok=1 603tok 12.2s
+  ctx=512 N03 ok=0 596tok 7.4s
+  ctx=512 N05 ok=1 596tok 8.6s
+  ctx=512 N07 ok=0 599tok 14.7s
+  ctx=512 N09 ok=0 597tok 7.7s
+  ctx=512 T01 ok=0 608tok 9.8s
+  ctx=512 T03 ok=0 601tok 9.6s
+  ctx=512 T05 ok=0 600tok 10.3s
+  ctx=512 T07 ok=0 605tok 13.6s
+  ctx=512 R01 ok=1 591tok 6.9s
+  ctx=512 R03 ok=1 581tok 13.8s
+  ctx=512 R05 ok=0 597tok 8.4s
+  ctx=512 R07 ok=1 585tok 9.1s
+  ctx=512 R09 ok=1 593tok 6.2s
+  ctx=512 C01 ok=1 605tok 9.1s
+  ctx=512 C03 ok=0 603tok 11.9s
+  ctx=512 C05 ok=0 600tok 8.0s
+  ctx=512 M01 ok=1 598tok 7.2s
+  ctx=512 M03 ok=1 599tok 6.3s
+  ctx=512 M05 ok=1 603tok 12.6s
+  ctx=2048 E01 ok=1 2144tok 30.8s
+  ctx=2048 E03 ok=1 2138tok 19.5s
+  ctx=2048 E05 ok=0 2129tok 15.8s
+  ctx=2048 E07 ok=0 2137tok 15.7s
+  ctx=2048 E09 ok=1 2135tok 18.8s
+  ctx=2048 N01 ok=1 2142tok 17.9s
+  ctx=2048 N03 ok=1 2135tok 16.9s
+  ctx=2048 N05 ok=1 2135tok 17.4s
+  ctx=2048 N07 ok=0 2140tok 16.8s
+  ctx=2048 N09 ok=0 2139tok 17.4s
+  ctx=2048 T01 ok=1 2148tok 19.0s
+  ctx=2048 T03 ok=0 2142tok 17.0s
+  ctx=2048 T05 ok=1 2141tok 20.4s
+  ctx=2048 T07 ok=0 2144tok 20.9s
+  ctx=2048 R01 ok=1 2132tok 16.6s
+  ctx=2048 R03 ok=1 2139tok 18.9s
+  ctx=2048 R05 ok=1 2129tok 17.8s
+  ctx=2048 R07 ok=1 2136tok 16.3s
+  ctx=2048 R09 ok=1 2133tok 15.0s
+  ctx=2048 C01 ok=1 2146tok 19.8s
+  ctx=2048 C03 ok=0 2144tok 19.3s
+  ctx=2048 C05 ok=0 2142tok 24.8s
+  ctx=2048 M01 ok=1 2140tok 20.9s
+  ctx=2048 M03 ok=1 2141tok 16.0s
+  ctx=2048 M05 ok=1 2144tok 20.1s
+ context_budget_tokens  n  accuracy  said_not_found  prompt_tokens_mean  latency_s_median  latency_s_p90  tokens_per_s
+                   512 25      0.56               0                 596              9.61          14.34          3.64
+                  2048 25      0.68               2                2139             17.93          20.92          1.83
+===== context done in 742s
+
+===== embed =====
+sampled corpus: {'chunks': 1832, 'answer_chunks': 1332, 'random_other_chunks': 500, 'full_corpus_chunks': 8295}
+{
+  "chunks": 1832,
+  "answer_chunks": 1332,
+  "random_other_chunks": 500,
+  "full_corpus_chunks": 8295
+}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1842.75it/s]
+{'model': 'MiniLM-L6 (22M)', 'dims': 384, 'windows': 3640, 'hit@1': 0.5, 'hit@5': 0.84, 'hit@10': 0.92, 'mrr@10': 0.6269, 'encode_s_total': 208.3, 'encode_ms_per_window': 57.2, 'query_ms_median': 17.09, 'index_mb': 5.3, 'model_ram_mb_approx': -2120}
+Could not fetch README.md from 'BAAI/bge-small-en-v1.5' (TypeError: process() takes no keyword arguments). Model will load without a model card.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2547.70it/s]
+{'model': 'bge-small (33M)', 'dims': 384, 'windows': 3640, 'hit@1': 0.58, 'hit@5': 0.82, 'hit@10': 0.92, 'mrr@10': 0.6821, 'encode_s_total': 585.8, 'encode_ms_per_window': 160.9, 'query_ms_median': 42.29, 'index_mb': 5.3, 'model_ram_mb_approx': 96}
+Could not fetch README.md from 'sentence-transformers/all-mpnet-base-v2' (TypeError: process() takes no keyword arguments). Model will load without a model card.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 34/199 [00:00<00:00, 289.76it/s]Loading weights:  32%|███▏      | 63/199 [00:00<00:00, 264.61it/s]Loading weights:  45%|████▌     | 90/199 [00:01<00:01, 68.52it/s] Loading weights: 100%|██████████| 199/199 [00:01<00:00, 188.18it/s]
+{'model': 'mpnet-base (110M)', 'dims': 768, 'windows': 3640, 'hit@1': 0.52, 'hit@5': 0.84, 'hit@10': 0.94, 'mrr@10': 0.6606, 'encode_s_total': 2159.7, 'encode_ms_per_window': 593.3, 'query_ms_median': 58.49, 'index_mb': 10.7, 'model_ram_mb_approx': 549}
+            model  dims  windows  hit@1  hit@5  hit@10  mrr@10  encode_s_total  encode_ms_per_window  query_ms_median  index_mb  model_ram_mb_approx
+  MiniLM-L6 (22M)   384     3640   0.50   0.84    0.92  0.6269           208.3                  57.2            17.09       5.3                -2120
+  bge-small (33M)   384     3640   0.58   0.82    0.92  0.6821           585.8                 160.9            42.29       5.3                   96
+mpnet-base (110M)   768     3640   0.52   0.84    0.94  0.6606          2159.7                 593.3            58.49      10.7                  549
+===== embed done in 2969s
+
+===== ann =====
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2180.97it/s]
+{'index': 'IVF (from scratch)', 'nlist': 64, 'nprobe': 1, 'vectors_scanned_%': np.float64(2.2), 'recall@10_vs_exact': 0.6433, 'hit@1': 0.24, 'hit@5': 0.6, 'hit@10': 0.72, 'mrr@10': 0.3873, 'query_ms_median': 0.21, 'build_s': 0.3}
+{'index': 'IVF (from scratch)', 'nlist': 64, 'nprobe': 2, 'vectors_scanned_%': np.float64(4.3), 'recall@10_vs_exact': 0.815, 'hit@1': 0.26, 'hit@5': 0.66, 'hit@10': 0.8, 'mrr@10': 0.4224, 'query_ms_median': 0.57, 'build_s': 0.3}
+{'index': 'IVF (from scratch)', 'nlist': 64, 'nprobe': 4, 'vectors_scanned_%': np.float64(7.9), 'recall@10_vs_exact': 0.9283, 'hit@1': 0.28, 'hit@5': 0.62, 'hit@10': 0.82, 'mrr@10': 0.4368, 'query_ms_median': 1.2, 'build_s': 0.3}
+{'index': 'IVF (from scratch)', 'nlist': 64, 'nprobe': 8, 'vectors_scanned_%': np.float64(14.1), 'recall@10_vs_exact': 0.9967, 'hit@1': 0.32, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4526, 'query_ms_median': 1.96, 'build_s': 0.3}
+{'index': 'IVF (from scratch)', 'nlist': 64, 'nprobe': 16, 'vectors_scanned_%': np.float64(26.1), 'recall@10_vs_exact': 0.9983, 'hit@1': 0.32, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4526, 'query_ms_median': 4.56, 'build_s': 0.3}
+{'index': 'IVF (from scratch)', 'nlist': 64, 'nprobe': 32, 'vectors_scanned_%': np.float64(51.0), 'recall@10_vs_exact': 0.9983, 'hit@1': 0.32, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4526, 'query_ms_median': 8.34, 'build_s': 0.3}
+{'index': 'IVF (from scratch)', 'nlist': 128, 'nprobe': 1, 'vectors_scanned_%': np.float64(0.9), 'recall@10_vs_exact': 0.555, 'hit@1': 0.3, 'hit@5': 0.58, 'hit@10': 0.7, 'mrr@10': 0.4014, 'query_ms_median': 0.15, 'build_s': 0.7}
+{'index': 'IVF (from scratch)', 'nlist': 128, 'nprobe': 2, 'vectors_scanned_%': np.float64(1.8), 'recall@10_vs_exact': 0.76, 'hit@1': 0.28, 'hit@5': 0.64, 'hit@10': 0.8, 'mrr@10': 0.4269, 'query_ms_median': 0.22, 'build_s': 0.7}
+{'index': 'IVF (from scratch)', 'nlist': 128, 'nprobe': 4, 'vectors_scanned_%': np.float64(3.7), 'recall@10_vs_exact': 0.9033, 'hit@1': 0.28, 'hit@5': 0.62, 'hit@10': 0.8, 'mrr@10': 0.4238, 'query_ms_median': 0.41, 'build_s': 0.7}
+{'index': 'IVF (from scratch)', 'nlist': 128, 'nprobe': 8, 'vectors_scanned_%': np.float64(7.0), 'recall@10_vs_exact': 0.9667, 'hit@1': 0.3, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4393, 'query_ms_median': 1.05, 'build_s': 0.7}
+{'index': 'IVF (from scratch)', 'nlist': 128, 'nprobe': 16, 'vectors_scanned_%': np.float64(13.3), 'recall@10_vs_exact': 0.9867, 'hit@1': 0.3, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4376, 'query_ms_median': 2.3, 'build_s': 0.7}
+{'index': 'IVF (from scratch)', 'nlist': 128, 'nprobe': 32, 'vectors_scanned_%': np.float64(26.4), 'recall@10_vs_exact': 0.99, 'hit@1': 0.32, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4526, 'query_ms_median': 3.58, 'build_s': 0.7}
+{'index': 'IVF (from scratch)', 'nlist': 256, 'nprobe': 1, 'vectors_scanned_%': np.float64(0.5), 'recall@10_vs_exact': 0.5367, 'hit@1': 0.26, 'hit@5': 0.5, 'hit@10': 0.66, 'mrr@10': 0.3602, 'query_ms_median': 0.11, 'build_s': 0.9}
+{'index': 'IVF (from scratch)', 'nlist': 256, 'nprobe': 2, 'vectors_scanned_%': np.float64(0.9), 'recall@10_vs_exact': 0.7283, 'hit@1': 0.3, 'hit@5': 0.64, 'hit@10': 0.78, 'mrr@10': 0.4366, 'query_ms_median': 0.13, 'build_s': 0.9}
+{'index': 'IVF (from scratch)', 'nlist': 256, 'nprobe': 4, 'vectors_scanned_%': np.float64(1.9), 'recall@10_vs_exact': 0.8717, 'hit@1': 0.28, 'hit@5': 0.64, 'hit@10': 0.78, 'mrr@10': 0.4194, 'query_ms_median': 0.12, 'build_s': 0.9}
+{'index': 'IVF (from scratch)', 'nlist': 256, 'nprobe': 8, 'vectors_scanned_%': np.float64(3.7), 'recall@10_vs_exact': 0.955, 'hit@1': 0.3, 'hit@5': 0.66, 'hit@10': 0.84, 'mrr@10': 0.4383, 'query_ms_median': 0.29, 'build_s': 0.9}
+{'index': 'IVF (from scratch)', 'nlist': 256, 'nprobe': 16, 'vectors_scanned_%': np.float64(6.9), 'recall@10_vs_exact': 0.9733, 'hit@1': 0.3, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4366, 'query_ms_median': 0.86, 'build_s': 0.9}
+{'index': 'IVF (from scratch)', 'nlist': 256, 'nprobe': 32, 'vectors_scanned_%': np.float64(13.5), 'recall@10_vs_exact': 0.9933, 'hit@1': 0.32, 'hit@5': 0.64, 'hit@10': 0.84, 'mrr@10': 0.4526, 'query_ms_median': 1.92, 'build_s': 0.9}
+              index  nlist  nprobe  vectors_scanned_%  recall@10_vs_exact  hit@1  hit@5  hit@10  mrr@10  query_ms_median  build_s
+exact (brute force)    NaN     NaN              100.0              1.0000   0.32   0.64    0.84  0.4526             1.00      0.0
+ IVF (from scratch)   64.0     1.0                2.2              0.6433   0.24   0.60    0.72  0.3873             0.21      0.3
+ IVF (from scratch)   64.0     2.0                4.3              0.8150   0.26   0.66    0.80  0.4224             0.57      0.3
+ IVF (from scratch)   64.0     4.0                7.9              0.9283   0.28   0.62    0.82  0.4368             1.20      0.3
+ IVF (from scratch)   64.0     8.0               14.1              0.9967   0.32   0.64    0.84  0.4526             1.96      0.3
+ IVF (from scratch)   64.0    16.0               26.1              0.9983   0.32   0.64    0.84  0.4526             4.56      0.3
+ IVF (from scratch)   64.0    32.0               51.0              0.9983   0.32   0.64    0.84  0.4526             8.34      0.3
+ IVF (from scratch)  128.0     1.0                0.9              0.5550   0.30   0.58    0.70  0.4014             0.15      0.7
+ IVF (from scratch)  128.0     2.0                1.8              0.7600   0.28   0.64    0.80  0.4269             0.22      0.7
+ IVF (from scratch)  128.0     4.0                3.7              0.9033   0.28   0.62    0.80  0.4238             0.41      0.7
+ IVF (from scratch)  128.0     8.0                7.0              0.9667   0.30   0.64    0.84  0.4393             1.05      0.7
+ IVF (from scratch)  128.0    16.0               13.3              0.9867   0.30   0.64    0.84  0.4376             2.30      0.7
+ IVF (from scratch)  128.0    32.0               26.4              0.9900   0.32   0.64    0.84  0.4526             3.58      0.7
+ IVF (from scratch)  256.0     1.0                0.5              0.5367   0.26   0.50    0.66  0.3602             0.11      0.9
+ IVF (from scratch)  256.0     2.0                0.9              0.7283   0.30   0.64    0.78  0.4366             0.13      0.9
+ IVF (from scratch)  256.0     4.0                1.9              0.8717   0.28   0.64    0.78  0.4194             0.12      0.9
+ IVF (from scratch)  256.0     8.0                3.7              0.9550   0.30   0.66    0.84  0.4383             0.29      0.9
+ IVF (from scratch)  256.0    16.0                6.9              0.9733   0.30   0.64    0.84  0.4366             0.86      0.9
+ IVF (from scratch)  256.0    32.0               13.5              0.9933   0.32   0.64    0.84  0.4526             1.92      0.9
+===== ann done in 12s

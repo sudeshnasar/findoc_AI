@@ -1,0 +1,94 @@
+
+===== models =====
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 3297.46it/s]
+Traceback (most recent call last):
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\utils\hub.py", line 537, in cached_files
+    hf_hub_download(
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\huggingface_hub\utils\_http.py", line 276, in _inner
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\huggingface_hub\file_download.py", line 1047, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\huggingface_hub\file_download.py", line 1194, in _hf_hub_download_to_cache_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\huggingface_hub\file_download.py", line 1945, in _raise_on_head_call_error
+    raise LocalEntryNotFoundError(
+huggingface_hub.errors.LocalEntryNotFoundError: Cannot find the requested files in the disk cache and outgoing traffic has been disabled. To enable hf.co look-ups and downloads online, set 'local_files_only' to False.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\models\auto\tokenization_auto.py", line 805, in from_pretrained
+    config = AutoConfig.from_pretrained(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\models\auto\configuration_auto.py", line 407, in from_pretrained
+    config_dict, unused_kwargs = PreTrainedConfig.get_config_dict(pretrained_model_name_or_path, **kwargs)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\configuration_utils.py", line 936, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\configuration_utils.py", line 988, in _get_config_dict
+    resolved_config_file = cached_file(
+                           ^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\utils\hub.py", line 370, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\utils\hub.py", line 620, in cached_files
+    raise OSError(
+OSError: We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\utils\hub.py", line 537, in cached_files
+    hf_hub_download(
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\huggingface_hub\utils\_http.py", line 276, in _inner
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\huggingface_hub\file_download.py", line 1047, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\huggingface_hub\file_download.py", line 1194, in _hf_hub_download_to_cache_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\huggingface_hub\file_download.py", line 1945, in _raise_on_head_call_error
+    raise LocalEntryNotFoundError(
+huggingface_hub.errors.LocalEntryNotFoundError: Cannot find the requested files in the disk cache and outgoing traffic has been disabled. To enable hf.co look-ups and downloads online, set 'local_files_only' to False.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sudes\Desktop\FinDoc_AI\src\resource_experiments.py", line 505, in <module>
+    EXPERIMENTS[name]()
+  File "C:\Users\sudes\Desktop\FinDoc_AI\src\resource_experiments.py", line 482, in exp_models
+    gen = Gen(path)
+          ^^^^^^^^^
+  File "C:\Users\sudes\Desktop\FinDoc_AI\src\resource_experiments.py", line 365, in __init__
+    self.tok = AutoTokenizer.from_pretrained(name, local_files_only=True)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\models\auto\tokenization_auto.py", line 812, in from_pretrained
+    config = PreTrainedConfig.from_pretrained(pretrained_model_name_or_path, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\configuration_utils.py", line 886, in from_pretrained
+    config_dict, kwargs = cls.get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\configuration_utils.py", line 936, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\configuration_utils.py", line 988, in _get_config_dict
+    resolved_config_file = cached_file(
+                           ^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\utils\hub.py", line 370, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sudes\AppData\Local\spyder-6\envs\spyder-runtime\Lib\site-packages\transformers\utils\hub.py", line 620, in cached_files
+    raise OSError(
+OSError: We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.

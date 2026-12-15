@@ -1,0 +1,39 @@
+﻿doc_id,ticker,title,gold_label,rules_upload_scenario,tfidf_lr_head_leave_company_out,confidence_tfidf_lr_head_leave_company_out
+PR-AMAT-7ba55d12153b,AMAT,Applied Materials Revises Fourth Quarter of Fiscal 2022 Business Outlook,guidance_update,guidance_update,other,0.421
+PR-AMD-7518d9c40b82,AMD,"FOURTH QUARTER AND FULL YEAR 2020 FINANCIAL RESULTS JANUARY 26, 2021",earnings_presentation,earnings_presentation,other,0.604
+PR-AMD-6e8a3115267f,AMD,"FIRST QUARTER 2021 FINANCIAL RESULTS APRIL 27, 2021",earnings_presentation,earnings_presentation,other,0.656
+PR-AMD-496daf86bde0,AMD,"SECOND QUARTER 2021 FINANCIAL RESULTS JULY 27, 2021",earnings_presentation,earnings_presentation,other,0.686
+PR-AMD-e503619dc0c3,AMD,"THIRD QUARTER 2021 FINANCIAL RESULTS OCTOBER 26, 2021",earnings_presentation,earnings_presentation,other,0.69
+PR-AMD-60e1623fc583,AMD,"FOURTH QUARTER AND FULL YEAR 2021 FINANCIAL RESULTS FEBRUARY 1, 2022",earnings_presentation,earnings_presentation,other,0.696
+PR-AMD-dab05751b47f,AMD,"FIRST QUARTER 2022 FINANCIAL RESULTS MAY 3, 2022",earnings_presentation,earnings_presentation,other,0.675
+PR-AMD-821e147a0024,AMD,"AMD FINANCIAL RESULTS Second Quarter 2022 August 2, 2022",earnings_presentation,earnings_presentation,other,0.709
+PR-AMD-a892196d8ec2,AMD,"AMD FINANCIAL RESULTS Third Quarter 2022 November 1, 2022",earnings_presentation,earnings_presentation,other,0.706
+PR-AMD-f40f371cae85,AMD,"AMD FINANCIAL RESULTS Fourth Quarter and Full Year 2022 January 31, 2023",earnings_presentation,earnings_presentation,other,0.687
+PR-AMD-f4a1f2f7ab2b,AMD,"AMD FINANCIAL RESULTS First Quarter 2023 May 2, 2023",earnings_presentation,earnings_presentation,other,0.708
+PR-AMD-354e51d65018,AMD,"AMD FINANCIAL RESULTS Second Quarter 2023 August 1, 2023",earnings_presentation,earnings_presentation,other,0.721
+PR-AMD-0b4ed3407882,AMD,"AMD FINANCIAL RESULTS Third Quarter 2023 October 31, 2023",earnings_presentation,earnings_presentation,other,0.728
+PR-AMD-ad0142ebe114,AMD,"AMD FINANCIAL RESULTS Fourth Quarter and Full Year 2023 January 30, 2024",earnings_presentation,earnings_presentation,other,0.692
+PR-AMD-62f51de6da4a,AMD,"AMD FINANCIAL RESULTS First Quarter 2024 April 30, 2024",earnings_presentation,earnings_presentation,other,0.729
+PR-AMD-dfd459266b1c,AMD,"AMD FINANCIAL RESULTS Second Quarter 2024 July 30, 2024",earnings_presentation,earnings_presentation,other,0.726
+PR-AMD-4e47d4f06ed9,AMD,"AMD FINANCIAL RESULTS Third Quarter 2024 October 29, 2024",earnings_presentation,earnings_presentation,other,0.749
+PR-INTC-bc15d0f84ab5,INTC,Update and Full-year Business Outlook,guidance_update,guidance_update,earnings_release,0.498
+PR-INTC-7e4bc749a0e6,INTC,Intel Highlights 2022 and Long-Term Growth Strategy at Investor Meeting,other,other,earnings_release,0.483
+PR-MU-213ef32473ef,MU,Micron Updates Second Quarter Fiscal 2021 Guidance,guidance_update,guidance_update,other,0.679
+PR-MU-464dd9c1350b,MU,Micron Updates First Quarter Fiscal 2024 Guidance,guidance_update,guidance_update,other,0.57
+PR-NVDA-fd2f26a513e4,NVDA,Q4FY21 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.676
+PR-NVDA-d39066c64c86,NVDA,NVIDIA Announces First Quarter Fiscal 2022 Revenue Tracking Above Outlook,guidance_update,guidance_update,earnings_release,0.466
+PR-NVDA-3fc08f54d5fb,NVDA,Q1FY22 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.76
+PR-NVDA-b42da7167195,NVDA,Q2FY22 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.803
+PR-NVDA-debacbdee892,NVDA,Q3FY22 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.727
+PR-NVDA-9b431b72fa36,NVDA,Q4FY22 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.679
+PR-NVDA-29a90ec1e30a,NVDA,Q1FY23 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.642
+PR-NVDA-5e5f0d2f927d,NVDA,Q2FY23 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.584
+PR-NVDA-7288d1597abf,NVDA,Q3FY23 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.722
+PR-NVDA-fa7fd5a6f3b9,NVDA,Q4FY23 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.708
+PR-NVDA-e0371064da10,NVDA,Q1FY24 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.704
+PR-NVDA-cd91a6058efd,NVDA,Q2FY24 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.708
+PR-NVDA-c5ce9107c759,NVDA,Q3FY24 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.534
+PR-NVDA-86de11957579,NVDA,Q4FY24 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.659
+PR-NVDA-9d9759f927e1,NVDA,Q1FY25 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.75
+PR-NVDA-e1e52dcb8c39,NVDA,Q2FY25 CFO COMMENTARY,cfo_commentary,cfo_commentary,earnings_release,0.693
+PR-NVDA-18026921e7d2,NVDA,CFO Commentary on Third Quarter Fiscal 2025 Results,cfo_commentary,cfo_commentary,earnings_release,0.668

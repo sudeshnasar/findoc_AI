@@ -1,0 +1,28 @@
+# FinDoc AI - tested with Python 3.11.12 on Windows 11, CPU only (no GPU needed)
+# install:  pip install -r requirements.txt
+#           python -m spacy download en_core_web_sm
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.2
+scikit-learn==1.7.2
+joblib==1.5.2
+matplotlib==3.10.3
+openpyxl==3.1.5
+psutil==7.0.0
+requests==2.32.3
+
+# document parsing
+beautifulsoup4==4.13.4
+lxml==6.2.1
+pymupdf==2.2
+
+# NLP / models (CPU build of torch is enough)
+torch==2.15.0
+transformers==5.24.0
+sentence-transformers==6.3.0
+huggingface-hub==2.4.0
+spacy==3.8.18
+rank-bm25==0.2.2          # only used to cross-check the from-scratch BM25
+
+# application
+streamlit==1.68.0

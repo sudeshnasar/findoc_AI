@@ -1,0 +1,1754 @@
+[
+  {
+    "id": "M01",
+    "question": "How did AMD's revenue change after the Xilinx acquisition closed?",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "AMD",
+          "event": "Xilinx acquisition closed"
+        }
+      },
+      {
+        "id": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "AMD",
+          "metric": "revenue",
+          "anchor": "$s1",
+          "unit": "year",
+          "offset": 0
+        }
+      },
+      {
+        "id": "s3",
+        "op": "fact",
+        "args": {
+          "ticker": "AMD",
+          "metric": "revenue",
+          "anchor": "$s1",
+          "unit": "year",
+          "offset": -1
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_figures",
+        "args": {
+          "event": "s1",
+          "mode": "vs_previous_year"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "AMD",
+          "event": "Xilinx acquisition closed"
+        },
+        "result": {
+          "date": "2022-02-14",
+          "fiscal_year": 2022,
+          "fiscal_quarter": 1,
+          "votes": {
+            "2022-02": 14
+          }
+        }
+      },
+      {
+        "step": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "AMD",
+          "metric": "revenue",
+          "anchor": {
+            "date": "2022-02-14",
+            "fiscal_year": 2022,
+            "fiscal_quarter": 1,
+            "votes": {
+              "2022-02": 14
+            },
+            "evidence": [
+              {
+                "chunk_id": "PR-AMD-52268dacf43b:body:w300_o50:text:0",
+                "doc_id": "PR-AMD-52268dacf43b",
+                "source": "AMD earnings_release FY2022 Q1",
+                "text": "First quarter 2022 results include partial quarter financial results from the recently completed acquisition of Xilinx which closed February 14, 2022.",
+                "note": "event date 2022-02-14 -> FY2022 Q1"
+              }
+            ]
+          },
+          "unit": "year",
+          "offset": 0
+        },
+        "result": {
+          "ticker": "AMD",
+          "metric": "revenue",
+          "period": "FY2022",
+          "value": 23601000000.0,
+          "display": "$23.601B",
+          "source": "XBRL 10-K filed 2025-02-05"
+        }
+      },
+      {
+        "step": "s3",
+        "op": "fact",
+        "args": {
+          "ticker": "AMD",
+          "metric": "revenue",
+          "anchor": {
+            "date": "2022-02-14",
+            "fiscal_year": 2022,
+            "fiscal_quarter": 1,
+            "votes": {
+              "2022-02": 14
+            },
+            "evidence": [
+              {
+                "chunk_id": "PR-AMD-52268dacf43b:body:w300_o50:text:0",
+                "doc_id": "PR-AMD-52268dacf43b",
+                "source": "AMD earnings_release FY2022 Q1",
+                "text": "First quarter 2022 results include partial quarter financial results from the recently completed acquisition of Xilinx which closed February 14, 2022.",
+                "note": "event date 2022-02-14 -> FY2022 Q1"
+              }
+            ]
+          },
+          "unit": "year",
+          "offset": -1
+        },
+        "result": {
+          "ticker": "AMD",
+          "metric": "revenue",
+          "period": "FY2021",
+          "value": 16434000000.0,
+          "display": "$16.434B",
+          "source": "XBRL 10-K filed 2024-01-31"
+        }
+      }
+    ],
+    "answer": "Event dated 2022-02-14 (FY2022 Q1 of the company's fiscal calendar). AMD revenue FY2022 = $23.601B; AMD revenue FY2021 = $16.434B. AMD: FY2021 -> FY2022 +43.6%",
+    "evidence": [
+      {
+        "chunk_id": "PR-AMD-52268dacf43b:body:w300_o50:text:0",
+        "doc_id": "PR-AMD-52268dacf43b",
+        "source": "AMD earnings_release FY2022 Q1",
+        "text": "First quarter 2022 results include partial quarter financial results from the recently completed acquisition of Xilinx which closed February 14, 2022.",
+        "note": "event date 2022-02-14 -> FY2022 Q1"
+      },
+      {
+        "chunk_id": "10K-AMD-8f59f82f45d8:tables:w300_o50:table:2",
+        "doc_id": "10K-AMD-8f59f82f45d8",
+        "source": "AMD 10-K FY2022",
+        "text": "21 (In millions) Net revenue: Data Center | $6,043 | $3,694 Client | 6,201 | 6,887 Gaming | 6,805 | 5,607 Embedded | 4,552 | 246 Total net revenue | $23,601 | $16,434 Operating income (loss): Data Center | $1,848 | $991 Client | 1,190 | 2,088 Gaming | 953",
+        "note": "states revenue FY2022"
+      },
+      {
+        "chunk_id": "10K-AMD-8a022dbb020f:tables:w300_o50:table:2",
+        "doc_id": "10K-AMD-8a022dbb020f",
+        "source": "AMD 10-K FY2021",
+        "text": "6, 2020 (In millions) Net revenue: Computing and Graphics | $9,332 | $6,432 Enterprise, Embedded and Semi-Custom | 7,102 | 3,331 Total net revenue | $16,434 | $9,763 Operating income (loss): Computing and Graphics | $2,090 | $1,266 Enterprise, Embedded and",
+        "note": "states revenue FY2021"
+      }
+    ],
+    "no_hop1_answer": "AMD revenue FY2024 = $25.785B; AMD revenue FY2024 = $25.785B. AMD: FY2024 -> FY2024 +0.0%",
+    "single_pass_answer": {
+      "facts": [
+        "AMD FY2024 $25.785B"
+      ]
+    }
+  },
+  {
+    "id": "M02",
+    "question": "What was Broadcom's revenue in the first full quarter after it completed the VMware acquisition?",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "AVGO",
+          "event": "completed the VMware acquisition"
+        }
+      },
+      {
+        "id": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "AVGO",
+          "metric": "revenue",
+          "anchor": "$s1",
+          "unit": "quarter",
+          "offset": 1
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_figures",
+        "args": {
+          "event": "s1",
+          "mode": "single"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "AVGO",
+          "event": "completed the VMware acquisition"
+        },
+        "result": {
+          "date": "2023-11-22",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 1,
+          "votes": {
+            "2023-11": 22,
+            "2023-10": 4
+          }
+        }
+      },
+      {
+        "step": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "AVGO",
+          "metric": "revenue",
+          "anchor": {
+            "date": "2023-11-22",
+            "fiscal_year": 2024,
+            "fiscal_quarter": 1,
+            "votes": {
+              "2023-11": 22,
+              "2023-10": 4
+            },
+            "evidence": [
+              {
+                "chunk_id": "PR-AVGO-66d6e6c6cf70:body:w300_o50:text:0",
+                "doc_id": "PR-AVGO-66d6e6c6cf70",
+                "source": "AVGO other ",
+                "text": "Broadcom Completes Acquisition of VMware SAN JOSE, Calif., November 22, 2023 \u2013 Broadcom Inc.",
+                "note": "event date 2023-11-22 -> FY2024 Q1"
+              }
+            ]
+          },
+          "unit": "quarter",
+          "offset": 1
+        },
+        "result": {
+          "ticker": "AVGO",
+          "metric": "revenue",
+          "period": "FY2024Q2",
+          "value": 12487000000.0,
+          "display": "$12.487B",
+          "source": "XBRL 10-Q filed 2025-06-11"
+        }
+      }
+    ],
+    "answer": "Event dated 2023-11-22 (FY2024 Q1 of the company's fiscal calendar). AVGO revenue FY2024Q2 = $12.487B",
+    "evidence": [
+      {
+        "chunk_id": "PR-AVGO-66d6e6c6cf70:body:w300_o50:text:0",
+        "doc_id": "PR-AVGO-66d6e6c6cf70",
+        "source": "AVGO other ",
+        "text": "Broadcom Completes Acquisition of VMware SAN JOSE, Calif., November 22, 2023 \u2013 Broadcom Inc.",
+        "note": "event date 2023-11-22 -> FY2024 Q1"
+      },
+      {
+        "chunk_id": "PR-AVGO-8d75d139817a:body:w300_o50:text:0",
+        "doc_id": "PR-AVGO-8d75d139817a",
+        "source": "AVGO earnings_release FY2024 Q2",
+        "text": "Broadcom Inc. Announces Second Quarter Fiscal Year 2024 Financial Results and Quarterly Dividend \u2022Revenue of $12,487 million for the second quarter, up 43 percent from the prior year period \u2022GAAP net income of $2,121",
+        "note": "states revenue FY2024Q2"
+      }
+    ],
+    "no_hop1_answer": "AVGO revenue FY2024 = $51.574B",
+    "single_pass_answer": {
+      "facts": [
+        "AVGO FY2024 $51.574B"
+      ]
+    }
+  },
+  {
+    "id": "M03",
+    "question": "Who was Intel's CFO when the Tower Semiconductor deal was terminated?",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "INTC",
+          "event": "the Tower Semiconductor deal was terminated"
+        }
+      },
+      {
+        "id": "s2",
+        "op": "role_at",
+        "args": {
+          "ticker": "INTC",
+          "role": "CFO",
+          "when": "$s1.date"
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_person",
+        "args": {
+          "from": "s2",
+          "role": "CFO",
+          "event": "s1"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "INTC",
+          "event": "the Tower Semiconductor deal was terminated"
+        },
+        "result": {
+          "date": "2023-07-01",
+          "fiscal_year": 2023,
+          "fiscal_quarter": 3,
+          "votes": {
+            "2023-07": 1.5
+          }
+        }
+      },
+      {
+        "step": "s2",
+        "op": "role_at",
+        "args": {
+          "ticker": "INTC",
+          "role": "CFO",
+          "when": "2023-07-01"
+        },
+        "result": {
+          "person": "David Zinsner",
+          "method": "relations near date"
+        }
+      }
+    ],
+    "answer": "David Zinsner was the CFO when the event happened (2023-07-01).",
+    "evidence": [
+      {
+        "chunk_id": "10K-INTC-d0a9ff95136f:7:w300_o50:text:28",
+        "doc_id": "10K-INTC-d0a9ff95136f",
+        "source": "INTC 10-K FY2023",
+        "text": "Also in 2023, we mutually agreed with Tower to terminate the acquisition agreement that was entered into during 2022 and, as a result, we paid a $353 million termination fee to Tower in accordance with the terms of the agreement.",
+        "note": "event date 2023-07-01 -> FY2023 Q3"
+      },
+      {
+        "chunk_id": "PR-INTC-b25f8c5994de:body:w300_o50:text:0",
+        "doc_id": "PR-INTC-b25f8c5994de",
+        "source": "INTC earnings_release FY2023 Q2",
+        "text": "David Zinsner, Intel CFO, said, \u201cStrong execution, including progress towards our $3 billion in cost savings in 2023, contributed to the upside in the quarter.",
+        "note": "CFO named in a document filed 2023-07-27"
+      }
+    ],
+    "no_hop1_answer": "Could not determine the role holder.",
+    "single_pass_answer": {
+      "person": "David Zinsner"
+    }
+  },
+  {
+    "id": "M04",
+    "question": "Did NVIDIA's revenue grow in the fiscal year after the 2022 China export restrictions began?",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "NVDA",
+          "event": "2022 China export restrictions began"
+        }
+      },
+      {
+        "id": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "NVDA",
+          "metric": "revenue",
+          "anchor": "$s1",
+          "unit": "year",
+          "offset": 1
+        }
+      },
+      {
+        "id": "s3",
+        "op": "fact",
+        "args": {
+          "ticker": "NVDA",
+          "metric": "revenue",
+          "anchor": "$s1",
+          "unit": "year",
+          "offset": 0
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_figures",
+        "args": {
+          "event": "s1",
+          "mode": "vs_event_year"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "NVDA",
+          "event": "2022 China export restrictions began"
+        },
+        "result": {
+          "date": "2022-09-15",
+          "fiscal_year": 2023,
+          "fiscal_quarter": 3,
+          "votes": {
+            "2022-09": 3
+          }
+        }
+      },
+      {
+        "step": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "NVDA",
+          "metric": "revenue",
+          "anchor": {
+            "date": "2022-09-15",
+            "fiscal_year": 2023,
+            "fiscal_quarter": 3,
+            "votes": {
+              "2022-09": 3
+            },
+            "evidence": [
+              {
+                "chunk_id": "10K-NVDA-c7d7eba2268e:1A:w300_o50:text:48",
+                "doc_id": "10K-NVDA-c7d7eba2268e",
+                "source": "NVDA 10-K FY2024",
+                "text": "During the third quarter of fiscal year 2023, the USG announced export restrictions and export licensing requirements targeting China\u2019s semiconductor and supercomputing industries.",
+                "note": "event date 2022-09-15 -> FY2023 Q3"
+              }
+            ]
+          },
+          "unit": "year",
+          "offset": 1
+        },
+        "result": {
+          "ticker": "NVDA",
+          "metric": "revenue",
+          "period": "FY2024",
+          "value": 60922000000.0,
+          "display": "$60.922B",
+          "source": "XBRL 10-K filed 2026-02-25"
+        }
+      },
+      {
+        "step": "s3",
+        "op": "fact",
+        "args": {
+          "ticker": "NVDA",
+          "metric": "revenue",
+          "anchor": {
+            "date": "2022-09-15",
+            "fiscal_year": 2023,
+            "fiscal_quarter": 3,
+            "votes": {
+              "2022-09": 3
+            },
+            "evidence": [
+              {
+                "chunk_id": "10K-NVDA-c7d7eba2268e:1A:w300_o50:text:48",
+                "doc_id": "10K-NVDA-c7d7eba2268e",
+                "source": "NVDA 10-K FY2024",
+                "text": "During the third quarter of fiscal year 2023, the USG announced export restrictions and export licensing requirements targeting China\u2019s semiconductor and supercomputing industries.",
+                "note": "event date 2022-09-15 -> FY2023 Q3"
+              }
+            ]
+          },
+          "unit": "year",
+          "offset": 0
+        },
+        "result": {
+          "ticker": "NVDA",
+          "metric": "revenue",
+          "period": "FY2023",
+          "value": 26974000000.0,
+          "display": "$26.974B",
+          "source": "XBRL 10-K filed 2025-02-26"
+        }
+      }
+    ],
+    "answer": "Event dated 2022-09-15 (FY2023 Q3 of the company's fiscal calendar). NVDA revenue FY2024 = $60.922B; NVDA revenue FY2023 = $26.974B. NVDA: FY2023 -> FY2024 +125.9%",
+    "evidence": [
+      {
+        "chunk_id": "10K-NVDA-c7d7eba2268e:1A:w300_o50:text:48",
+        "doc_id": "10K-NVDA-c7d7eba2268e",
+        "source": "NVDA 10-K FY2024",
+        "text": "During the third quarter of fiscal year 2023, the USG announced export restrictions and export licensing requirements targeting China\u2019s semiconductor and supercomputing industries.",
+        "note": "event date 2022-09-15 -> FY2023 Q3"
+      },
+      {
+        "chunk_id": "10K-NVDA-c7d7eba2268e:tables:w300_o50:table:1",
+        "doc_id": "10K-NVDA-c7d7eba2268e",
+        "source": "NVDA 10-K FY2024",
+        "text": "0 | $136.15 | $194.20 | $218.68 | $185.67 | $268.13 Year Ended Jan 28, 2024 | Jan 29, 2023 | Change ($ in millions, except per share data) Revenue | $60,922 | $26,974 | Up 126% Gross margin | 72.7% | 56.9% | Up 15.8 pts Operating expenses | $11,329 | $11,1",
+        "note": "states revenue FY2024"
+      },
+      {
+        "chunk_id": "10K-NVDA-6ae1eb4b66bc:tables:w300_o50:table:1",
+        "doc_id": "10K-NVDA-6ae1eb4b66bc",
+        "source": "NVDA 10-K FY2023",
+        "text": ".69 | $133.01 | $189.72 | $213.63 | $181.38 Year Ended January 29, 2023 | January 30, 2022 | Change ($ in millions, except per share data) Revenue | $26,974 | $26,914 | \u2014% Gross margin | 56.9% | 64.9% | Down 8.0 pts Operating expenses | $11,132 | $7,434 |",
+        "note": "states revenue FY2023"
+      }
+    ],
+    "no_hop1_answer": "NVDA revenue FY2024 = $60.922B; NVDA revenue FY2024 = $60.922B. NVDA: FY2024 -> FY2024 +0.0%",
+    "single_pass_answer": {
+      "facts": [
+        "NVDA FY2022 $26.914B"
+      ]
+    }
+  },
+  {
+    "id": "M05",
+    "question": "What did Micron's CEO say about AI demand in fiscal 2024?",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "role_in",
+        "args": {
+          "ticker": "MU",
+          "role": "CEO",
+          "fiscal_year": 2024
+        }
+      },
+      {
+        "id": "s2",
+        "op": "passages",
+        "args": {
+          "query": "$s1.person AI demand",
+          "ticker": "MU",
+          "fiscal_year": 2024,
+          "must": "$s1.surname"
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_quotes",
+        "args": {
+          "from": "s2",
+          "person": "s1"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "role_in",
+        "args": {
+          "ticker": "MU",
+          "role": "CEO",
+          "fiscal_year": 2024
+        },
+        "result": {
+          "person": "Sanjay Mehrotra",
+          "method": "holds_role relations in FY2024"
+        }
+      },
+      {
+        "step": "s2",
+        "op": "passages",
+        "args": {
+          "query": "Sanjay Mehrotra AI demand",
+          "ticker": "MU",
+          "fiscal_year": 2024,
+          "must": "Mehrotra"
+        },
+        "result": {
+          "query": "Sanjay Mehrotra AI demand",
+          "n": 3
+        }
+      }
+    ],
+    "answer": "Sanjay Mehrotra (holds_role relations in FY2024); 3 statements found, e.g.: \"ron to drive 17% sequential revenue growth, exceeding our guidance range in fiscal Q3,\u201d said Sanjay Mehrotra, President and CEO of Micron Technology. \u201cWe are gaining share in high-margin products like High Bandwidth Memory (HBM), and our data center \"",
+    "evidence": [
+      {
+        "chunk_id": "10K-MU-04afa1bca833:16:w300_o50:text:0",
+        "doc_id": "10K-MU-04afa1bca833",
+        "source": "MU 10-K FY2024",
+        "text": "(Sanjay Mehrotra) Chief Executive Officer and",
+        "note": ""
+      },
+      {
+        "chunk_id": "PR-MU-f0c33adcd715:body:w300_o50:text:0",
+        "doc_id": "PR-MU-f0c33adcd715",
+        "source": "MU earnings_release FY2024 Q3",
+        "text": "ron to drive 17% sequential revenue growth, exceeding our guidance range in fiscal Q3,\u201d said Sanjay Mehrotra, President and CEO of Micron Technology. \u201cWe are gaining share in high-margin products like High Bandwidth Memory (HBM), and our data center SSD revenue hit a record high, demonstrating the strength of our AI product portfolio across DRAM and NAND. We are excited about the expanding AI-driv",
+        "note": "sub-query: Sanjay Mehrotra AI demand"
+      },
+      {
+        "chunk_id": "10K-MU-04afa1bca833:9B:w300_o50:text:0",
+        "doc_id": "10K-MU-04afa1bca833",
+        "source": "MU 10-K FY2024",
+        "text": "or earlier if all transactions under the trading arrangement are completed. On August 8, 2024, the Mehrotra Family Trust, a trust for which Sanjay Mehrotra, our President, Chief Executive Officer and Director, serves as trustee, adopted a Rule 10b5-1 trading arrangement providing for the sale of an aggregate of up to 200,000 shares of our common stock acquired by Mr. Mehrotra upon the vesting of",
+        "note": "sub-query: Sanjay Mehrotra AI demand"
+      },
+      {
+        "chunk_id": "10K-MU-04afa1bca833:16:w300_o50:text:0",
+        "doc_id": "10K-MU-04afa1bca833",
+        "source": "MU 10-K FY2024",
+        "text": "of the Registrant and in the capacities and on the dates indicated. Signature Title Date /s/ Sanjay Mehrotra President and October 4, 2024 (Sanjay Mehrotra) Chief Executive Officer and Director (Principal Executive Officer) /s/ Mark Murphy Executive Vice President and October 4, 2024 (Mark Murphy) Chief Financial Officer (Principal Financial Officer) /s/ Scott Allen Corporate Vice President and Oc",
+        "note": "sub-query: Sanjay Mehrotra AI demand"
+      }
+    ],
+    "no_hop1_answer": "No statement found.",
+    "single_pass_answer": {
+      "person": "Sanjay Mehrotra"
+    }
+  },
+  {
+    "id": "M06",
+    "question": "How did Intel's revenue in the year it announced IDM 2.0 compare with its 2023 revenue?",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "INTC",
+          "event": "announced IDM 2.0"
+        }
+      },
+      {
+        "id": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "INTC",
+          "metric": "revenue",
+          "anchor": "$s1",
+          "unit": "year",
+          "offset": 0
+        }
+      },
+      {
+        "id": "s3",
+        "op": "fact",
+        "args": {
+          "ticker": "INTC",
+          "metric": "revenue",
+          "year": 2023
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_figures",
+        "args": {
+          "event": "s1",
+          "mode": "single"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "INTC",
+          "event": "announced IDM 2.0"
+        },
+        "result": {
+          "date": "2021-03-23",
+          "fiscal_year": 2021,
+          "fiscal_quarter": 1,
+          "votes": {
+            "2021-03": 3
+          }
+        }
+      },
+      {
+        "step": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "INTC",
+          "metric": "revenue",
+          "anchor": {
+            "date": "2021-03-23",
+            "fiscal_year": 2021,
+            "fiscal_quarter": 1,
+            "votes": {
+              "2021-03": 3
+            },
+            "evidence": [
+              {
+                "chunk_id": "10K-INTC-5f0e4b52f86f:1:w300_o50:text:1",
+                "doc_id": "10K-INTC-5f0e4b52f86f",
+                "source": "INTC 10-K FY2021",
+                "text": "IDM 2.0 On March 23, 2021, we announced our \"IDM 2.0\" strategy, the next evolution of our IDM model.",
+                "note": "event date 2021-03-23 -> FY2021 Q1"
+              }
+            ]
+          },
+          "unit": "year",
+          "offset": 0
+        },
+        "result": {
+          "ticker": "INTC",
+          "metric": "revenue",
+          "period": "FY2021",
+          "value": 79024000000.0,
+          "display": "$79.024B",
+          "source": "XBRL 10-K filed 2024-01-26"
+        }
+      },
+      {
+        "step": "s3",
+        "op": "fact",
+        "args": {
+          "ticker": "INTC",
+          "metric": "revenue",
+          "year": 2023
+        },
+        "result": {
+          "ticker": "INTC",
+          "metric": "revenue",
+          "period": "FY2023",
+          "value": 54228000000.0,
+          "display": "$54.228B",
+          "source": "XBRL 10-K filed 2026-01-23"
+        }
+      }
+    ],
+    "answer": "Event dated 2021-03-23 (FY2021 Q1 of the company's fiscal calendar). INTC revenue FY2021 = $79.024B; INTC revenue FY2023 = $54.228B. INTC: FY2021 -> FY2023 -31.4%",
+    "evidence": [
+      {
+        "chunk_id": "10K-INTC-5f0e4b52f86f:1:w300_o50:text:1",
+        "doc_id": "10K-INTC-5f0e4b52f86f",
+        "source": "INTC 10-K FY2021",
+        "text": "IDM 2.0 On March 23, 2021, we announced our \"IDM 2.0\" strategy, the next evolution of our IDM model.",
+        "note": "event date 2021-03-23 -> FY2021 Q1"
+      },
+      {
+        "chunk_id": "10K-INTC-5f0e4b52f86f:tables:w300_o50:table:0",
+        "doc_id": "10K-INTC-5f0e4b52f86f",
+        "source": "INTC 10-K FY2021",
+        "text": "idated Financial Statements | 77 Key Terms | 111 Controls and Procedures | 114 Exhibits | 115 Form 10-K Cross-Reference Index | 120 Total revenue of $79.0 billion was up year over year, with CCG revenue up 1% and DCG revenue down 1%, both amid the effects of ind",
+        "note": "states revenue FY2021"
+      },
+      {
+        "chunk_id": "10K-INTC-d0a9ff95136f:tables:w300_o50:table:12",
+        "doc_id": "10K-INTC-d0a9ff95136f",
+        "source": "INTC 10-K FY2023",
+        "text": "ber 30, 2023 | December 31, 2022 | December 25, 2021 Amount | % of Net Revenue | Amount | % of Net Revenue | Amount | % of Net Revenue Net revenue | $54,228 | 100.0% | $63,054 | 100.0% | $79,024 | 100.0% Cost of sales | 32,517 | 60.0% | 36,188 | 57.4% | 35",
+        "note": "states revenue FY2023"
+      }
+    ],
+    "no_hop1_answer": "INTC revenue FY2024 = $53.101B; INTC revenue FY2023 = $54.228B. INTC: FY2023 -> FY2024 -2.1%",
+    "single_pass_answer": {
+      "facts": [
+        "INTC FY2023 $54.228B"
+      ]
+    }
+  },
+  {
+    "id": "H01",
+    "question": "Who was AMD's CFO when the Xilinx acquisition closed?",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "AMD",
+          "event": "the Xilinx acquisition closed"
+        }
+      },
+      {
+        "id": "s2",
+        "op": "role_at",
+        "args": {
+          "ticker": "AMD",
+          "role": "CFO",
+          "when": "$s1.date"
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_person",
+        "args": {
+          "from": "s2",
+          "role": "CFO",
+          "event": "s1"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "AMD",
+          "event": "the Xilinx acquisition closed"
+        },
+        "result": {
+          "date": "2022-02-14",
+          "fiscal_year": 2022,
+          "fiscal_quarter": 1,
+          "votes": {
+            "2022-02": 14
+          }
+        }
+      },
+      {
+        "step": "s2",
+        "op": "role_at",
+        "args": {
+          "ticker": "AMD",
+          "role": "CFO",
+          "when": "2022-02-14"
+        },
+        "result": {
+          "person": "Kumar Executive",
+          "method": "relations near date"
+        }
+      }
+    ],
+    "answer": "Kumar Executive was the CFO when the event happened (2022-02-14).",
+    "evidence": [
+      {
+        "chunk_id": "PR-AMD-52268dacf43b:body:w300_o50:text:0",
+        "doc_id": "PR-AMD-52268dacf43b",
+        "source": "AMD earnings_release FY2022 Q1",
+        "text": "First quarter 2022 results include partial quarter financial results from the recently completed acquisition of Xilinx which closed February 14, 2022.",
+        "note": "event date 2022-02-14 -> FY2022 Q1"
+      },
+      {
+        "chunk_id": "10K-AMD-8a022dbb020f:16:w300_o50:text:0",
+        "doc_id": "10K-AMD-8a022dbb020f",
+        "source": "AMD 10-K FY2021",
+        "text": "Devinder Kumar Executive Vice President, Chief Financial Officer and Treasurer",
+        "note": "CFO named in a document filed 2022-02-03"
+      }
+    ],
+    "no_hop1_answer": "Could not determine the role holder.",
+    "single_pass_answer": {
+      "person": "Jean Hu"
+    }
+  },
+  {
+    "id": "H02",
+    "question": "Who was Intel's CEO when Intel announced IDM 2.0?",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "INTC",
+          "event": "Intel announced IDM 2.0"
+        }
+      },
+      {
+        "id": "s2",
+        "op": "role_at",
+        "args": {
+          "ticker": "INTC",
+          "role": "CEO",
+          "when": "$s1.date"
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_person",
+        "args": {
+          "from": "s2",
+          "role": "CEO",
+          "event": "s1"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "INTC",
+          "event": "Intel announced IDM 2.0"
+        },
+        "result": {
+          "date": "2021-03-23",
+          "fiscal_year": 2021,
+          "fiscal_quarter": 1,
+          "votes": {
+            "2021-03": 3
+          }
+        }
+      },
+      {
+        "step": "s2",
+        "op": "role_at",
+        "args": {
+          "ticker": "INTC",
+          "role": "CEO",
+          "when": "2021-03-23"
+        },
+        "result": {
+          "person": "Pat Gelsinger",
+          "method": "relations near date"
+        }
+      }
+    ],
+    "answer": "Pat Gelsinger was the CEO when the event happened (2021-03-23).",
+    "evidence": [
+      {
+        "chunk_id": "10K-INTC-5f0e4b52f86f:1:w300_o50:text:1",
+        "doc_id": "10K-INTC-5f0e4b52f86f",
+        "source": "INTC 10-K FY2021",
+        "text": "IDM 2.0 On March 23, 2021, we announced our \"IDM 2.0\" strategy, the next evolution of our IDM model.",
+        "note": "event date 2021-03-23 -> FY2021 Q1"
+      },
+      {
+        "chunk_id": "PR-INTC-65b78603b36d:body:w300_o50:text:0",
+        "doc_id": "PR-INTC-65b78603b36d",
+        "source": "INTC other FY2021 Q2",
+        "text": "CEO Pat Gelsinger Announces \u0091IDM 2.0\u0092 Strategy",
+        "note": "CEO named in a document filed 2021-03-23"
+      }
+    ],
+    "no_hop1_answer": "Could not determine the role holder.",
+    "single_pass_answer": {
+      "person": "Pat Gelsinger"
+    }
+  },
+  {
+    "id": "H03",
+    "question": "What was NVIDIA's revenue in the quarter it terminated the Arm acquisition?",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "NVDA",
+          "event": "terminated the Arm acquisition"
+        }
+      },
+      {
+        "id": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "NVDA",
+          "metric": "revenue",
+          "anchor": "$s1",
+          "unit": "quarter",
+          "offset": 0
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_figures",
+        "args": {
+          "event": "s1",
+          "mode": "single"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "NVDA",
+          "event": "terminated the Arm acquisition"
+        },
+        "result": {
+          "date": "2022-02-08",
+          "fiscal_year": 2023,
+          "fiscal_quarter": 1,
+          "votes": {
+            "2022-02": 17,
+            "2024-03": 2,
+            "2024-07": 2
+          }
+        }
+      },
+      {
+        "step": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "NVDA",
+          "metric": "revenue",
+          "anchor": {
+            "date": "2022-02-08",
+            "fiscal_year": 2023,
+            "fiscal_quarter": 1,
+            "votes": {
+              "2022-02": 17,
+              "2024-03": 2,
+              "2024-07": 2
+            },
+            "evidence": [
+              {
+                "chunk_id": "PR-NVDA-9b431b72fa36:body:w300_o50:text:5",
+                "doc_id": "PR-NVDA-9b431b72fa36",
+                "source": "NVDA cfo_commentary FY2022 Q4",
+                "text": "Termination of the Arm Share Purchase Agreement On February 8, 2022, NVIDIA and SoftBank Group Corp.",
+                "note": "event date 2022-02-08 -> FY2023 Q1"
+              }
+            ]
+          },
+          "unit": "quarter",
+          "offset": 0
+        },
+        "result": {
+          "ticker": "NVDA",
+          "metric": "revenue",
+          "period": "FY2023Q1",
+          "value": 8288000000.0,
+          "display": "$8.288B",
+          "source": "XBRL 10-Q filed 2023-05-26"
+        }
+      }
+    ],
+    "answer": "Event dated 2022-02-08 (FY2023 Q1 of the company's fiscal calendar). NVDA revenue FY2023Q1 = $8.288B",
+    "evidence": [
+      {
+        "chunk_id": "PR-NVDA-9b431b72fa36:body:w300_o50:text:5",
+        "doc_id": "PR-NVDA-9b431b72fa36",
+        "source": "NVDA cfo_commentary FY2022 Q4",
+        "text": "Termination of the Arm Share Purchase Agreement On February 8, 2022, NVIDIA and SoftBank Group Corp.",
+        "note": "event date 2022-02-08 -> FY2023 Q1"
+      },
+      {
+        "chunk_id": "PR-NVDA-95658e97077e:body:w300_o50:text:0",
+        "doc_id": "PR-NVDA-95658e97077e",
+        "source": "NVDA earnings_release FY2023 Q1",
+        "text": "Q1FY23 PRESS RELEASE FOR IMMEDIATE RELEASE: NVIDIA Announces Financial Results for First Quarter Fiscal 2023 \u2022Record quarterly revenue of $8.29 billion, up 46% from a year ago \u2022Record quarterly revenue for Data Center and Gaming SANTA CLARA, Calif.-Ma",
+        "note": "states revenue FY2023Q1"
+      }
+    ],
+    "no_hop1_answer": "NVDA revenue FY2024 = $60.922B",
+    "single_pass_answer": {
+      "facts": [
+        "NVDA FY2024 $60.922B"
+      ]
+    }
+  },
+  {
+    "id": "H04",
+    "question": "What was Broadcom's revenue in the fiscal year it completed the VMware acquisition?",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "AVGO",
+          "event": "completed the VMware acquisition"
+        }
+      },
+      {
+        "id": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "AVGO",
+          "metric": "revenue",
+          "anchor": "$s1",
+          "unit": "year",
+          "offset": 0
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_figures",
+        "args": {
+          "event": "s1",
+          "mode": "single"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "AVGO",
+          "event": "completed the VMware acquisition"
+        },
+        "result": {
+          "date": "2023-11-22",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 1,
+          "votes": {
+            "2023-11": 22,
+            "2023-10": 4
+          }
+        }
+      },
+      {
+        "step": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "AVGO",
+          "metric": "revenue",
+          "anchor": {
+            "date": "2023-11-22",
+            "fiscal_year": 2024,
+            "fiscal_quarter": 1,
+            "votes": {
+              "2023-11": 22,
+              "2023-10": 4
+            },
+            "evidence": [
+              {
+                "chunk_id": "PR-AVGO-66d6e6c6cf70:body:w300_o50:text:0",
+                "doc_id": "PR-AVGO-66d6e6c6cf70",
+                "source": "AVGO other ",
+                "text": "Broadcom Completes Acquisition of VMware SAN JOSE, Calif., November 22, 2023 \u2013 Broadcom Inc.",
+                "note": "event date 2023-11-22 -> FY2024 Q1"
+              }
+            ]
+          },
+          "unit": "year",
+          "offset": 0
+        },
+        "result": {
+          "ticker": "AVGO",
+          "metric": "revenue",
+          "period": "FY2024",
+          "value": 51574000000.0,
+          "display": "$51.574B",
+          "source": "XBRL 10-K filed 2025-12-18"
+        }
+      }
+    ],
+    "answer": "Event dated 2023-11-22 (FY2024 Q1 of the company's fiscal calendar). AVGO revenue FY2024 = $51.574B",
+    "evidence": [
+      {
+        "chunk_id": "PR-AVGO-66d6e6c6cf70:body:w300_o50:text:0",
+        "doc_id": "PR-AVGO-66d6e6c6cf70",
+        "source": "AVGO other ",
+        "text": "Broadcom Completes Acquisition of VMware SAN JOSE, Calif., November 22, 2023 \u2013 Broadcom Inc.",
+        "note": "event date 2023-11-22 -> FY2024 Q1"
+      },
+      {
+        "chunk_id": "10K-AVGO-34837ec73503:tables:w300_o50:table:2",
+        "doc_id": "10K-AVGO-34837ec73503",
+        "source": "AVGO 10-K FY2024",
+        "text": "s of Operations Data: Net revenue: Products | $30,359 | $27,891 | 59% | 78% Subscriptions and services | 21,215 | 7,928 | 41 | 22 Total net revenue | 51,574 | 35,819 | 100 | 100 Cost of revenue: Cost of products sold | 9,797 | 8,636 | 19 | 24 Cost of subsc",
+        "note": "states revenue FY2024"
+      }
+    ],
+    "no_hop1_answer": "AVGO revenue FY2024 = $51.574B",
+    "single_pass_answer": {
+      "facts": [
+        "AVGO FY2024 $51.574B"
+      ]
+    }
+  },
+  {
+    "id": "H05",
+    "question": "What was Qualcomm's net income in the fiscal year it completed the Veoneer acquisition?",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "QCOM",
+          "event": "completed the Veoneer acquisition"
+        }
+      },
+      {
+        "id": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "QCOM",
+          "metric": "net_income",
+          "anchor": "$s1",
+          "unit": "year",
+          "offset": 0
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_figures",
+        "args": {
+          "event": "s1",
+          "mode": "single"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "QCOM",
+          "event": "completed the Veoneer acquisition"
+        },
+        "result": {
+          "date": "2022-04-04",
+          "fiscal_year": 2022,
+          "fiscal_quarter": 3,
+          "votes": {
+            "2022-04": 4,
+            "2023-06": 4,
+            "2024-03": 4
+          }
+        }
+      },
+      {
+        "step": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "QCOM",
+          "metric": "net_income",
+          "anchor": {
+            "date": "2022-04-04",
+            "fiscal_year": 2022,
+            "fiscal_quarter": 3,
+            "votes": {
+              "2022-04": 4,
+              "2023-06": 4,
+              "2024-03": 4
+            },
+            "evidence": [
+              {
+                "chunk_id": "10K-QCOM-6203245725b0:16:w300_o50:text:75",
+                "doc_id": "10K-QCOM-6203245725b0",
+                "source": "QCOM 10-K FY2021",
+                "text": "number of conditions, including receipt of United States and other regulatory approvals and the approval of Veoneer\u2019s shareholders, and is not required to be completed by Qualcomm and SSW Partners prior to April 4, 2022.",
+                "note": "event date 2022-04-04 -> FY2022 Q3"
+              }
+            ]
+          },
+          "unit": "year",
+          "offset": 0
+        },
+        "result": {
+          "ticker": "QCOM",
+          "metric": "net_income",
+          "period": "FY2022",
+          "value": 12936000000.0,
+          "display": "$12.936B",
+          "source": "XBRL 10-K filed 2024-11-06"
+        }
+      }
+    ],
+    "answer": "Event dated 2022-04-04 (FY2022 Q3 of the company's fiscal calendar). QCOM net_income FY2022 = $12.936B",
+    "evidence": [
+      {
+        "chunk_id": "10K-QCOM-6203245725b0:16:w300_o50:text:75",
+        "doc_id": "10K-QCOM-6203245725b0",
+        "source": "QCOM 10-K FY2021",
+        "text": "number of conditions, including receipt of United States and other regulatory approvals and the approval of Veoneer\u2019s shareholders, and is not required to be completed by Qualcomm and SSW Partners prior to April 4, 2022.",
+        "note": "event date 2022-04-04 -> FY2022 Q3"
+      },
+      {
+        "chunk_id": "10K-QCOM-90bed8889b45:tables:w300_o50:table:12",
+        "doc_id": "10K-QCOM-90bed8889b45",
+        "source": "QCOM 10-K FY2022",
+        "text": "521 ) Income from continuing operations | 12,986 | 9,043 | 5,198 Discontinued operations, net of income taxes (Note 9) | ( 50 ) | \u2014 | \u2014 Net income | $12,936 | $9,043 | $5,198 Basic earnings (loss) per share: Continuing operations | $11.56 | $7.99 | $4.58 D",
+        "note": "states net_income FY2022"
+      }
+    ],
+    "no_hop1_answer": "QCOM net_income FY2024 = $10.142B",
+    "single_pass_answer": {
+      "facts": [
+        "QCOM FY2024 $10.142B"
+      ]
+    }
+  },
+  {
+    "id": "H06",
+    "question": "What was Intel's operating income in the year the Tower Semiconductor deal was terminated?",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "INTC",
+          "event": "the Tower Semiconductor deal was terminated"
+        }
+      },
+      {
+        "id": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "INTC",
+          "metric": "operating_income",
+          "anchor": "$s1",
+          "unit": "year",
+          "offset": 0
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_figures",
+        "args": {
+          "event": "s1",
+          "mode": "single"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "INTC",
+          "event": "the Tower Semiconductor deal was terminated"
+        },
+        "result": {
+          "date": "2023-07-01",
+          "fiscal_year": 2023,
+          "fiscal_quarter": 3,
+          "votes": {
+            "2023-07": 1.5
+          }
+        }
+      },
+      {
+        "step": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "INTC",
+          "metric": "operating_income",
+          "anchor": {
+            "date": "2023-07-01",
+            "fiscal_year": 2023,
+            "fiscal_quarter": 3,
+            "votes": {
+              "2023-07": 1.5
+            },
+            "evidence": [
+              {
+                "chunk_id": "10K-INTC-d0a9ff95136f:7:w300_o50:text:28",
+                "doc_id": "10K-INTC-d0a9ff95136f",
+                "source": "INTC 10-K FY2023",
+                "text": "Also in 2023, we mutually agreed with Tower to terminate the acquisition agreement that was entered into during 2022 and, as a result, we paid a $353 million termination fee to Tower in accordance with the terms of the agreement.",
+                "note": "event date 2023-07-01 -> FY2023 Q3"
+              }
+            ]
+          },
+          "unit": "year",
+          "offset": 0
+        },
+        "result": {
+          "ticker": "INTC",
+          "metric": "operating_income",
+          "period": "FY2023",
+          "value": 93000000.0,
+          "display": "$93M",
+          "source": "XBRL 10-K filed 2026-01-23"
+        }
+      }
+    ],
+    "answer": "Event dated 2023-07-01 (FY2023 Q3 of the company's fiscal calendar). INTC operating_income FY2023 = $93M",
+    "evidence": [
+      {
+        "chunk_id": "10K-INTC-d0a9ff95136f:7:w300_o50:text:28",
+        "doc_id": "10K-INTC-d0a9ff95136f",
+        "source": "INTC 10-K FY2023",
+        "text": "Also in 2023, we mutually agreed with Tower to terminate the acquisition agreement that was entered into during 2022 and, as a result, we paid a $353 million termination fee to Tower in accordance with the terms of the agreement.",
+        "note": "event date 2023-07-01 -> FY2023 Q3"
+      }
+    ],
+    "no_hop1_answer": "INTC operating_income FY2024 = $-11.678B",
+    "single_pass_answer": {
+      "facts": [
+        "INTC FY2024 $-11.678B"
+      ]
+    }
+  },
+  {
+    "id": "H07",
+    "question": "Compare Intel's and AMD's revenue in the year AMD completed the Xilinx acquisition",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "AMD",
+          "event": "AMD completed the Xilinx acquisition"
+        }
+      },
+      {
+        "id": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "INTC",
+          "metric": "revenue",
+          "anchor": "$s1",
+          "unit": "year",
+          "offset": 0
+        }
+      },
+      {
+        "id": "s3",
+        "op": "fact",
+        "args": {
+          "ticker": "AMD",
+          "metric": "revenue",
+          "anchor": "$s1",
+          "unit": "year",
+          "offset": 0
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_figures",
+        "args": {
+          "event": "s1",
+          "mode": "single"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "AMD",
+          "event": "AMD completed the Xilinx acquisition"
+        },
+        "result": {
+          "date": "2022-02-14",
+          "fiscal_year": 2022,
+          "fiscal_quarter": 1,
+          "votes": {
+            "2022-02": 17
+          }
+        }
+      },
+      {
+        "step": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "INTC",
+          "metric": "revenue",
+          "anchor": {
+            "date": "2022-02-14",
+            "fiscal_year": 2022,
+            "fiscal_quarter": 1,
+            "votes": {
+              "2022-02": 17
+            },
+            "evidence": [
+              {
+                "chunk_id": "10K-AMD-b532bda5075b:8:w300_o50:text:21",
+                "doc_id": "10K-AMD-b532bda5075b",
+                "source": "AMD 10-K FY2024",
+                "text": "Xilinx Acquisition On February 14, 2022 (Xilinx Acquisition Date), the Company completed the acquisition of all issued and outstanding shares of Xilinx, a leading provider of adaptive computing solutions, for a total purchase consideration of $48.8 billion ($46.4 billion, net of cash acquired of $2.4 billion).",
+                "note": "event date 2022-02-14 -> FY2022 Q1"
+              }
+            ]
+          },
+          "unit": "year",
+          "offset": 0
+        },
+        "result": {
+          "ticker": "INTC",
+          "metric": "revenue",
+          "period": "FY2022",
+          "value": 63054000000.0,
+          "display": "$63.054B",
+          "source": "XBRL 10-K filed 2025-01-31"
+        }
+      },
+      {
+        "step": "s3",
+        "op": "fact",
+        "args": {
+          "ticker": "AMD",
+          "metric": "revenue",
+          "anchor": {
+            "date": "2022-02-14",
+            "fiscal_year": 2022,
+            "fiscal_quarter": 1,
+            "votes": {
+              "2022-02": 17
+            },
+            "evidence": [
+              {
+                "chunk_id": "10K-AMD-b532bda5075b:8:w300_o50:text:21",
+                "doc_id": "10K-AMD-b532bda5075b",
+                "source": "AMD 10-K FY2024",
+                "text": "Xilinx Acquisition On February 14, 2022 (Xilinx Acquisition Date), the Company completed the acquisition of all issued and outstanding shares of Xilinx, a leading provider of adaptive computing solutions, for a total purchase consideration of $48.8 billion ($46.4 billion, net of cash acquired of $2.4 billion).",
+                "note": "event date 2022-02-14 -> FY2022 Q1"
+              }
+            ]
+          },
+          "unit": "year",
+          "offset": 0
+        },
+        "result": {
+          "ticker": "AMD",
+          "metric": "revenue",
+          "period": "FY2022",
+          "value": 23601000000.0,
+          "display": "$23.601B",
+          "source": "XBRL 10-K filed 2025-02-05"
+        }
+      }
+    ],
+    "answer": "Event dated 2022-02-14 (FY2022 Q1 of the company's fiscal calendar). INTC revenue FY2022 = $63.054B; AMD revenue FY2022 = $23.601B. Highest: INTC",
+    "evidence": [
+      {
+        "chunk_id": "10K-AMD-b532bda5075b:8:w300_o50:text:21",
+        "doc_id": "10K-AMD-b532bda5075b",
+        "source": "AMD 10-K FY2024",
+        "text": "Xilinx Acquisition On February 14, 2022 (Xilinx Acquisition Date), the Company completed the acquisition of all issued and outstanding shares of Xilinx, a leading provider of adaptive computing solutions, for a total purchase consideration of $48.8 billion ($46.4 billion, net of cash acquired of $2.4 billion).",
+        "note": "event date 2022-02-14 -> FY2022 Q1"
+      },
+      {
+        "chunk_id": "10K-INTC-cf91ff60eeab:tables:w300_o50:table:10",
+        "doc_id": "10K-INTC-cf91ff60eeab",
+        "source": "INTC 10-K FY2022",
+        "text": "ber 31, 2022 | December 25, 2021 | December 26, 2020 Amount | % of Net Revenue | Amount | % of Net Revenue | Amount | % of Net Revenue Net revenue | $63,054 | 100.0% | $79,024 | 100.0% | $77,867 | 100.0% Cost of sales | 36,188 | 57.4% | 35,209 | 44.6% | 34",
+        "note": "states revenue FY2022"
+      },
+      {
+        "chunk_id": "10K-AMD-8f59f82f45d8:tables:w300_o50:table:2",
+        "doc_id": "10K-AMD-8f59f82f45d8",
+        "source": "AMD 10-K FY2022",
+        "text": "21 (In millions) Net revenue: Data Center | $6,043 | $3,694 Client | 6,201 | 6,887 Gaming | 6,805 | 5,607 Embedded | 4,552 | 246 Total net revenue | $23,601 | $16,434 Operating income (loss): Data Center | $1,848 | $991 Client | 1,190 | 2,088 Gaming | 953",
+        "note": "states revenue FY2022"
+      }
+    ],
+    "no_hop1_answer": "INTC revenue FY2024 = $53.101B; AMD revenue FY2024 = $25.785B. Highest: INTC",
+    "single_pass_answer": {
+      "facts": [
+        "INTC FY2024 $53.101B",
+        "AMD FY2024 $25.785B"
+      ]
+    }
+  },
+  {
+    "id": "H08",
+    "question": "What did NVIDIA's CFO say about data center demand in fiscal 2024?",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "role_in",
+        "args": {
+          "ticker": "NVDA",
+          "role": "CFO",
+          "fiscal_year": 2024
+        }
+      },
+      {
+        "id": "s2",
+        "op": "passages",
+        "args": {
+          "query": "$s1.person data center demand",
+          "ticker": "NVDA",
+          "fiscal_year": 2024,
+          "must": "$s1.surname"
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_quotes",
+        "args": {
+          "from": "s2",
+          "person": "s1"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "role_in",
+        "args": {
+          "ticker": "NVDA",
+          "role": "CFO",
+          "fiscal_year": 2024
+        },
+        "result": {}
+      },
+      {
+        "step": "s2",
+        "op": "passages",
+        "args": {
+          "query": "None data center demand",
+          "ticker": "NVDA",
+          "fiscal_year": 2024,
+          "must": null
+        },
+        "result": {}
+      }
+    ],
+    "answer": "No statement found.",
+    "evidence": [],
+    "no_hop1_answer": "No statement found.",
+    "single_pass_answer": {
+      "person": "Colette Kress"
+    }
+  },
+  {
+    "id": "H09",
+    "question": "How did Micron's net income change in the fiscal year after the China CAC decision?",
+    "plan": [
+      {
+        "id": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "MU",
+          "event": "China CAC decision"
+        }
+      },
+      {
+        "id": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "MU",
+          "metric": "net_income",
+          "anchor": "$s1",
+          "unit": "year",
+          "offset": 1
+        }
+      },
+      {
+        "id": "s3",
+        "op": "fact",
+        "args": {
+          "ticker": "MU",
+          "metric": "net_income",
+          "anchor": "$s1",
+          "unit": "year",
+          "offset": 0
+        }
+      },
+      {
+        "id": "answer",
+        "op": "answer_figures",
+        "args": {
+          "event": "s1",
+          "mode": "vs_event_year"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": "s1",
+        "op": "event_date",
+        "args": {
+          "ticker": "MU",
+          "event": "China CAC decision"
+        },
+        "result": {
+          "date": "2023-03-31",
+          "fiscal_year": 2023,
+          "fiscal_quarter": 3,
+          "votes": {
+            "2023-03": 2
+          }
+        }
+      },
+      {
+        "step": "s2",
+        "op": "fact",
+        "args": {
+          "ticker": "MU",
+          "metric": "net_income",
+          "anchor": {
+            "date": "2023-03-31",
+            "fiscal_year": 2023,
+            "fiscal_quarter": 3,
+            "votes": {
+              "2023-03": 2
+            },
+            "evidence": [
+              {
+                "chunk_id": "10K-MU-5d4440b6b98a:7:w300_o50:text:1",
+                "doc_id": "10K-MU-5d4440b6b98a",
+                "source": "MU 10-K FY2023",
+                "text": "Impact of China Cyberspace Administration Decision On March 31, 2023, China\u2019s Cyberspace Administration (the \u201cCAC\u201d) notified us that it was conducting a cybersecurity review of our products sold in China.",
+                "note": "event date 2023-03-31 -> FY2023 Q3"
+              }
+            ]
+          },
+          "unit": "year",
+          "offset": 1
+        },
+        "result": {
+          "ticker": "MU",
+          "metric": "net_income",
+          "period": "FY2024",
+          "value": 778000000.0,
+          "display": "$778M",
+          "source": "XBRL 10-K filed 2026-10-09"
+        }
+      },
+      {
+        "step": "s3",
+        "op": "fact",
+        "args": {
+          "ticker": "MU",
+          "metric": "net_income",
+          "anchor": {
+            "date": "2023-03-31",
+            "fiscal_year": 2023,
+            "fiscal_quarter": 3,
+            "votes": {
+              "2023-03": 2
+            },
+            "evidence": [
+              {
+                "chunk_id": "10K-MU-5d4440b6b98a:7:w300_o50:text:1",
+                "doc_id": "10K-MU-5d4440b6b98a",
+                "source": "MU 10-K FY2023",
+                "text": "Impact of China Cyberspace Administration Decision On March 31, 2023, China\u2019s Cyberspace Administration (the \u201cCAC\u201d) notified us that it was conducting a cybersecurity review of our products sold in China.",
+                "note": "event date 2023-03-31 -> FY2023 Q3"
+              }
+            ]
+          },
+          "unit": "year",
+          "offset": 0
+        },
+        "result": {
+          "ticker": "MU",
+          "metric": "net_income",
+          "period": "FY2023",
+          "value": -5833000000.0,
+          "display": "$-5.833B",
+          "source": "XBRL 10-K filed 2025-10-03"
+        }
+      }
+    ],
+    "answer": "Event dated 2023-03-31 (FY2023 Q3 of the company's fiscal calendar). MU net_income FY2024 = $778M; MU net_income FY2023 = $-5.833B. MU: FY2023 -> FY2024 +113.3%",
+    "evidence": [
+      {
+        "chunk_id": "10K-MU-5d4440b6b98a:7:w300_o50:text:1",
+        "doc_id": "10K-MU-5d4440b6b98a",
+        "source": "MU 10-K FY2023",
+        "text": "Impact of China Cyberspace Administration Decision On March 31, 2023, China\u2019s Cyberspace Administration (the \u201cCAC\u201d) notified us that it was conducting a cybersecurity review of our products sold in China.",
+        "note": "event date 2023-03-31 -> FY2023 Q3"
+      },
+      {
+        "chunk_id": "PR-MU-7b019e0e841b:body:w300_o50:text:0",
+        "doc_id": "PR-MU-7b019e0e841b",
+        "source": "MU earnings_release FY2024 Q4",
+        "text": "million for the same period last year Fiscal 2024 highlights \u2022Revenue of $25.11 billion versus $15.54 billion for the prior year \u2022GAAP net income of $778 million, or $0.70 per diluted share \u2022Non-GAAP net income of $1.47 billion, or $1.30 per diluted share \u2022Oper",
+        "note": "states net_income FY2024"
+      },
+      {
+        "chunk_id": "10K-MU-5d4440b6b98a:tables:w300_o50:table:9",
+        "doc_id": "10K-MU-5d4440b6b98a",
+        "source": "MU 10-K FY2023",
+        "text": "come tax (provision) benefit | ( 177 ) | ( 888 ) | ( 394 ) Equity in net income (loss) of equity method investees | 2 | 4 | 37 Net income (loss) | $( 5,833 ) | $8,687 | $5,861 Earnings (loss) per share Basic | $( 5.34 ) | $7.81 | $5.23 Diluted | ( 5.34 )",
+        "note": "states net_income FY2023"
+      }
+    ],
+    "no_hop1_answer": "MU net_income FY2024 = $778M; MU net_income FY2024 = $778M. MU: FY2024 -> FY2024 +0.0%",
+    "single_pass_answer": {
+      "facts": [
+        "MU FY2024 $778M"
+      ]
+    }
+  }
+]

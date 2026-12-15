@@ -1,0 +1,49 @@
+{
+  "n_claims": 20,
+  "by_kind": {
+    "correct": 4,
+    "wrong_number": 4,
+    "wrong_period": 4,
+    "wrong_company": 4,
+    "evidence_removed": 4
+  },
+  "methods": {
+    "verifier (numbers+entities+period+NLI)": {
+      "accuracy": 0.9,
+      "precision_unsupported": 0.9375,
+      "recall_unsupported": 0.9375,
+      "f1_unsupported": 0.9375,
+      "auroc": 0.9375
+    },
+    "ablation: verifier without NLI": {
+      "accuracy": 0.95,
+      "precision_unsupported": 1.0,
+      "recall_unsupported": 0.9375,
+      "f1_unsupported": 0.9677,
+      "auroc": 0.96875
+    },
+    "baseline: NLI only (max entailment)": {
+      "accuracy": 0.9,
+      "precision_unsupported": 0.9375,
+      "recall_unsupported": 0.9375,
+      "f1_unsupported": 0.9375,
+      "auroc": 0.921875,
+      "threshold_tuned_on_test": 0.615
+    },
+    "baseline: lexical overlap": {
+      "accuracy": 0.8,
+      "precision_unsupported": 0.8,
+      "recall_unsupported": 1.0,
+      "f1_unsupported": 0.8889,
+      "auroc": 0.59375,
+      "threshold_tuned_on_test": 0.889
+    }
+  },
+  "verifier_flag_rate_by_kind": {
+    "correct": 0.25,
+    "evidence_removed": 1.0,
+    "wrong_company": 0.75,
+    "wrong_number": 1.0,
+    "wrong_period": 1.0
+  }
+}

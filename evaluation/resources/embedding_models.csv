@@ -1,0 +1,4 @@
+﻿model,dims,windows,hit@1,hit@5,hit@10,mrr@10,encode_s_total,encode_ms_per_window,query_ms_median,index_mb,model_ram_mb_approx
+MiniLM-L6 (22M),384,3640,0.5,0.84,0.92,0.6269,208.3,57.2,17.09,5.3,-2120
+bge-small (33M),384,3640,0.58,0.82,0.92,0.6821,585.8,160.9,42.29,5.3,96
+mpnet-base (110M),768,3640,0.52,0.84,0.94,0.6606,2159.7,593.3,58.49,10.7,549

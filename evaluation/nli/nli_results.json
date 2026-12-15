@@ -1,0 +1,127 @@
+{
+  "results": {
+    "financial_test": {
+      "majority": {
+        "accuracy": 0.4267,
+        "macro_f1": 0.1994,
+        "contradiction_f1": 0.0
+      },
+      "lexical": {
+        "accuracy": 0.5707,
+        "macro_f1": 0.5193,
+        "contradiction_f1": 0.9928
+      },
+      "rules": {
+        "accuracy": 0.9922,
+        "macro_f1": 0.9916,
+        "contradiction_f1": 0.9899
+      },
+      "deberta_zero": {
+        "accuracy": 0.6114,
+        "macro_f1": 0.6045,
+        "contradiction_f1": 0.6535
+      },
+      "hybrid_zero": {
+        "accuracy": 0.9922,
+        "macro_f1": 0.9916,
+        "contradiction_f1": 0.9899
+      }
+    },
+    "handwritten": {
+      "majority": {
+        "accuracy": 0.3333,
+        "macro_f1": 0.1667,
+        "contradiction_f1": 0.0
+      },
+      "lexical": {
+        "accuracy": 0.1944,
+        "macro_f1": 0.169,
+        "contradiction_f1": 0.1176
+      },
+      "rules": {
+        "accuracy": 0.3333,
+        "macro_f1": 0.207,
+        "contradiction_f1": 0.1429
+      },
+      "deberta_zero": {
+        "accuracy": 0.9444,
+        "macro_f1": 0.9441,
+        "contradiction_f1": 0.9231
+      },
+      "hybrid_zero": {
+        "accuracy": 0.9167,
+        "macro_f1": 0.9153,
+        "contradiction_f1": 0.8889
+      }
+    }
+  },
+  "accuracy_by_kind": {
+    "majority": {
+      "other_company": 1.0,
+      "other_metric": 1.0,
+      "other_period": 1.0,
+      "reformatted_about": 0.0,
+      "reformatted_millions": 0.0,
+      "same_fact": 0.0,
+      "value_down": 0.0,
+      "value_up": 0.0
+    },
+    "lexical": {
+      "other_company": 0.011,
+      "other_metric": 0.0,
+      "other_period": 0.0,
+      "reformatted_about": 1.0,
+      "reformatted_millions": 1.0,
+      "same_fact": 1.0,
+      "value_down": 0.983,
+      "value_up": 0.989
+    },
+    "rules": {
+      "other_company": 1.0,
+      "other_metric": 1.0,
+      "other_period": 1.0,
+      "reformatted_about": 0.987,
+      "reformatted_millions": 1.0,
+      "same_fact": 0.994,
+      "value_down": 0.977,
+      "value_up": 0.983
+    },
+    "deberta_zero": {
+      "other_company": 0.297,
+      "other_metric": 0.021,
+      "other_period": 0.531,
+      "reformatted_about": 0.921,
+      "reformatted_millions": 0.533,
+      "same_fact": 0.617,
+      "value_down": 0.983,
+      "value_up": 1.0
+    },
+    "hybrid_zero": {
+      "other_company": 1.0,
+      "other_metric": 1.0,
+      "other_period": 1.0,
+      "reformatted_about": 0.987,
+      "reformatted_millions": 1.0,
+      "same_fact": 0.994,
+      "value_down": 0.977,
+      "value_up": 0.983
+    }
+  },
+  "neutral_called_contradiction": {
+    "majority": 0.0,
+    "lexical": 0.0,
+    "rules": 0.0,
+    "deberta_zero": 0.543,
+    "hybrid_zero": 0.0
+  },
+  "seconds_per_pair": {
+    "deberta_zero_financial_test": 25.131,
+    "deberta_zero_handwritten": 1.554
+  },
+  "finetune_seconds": null,
+  "n": {
+    "train": 1336,
+    "financial_test": 1153,
+    "handwritten": 36
+  }
+}

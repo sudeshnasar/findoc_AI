@@ -1,0 +1,16 @@
+﻿id,split,multistep_correct,hop1_correct,no_hop1_correct,single_pass_correct,evidence_coverage_multistep,evidence_coverage_single_top10,single_top1_has_all,corpus_chunks_with_all_pieces,n_pieces,documents_used,answer
+M01,dev,True,True,False,False,1.0,0.6666666666666666,False,1,3,3,Event dated 2022-02-14 (FY2022 Q1 of the company's fiscal calendar). AMD revenue FY2022 = $23.601B; AMD revenue FY2021 = $16.434B. AMD: FY2021 -> FY2022 +43.6%
+M02,dev,True,True,False,False,1.0,1.0,False,0,2,2,Event dated 2023-11-22 (FY2024 Q1 of the company's fiscal calendar). AVGO revenue FY2024Q2 = $12.487B
+M03,dev,True,True,False,True,1.0,1.0,False,0,2,2,David Zinsner was the CFO when the event happened (2023-07-01).
+M04,dev,True,True,False,False,1.0,0.3333333333333333,False,0,3,2,Event dated 2022-09-15 (FY2023 Q3 of the company's fiscal calendar). NVDA revenue FY2024 = $60.922B; NVDA revenue FY2023 = $26.974B. NVDA: FY2023 -> FY2024 +125.9%
+M05,dev,True,True,False,True,1.0,1.0,True,11,2,2,"Sanjay Mehrotra (holds_role relations in FY2024); 3 statements found, e.g.: ""ron to drive 17% sequential revenue growth, exceeding our guidance range in fiscal Q3,” said Sanjay Mehrotra, President and CEO of Micron Technology. “We are gaining share in high-margin products like High Bandwidth Memory (HBM), and our data center """
+M06,dev,True,True,False,False,1.0,0.3333333333333333,False,0,3,2,Event dated 2021-03-23 (FY2021 Q1 of the company's fiscal calendar). INTC revenue FY2021 = $79.024B; INTC revenue FY2023 = $54.228B. INTC: FY2021 -> FY2023 -31.4%
+H01,test,True,True,False,False,1.0,1.0,False,1,2,2,Kumar Executive was the CFO when the event happened (2022-02-14).
+H02,test,True,True,False,True,1.0,1.0,True,21,2,2,Pat Gelsinger was the CEO when the event happened (2021-03-23).
+H03,test,True,True,False,False,1.0,0.5,False,1,2,2,Event dated 2022-02-08 (FY2023 Q1 of the company's fiscal calendar). NVDA revenue FY2023Q1 = $8.288B
+H04,test,True,True,True,True,1.0,0.5,False,0,2,2,Event dated 2023-11-22 (FY2024 Q1 of the company's fiscal calendar). AVGO revenue FY2024 = $51.574B
+H05,test,True,True,False,False,1.0,1.0,False,1,2,2,Event dated 2022-04-04 (FY2022 Q3 of the company's fiscal calendar). QCOM net_income FY2022 = $12.936B
+H06,test,True,True,False,False,0.5,0.5,False,0,2,1,Event dated 2023-07-01 (FY2023 Q3 of the company's fiscal calendar). INTC operating_income FY2023 = $93M
+H07,test,True,True,False,False,1.0,0.6666666666666666,False,0,3,3,Event dated 2022-02-14 (FY2022 Q1 of the company's fiscal calendar). INTC revenue FY2022 = $63.054B; AMD revenue FY2022 = $23.601B. Highest: INTC
+H08,test,False,False,False,True,0.0,1.0,False,2,2,0,No statement found.
+H09,test,True,False,False,False,1.0,0.6666666666666666,False,0,3,2,Event dated 2023-03-31 (FY2023 Q3 of the company's fiscal calendar). MU net_income FY2024 = $778M; MU net_income FY2023 = $-5.833B. MU: FY2023 -> FY2024 +113.3%
