@@ -40,6 +40,7 @@ def multistep_system():
 
 
 def reset_indexes():
+    chat_agent.clear()
     searcher.clear()
     qa_system.clear()
     multistep_system.clear()
@@ -223,7 +224,67 @@ def page_corpus():
                                                            aggfunc="sum", fill_value=0), use_container_width=True)
 
 
-PAGES = {"Search & compare": page_search, "Verified answer": page_answer, "Multi-step": page_multistep,
+@st.cache_resource(show_spinner="Preparing the conversational agent...")
+def chat_agent():
+    from conversation import Engines, FinDocChat
+    return FinDocChat(Engines(searcher=searcher, qa=qa_system, multistep=multistep_system))
+
+
+def page_chat():
+    st.header("Chat (LangGraph agent with session and state memory)")
+    st.caption("Ask follow-ups such as \"what about AMD?\", \"and Q4?\", \"what was its net income?\" or "
+               "\"compare that with Intel\". The agent resolves them against the conversation state and routes each "
+               "question to structured lookup, verified answer or multi-step retrieval. Conversations are saved "
+               "and can be resumed.")
+    chat = chat_agent()
+    searcher()                      # load the indexes before the first question, so a run is not cut off by a rerun
+    sessions = chat.sessions()
+    if "chat_sid" not in st.session_state:
+        st.session_state.chat_sid = sessions[0] if sessions else chat.new_session()
+    c1, c2, c3, c4 = st.columns([3, 1, 1, 2])
+    options = list(dict.fromkeys([st.session_state.chat_sid] + sessions))
+    sid = c1.selectbox("Session", options, index=options.index(st.session_state.chat_sid))
+    st.session_state.chat_sid = sid
+    if c2.button("New session"):
+        st.session_state.chat_sid = chat.new_session()
+        st.rerun()
+    if c3.button("Delete session"):
+        chat.delete(sid)
+        st.session_state.pop("chat_sid")
+        st.rerun()
+    mode = "verified" if c4.toggle("Verified LLM answers (slow)", False,
+                                   help="Off: XBRL facts / relations / passages (instant). On: Qwen generator + "
+                                        "claim verification (20-140 s).") else "fast"
+
+    state = chat.state(sid)
+    with st.sidebar.expander("State memory", expanded=True):
+        focus = state.get("focus") or {}
+        st.markdown(f"**Companies:** {', '.join(focus.get('companies', [])) or '-'}  \n"
+                    f"**Metrics:** {', '.join(focus.get('metrics', [])) or '-'}  \n"
+                    f"**Periods:** {', '.join(focus.get('periods', [])) or '-'}  \n"
+                    f"**Turns:** {len(state.get('turns') or [])} · **messages kept:** {len(state.get('messages') or [])}")
+        if state.get("summary"):
+            st.caption("Summarised older turns: " + state["summary"][-400:])
+
+    for m in state.get("messages") or []:
+        role = "user" if m.type == "human" else "assistant"
+        with st.chat_message(role):
+            st.markdown(m.content)
+            meta = m.additional_kwargs
+            if role == "assistant" and meta.get("route"):
+                st.caption(f"route: {meta['route']} · status: {meta.get('status')}"
+                           + (f" · evidence: {'; '.join(meta['evidence'][:3])}" if meta.get("evidence") else ""))
+
+    q = st.chat_input("Ask about the 8 companies (FY2021-2024)...")
+    if q:
+        with st.chat_message("user"):
+            st.markdown(q)
+        with st.spinner("Thinking..." if mode == "fast" else "Generating and verifying (20-140 s)..."):
+            chat.ask(q, sid, mode=mode)
+        st.rerun()
+
+
+PAGES = {"Chat (memory)": page_chat, "Search & compare": page_search, "Verified answer": page_answer, "Multi-step": page_multistep,
          "Evidence report": page_report, "Upload document": page_upload, "Corpus": page_corpus}
 
 st.sidebar.title("FinDoc AI")
